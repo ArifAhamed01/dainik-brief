@@ -1,4 +1,4 @@
-const CACHE_NAME = 'dainik-brief-v3';
+const CACHE_NAME = 'dainik-brief-v4';
 const CORE_ASSETS = [
   './',
   './index.html',
@@ -8,6 +8,8 @@ const CORE_ASSETS = [
   './icon.svg',
   './icon-192.png',
   './icon-512.png',
+  './fonts/noto-sans-bengali-bengali.woff2',
+  './fonts/noto-sans-bengali-latin.woff2',
   './manifest.json',
 ];
 
