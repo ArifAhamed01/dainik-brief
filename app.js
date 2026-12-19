@@ -1,0 +1,557 @@
+const BN_DIGITS = ['০', '১', '২', '৩', '৪', '৫', '৬', '৭', '৮', '৯'];
+const toBn = (val) => String(val).replace(/\d/g, (d) => BN_DIGITS[Number(d)]);
+const escapeHtml = (str) => String(str || '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+
+const safeGetStorage = (k, fb) => { try { const r = localStorage.getItem(k); return r ? JSON.parse(r) : fb; } catch { return fb; } };
+const safeSetStorage = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); } catch {} };
+
+const showToast = (msg) => {
+  const el = document.getElementById('toast');
+  document.getElementById('toast-text').textContent = msg;
+  el.classList.remove('opacity-0');
+  el.classList.add('opacity-100');
+  clearTimeout(window.__toastTimer);
+  window.__toastTimer = setTimeout(() => {
+    el.classList.remove('opacity-100');
+    el.classList.add('opacity-0');
+  }, 2400);
+};
+
+const formatBnDate = () => {
+  try {
+    return new Intl.DateTimeFormat('bn-BD', { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' }).format(new Date());
+  } catch {
+    return 'শনিবার, ১৯ ডিসেম্বর ২০২৬';
+  }
+};
+
+const formatBnTime = (d = new Date()) => {
+  try {
+    return new Intl.DateTimeFormat('bn-BD', { hour: '2-digit', minute: '2-digit', hour12: true }).format(d);
+  } catch {
+    return 'সকাল ১১:১২';
+  }
+};
+
+const formatHourBn = (h24) => {
+  const h = h24 % 24;
+  const suffix = h < 6 ? 'রাত' : h < 12 ? 'সকাল' : h < 15 ? 'দুপুর' : h < 18 ? 'বিকেল' : h < 20 ? 'সন্ধ্যা' : 'রাত';
+  return `${suffix} ${toBn(h % 12 === 0 ? 12 : h % 12)}টা`;
+};
+
+const formatShortHourBn = (h24) => {
+  const h = h24 % 24;
+  const h12 = h % 12 === 0 ? 12 : h % 12;
+  const label = h < 12 ? 'সকাল' : h < 15 ? 'দুপুর' : h < 18 ? 'বিকেল' : h < 20 ? 'সন্ধ্যা' : 'রাত';
+  return `${label} ${toBn(h12)}`;
+};
+
+const getHomeTop14 = () => {
+  const local7 = window.CATEGORY_NEWS['বাংলাদেশ'].slice(0, 7).map((n, i) => ({ ...n, id: `h-bd-${i}`, category: 'বাংলাদেশ' }));
+  const world7 = window.CATEGORY_NEWS['আন্তর্জাতিক'].slice(0, 7).map((n, i) => ({ ...n, id: `h-gl-${i}`, category: 'আন্তর্জাতিক' }));
+  return [...local7, ...world7];
+};
+
+const state = {
+  activePage: 'home',
+  homeScope: 'all',
+  activeCategory: 'বাংলাদেশ',
+  weather: window.FALLBACK_WEATHER,
+  customSources: safeGetStorage('daily_brief_sources', []),
+  customNews: [],
+  githubRepos: window.FALLBACK_GITHUB_REPOS,
+  aiNews: window.CATEGORY_NEWS['প্রযুক্তি ও এআই'].slice(0, 10),
+  darkMode: safeGetStorage('daily_brief_dark', false),
+};
+
+const wmoToInfo = (code) => {
+  if (code === 0) return { label: 'পরিষ্কার আকাশ', emoji: '☀️' };
+  if (code === 1 || code === 2) return { label: 'আংশিক রোদ', emoji: '⛅' };
+  if (code === 3) return { label: 'মেঘলা আকাশ', emoji: '☁️' };
+  if (code === 45 || code === 48) return { label: 'কুয়াশাচ্ছন্ন', emoji: '🌫️' };
+  if (code >= 51 && code <= 57) return { label: 'গুঁড়ি গুঁড়ি বৃষ্টি', emoji: '🌦️' };
+  if (code >= 61 && code <= 67) return { label: 'বৃষ্টি', emoji: '🌧️' };
+  if (code >= 71 && code <= 77) return { label: 'তুষারপাত', emoji: '❄️' };
+  if (code >= 80 && code <= 82) return { label: 'মাঝারি বৃষ্টি', emoji: '🌧️' };
+  if (code >= 95) return { label: 'বজ্রবৃষ্টি', emoji: '⛈️' };
+  return { label: 'আংশিক মেঘলা', emoji: '⛅' };
+};
+
+const computeWeatherAdvice = (w) => {
+  const hourly = w.hourly || [];
+  const maxRain = hourly.length ? Math.max(...hourly.map((h) => h.rain || 0)) : 0;
+  const wetHours = hourly.filter((h) => (h.rain || 0) >= 30);
+  const hasRain = wetHours.length > 0;
+
+  let rainWindowText = '';
+  if (hasRain) {
+    const start = wetHours[0].hour;
+    const end = wetHours[wetHours.length - 1].hour + 1;
+    const peak = wetHours.reduce((a, b) => (b.rain > a.rain ? b : a), wetHours[0]);
+    rainWindowText = `${formatHourBn(start)} – ${formatHourBn(end)} (সর্বোচ্চ ${toBn(Math.round(peak.rain))}%)`;
+  }
+
+  const umbrella = hasRain ? {
+    needed: true,
+    verdict: maxRain >= 55 ? 'অবশ্যই ছাতা সাথে নিন' : 'ছাতা সাথে রাখা ভালো',
+    reason: `বৃষ্টির সম্ভাব্য সময়: ${rainWindowText}।`,
+    icon: maxRain >= 55 ? '☔' : '🌂',
+  } : { needed: false };
+
+  const cur = Math.round(w.currentTemp);
+  const low = Math.round(w.lowTemp);
+  const wind = Math.round(w.windKmh || 0);
+  const effLow = low - (wind >= 15 ? 2 : 0);
+
+  let clothing = {
+    level: 'normal',
+    verdict: 'সাধারণ হালকা পোশাকই যথেষ্ট',
+    reason: `তাপমাত্রা ${toBn(cur)}° থেকে ${toBn(Math.round(w.highTemp))}° এর মধ্যে আরামদায়ক থাকবে।`,
+    icon: '👕',
+  };
+  if (effLow <= 11 || cur <= 13) {
+    clothing = {
+      level: 'heavy',
+      verdict: 'ভারী শীতের পোশাক ও মাফলার নিন',
+      reason: `সর্বনিম্ন তাপমাত্রা ${toBn(low)}° ও বাতাস ${toBn(wind)} কিমি/ঘণ্টা—ঠান্ডা বেশি অনুভূত হবে।`,
+      icon: '🧣',
+    };
+  } else if (effLow <= 18 || cur <= 20) {
+    clothing = {
+      level: 'light',
+      verdict: 'সকালে ও রাতে হালকা শীতের পোশাক নিন',
+      reason: `দিনে আরামদায়ক হলেও সন্ধ্যার পর তাপমাত্রা ${toBn(low)}° পর্যন্ত নেমে আসবে।`,
+      icon: '🧥',
+    };
+  }
+
+  return { hasRain, maxRain, rainWindowText, umbrella, clothing };
+};
+
+const renderWeather = () => {
+  const w = state.weather;
+  const adv = computeWeatherAdvice(w);
+
+  document.getElementById('weather-location').textContent = w.location;
+  document.getElementById('weather-source-badge').textContent = w.isLive ? 'লাইভ GPS' : 'ঢাকা (ডিফল্ট)';
+  document.getElementById('weather-temp').textContent = `${toBn(Math.round(w.currentTemp))}°`;
+  document.getElementById('weather-condition').textContent = w.condition;
+  document.getElementById('weather-range').textContent =
+    `সর্বোচ্চ ${toBn(Math.round(w.highTemp))}° · সর্বনিম্ন ${toBn(Math.round(w.lowTemp))}° · অনুভূত ${toBn(Math.round(w.feelsLike))}°`;
+  document.getElementById('weather-emoji').textContent = w.emoji;
+
+  document.getElementById('stat-humidity').textContent = `আর্দ্রতা: ${toBn(Math.round(w.humidity))}%`;
+  document.getElementById('stat-wind').textContent = `বাতাস: ${toBn(Math.round(w.windKmh))} কিমি/ঘণ্টা`;
+  document.getElementById('stat-sun').textContent = `সূর্যোদয় ${w.sunrise} · সূর্যাস্ত ${w.sunset}`;
+
+  const rainStat = document.getElementById('stat-rain-max');
+  const uCard = document.getElementById('card-umbrella');
+  const advGrid = document.getElementById('advice-grid');
+  const rwBadge = document.getElementById('rain-window-badge');
+  const hourlyHeading = document.getElementById('hourly-heading');
+
+  if (adv.hasRain) {
+    rainStat.classList.remove('hidden');
+    rainStat.textContent = `বৃষ্টির সম্ভাবনা: ${toBn(Math.round(adv.maxRain))}%`;
+    uCard.classList.remove('hidden');
+    advGrid.className = 'mt-5 grid grid-cols-1 sm:grid-cols-2 gap-3';
+    document.getElementById('icon-umbrella').textContent = adv.umbrella.icon;
+    document.getElementById('verdict-umbrella').textContent = adv.umbrella.verdict;
+    document.getElementById('reason-umbrella').textContent = adv.umbrella.reason;
+    hourlyHeading.textContent = 'বৃষ্টির সম্ভাব্য সময় ও সারাদিনের আবহাওয়া';
+    rwBadge.classList.remove('hidden');
+    rwBadge.textContent = adv.rainWindowText;
+  } else {
+    rainStat.classList.add('hidden');
+    uCard.classList.add('hidden');
+    advGrid.className = 'mt-5 grid grid-cols-1 gap-3';
+    hourlyHeading.textContent = 'সারাদিনের আবহাওয়া';
+    rwBadge.classList.add('hidden');
+  }
+
+  document.getElementById('icon-clothing').textContent = adv.clothing.icon;
+  document.getElementById('verdict-clothing').textContent = adv.clothing.verdict;
+  document.getElementById('reason-clothing').textContent = adv.clothing.reason;
+
+  const strip = document.getElementById('hourly-strip');
+  strip.innerHTML = w.hourly.slice(0, 12).map((h) => {
+    const isWet = adv.hasRain && (h.rain || 0) >= 30;
+    const info = wmoToInfo(h.code);
+    return `
+      <div class="shrink-0 w-[4.4rem] rounded-2xl py-2.5 px-1.5 text-center border transition ${
+        isWet
+          ? 'bg-sky-100/70 border-sky-300 dark:bg-sky-950/60 dark:border-sky-800'
+          : 'bg-white dark:bg-slate-950/60 border-slate-200/70 dark:border-slate-800'
+      }">
+        <p class="text-[11px] text-slate-500 dark:text-slate-400 font-medium">${formatShortHourBn(h.hour)}</p>
+        <p class="text-lg leading-tight my-1">${isWet ? '🌧️' : info.emoji}</p>
+        <p class="text-xs font-bold">${toBn(Math.round(h.temp))}°</p>
+        ${adv.hasRain ? `<p class="text-[10px] mt-0.5 ${isWet ? 'text-sky-700 dark:text-sky-300 font-semibold' : 'text-slate-400'}">${toBn(Math.round(h.rain))}%</p>` : ''}
+      </div>
+    `;
+  }).join('');
+};
+
+const renderNewsCard = (item, idx = 0) => {
+  const isLocal = item.scope === 'local';
+  const scopeBadge = isLocal
+    ? 'bg-emerald-50 text-emerald-700 dark:bg-emerald-950/50 dark:text-emerald-300'
+    : 'bg-indigo-50 text-indigo-700 dark:bg-indigo-950/50 dark:text-indigo-300';
+  const scopeText = isLocal ? 'বাংলাদেশ' : 'আন্তর্জাতিক';
+  return `
+    <article class="rounded-2xl bg-white dark:bg-slate-900 border border-slate-200/80 dark:border-slate-800 p-4 hover:border-slate-300 dark:hover:border-slate-700 transition animate-in-card" style="animation-delay:${Math.min(idx * 20, 180)}ms">
+      <div class="flex items-center flex-wrap gap-1.5 mb-1.5 text-[11px]">
+        <span class="px-2 py-0.5 rounded-full font-semibold ${scopeBadge}">${scopeText}</span>
+        <span class="font-medium text-slate-600 dark:text-slate-300">${escapeHtml(item.source)}</span>
+        <span class="ml-auto text-slate-400">${escapeHtml(item.time)}</span>
+      </div>
+      <h3 class="text-[15px] font-bold leading-snug text-slate-900 dark:text-slate-50">
+        <a href="${escapeHtml(item.url)}" target="_blank" rel="noopener noreferrer" class="hover:underline underline-offset-2">${escapeHtml(item.title)}</a>
+      </h3>
+      ${item.summary ? `<p class="mt-1.5 text-xs text-slate-600 dark:text-slate-400 leading-relaxed">${escapeHtml(item.summary)}</p>` : ''}
+      <div class="mt-2 flex justify-end">
+        <a href="${escapeHtml(item.url)}" target="_blank" rel="noopener noreferrer" class="text-xs font-semibold text-slate-500 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white transition">মূল খবর →</a>
+      </div>
+    </article>
+  `;
+};
+
+const renderHomeNews = () => {
+  const top14 = getHomeTop14();
+  const customCount = state.customNews.length;
+  document.querySelectorAll('.hscope-tab').forEach((btn) => {
+    const sc = btn.dataset.hscope;
+    if (sc === 'all') btn.textContent = `সব (${toBn(top14.length)})`;
+    if (sc === 'local') btn.textContent = 'বাংলাদেশ (৭)';
+    if (sc === 'world') btn.textContent = 'আন্তর্জাতিক (৭)';
+    if (sc === 'custom') btn.textContent = `আমার সোর্স (${toBn(customCount)})`;
+    btn.className = sc === state.homeScope
+      ? 'hscope-tab py-2 rounded-xl transition bg-white dark:bg-slate-800 text-slate-900 dark:text-white shadow-sm'
+      : 'hscope-tab py-2 rounded-xl transition text-slate-600 dark:text-slate-400';
+  });
+
+  const list = state.homeScope === 'custom'
+    ? state.customNews
+    : state.homeScope === 'local'
+      ? top14.filter((n) => n.scope === 'local')
+      : state.homeScope === 'world'
+        ? top14.filter((n) => n.scope === 'world')
+        : top14;
+
+  const box = document.getElementById('home-news-list');
+  if (list.length === 0) {
+    box.innerHTML = `
+      <div class="rounded-2xl bg-white dark:bg-slate-900 border border-dashed border-slate-300 dark:border-slate-700 p-8 text-center">
+        <p class="text-sm font-semibold">এখনো কোনো কাস্টম সোর্স যোগ করা হয়নি</p>
+        <button id="empty-add-btn" type="button" class="mt-3 px-4 py-2 rounded-xl bg-slate-900 text-white dark:bg-white dark:text-slate-900 text-xs font-semibold">+ সোর্স যোগ করুন</button>
+      </div>`;
+    const b = document.getElementById('empty-add-btn');
+    if (b) b.addEventListener('click', openSourcesModal);
+    return;
+  }
+  box.innerHTML = list.map((n, i) => renderNewsCard(n, i)).join('');
+};
+
+const renderCategoriesPage = () => {
+  const cats = Object.keys(window.CATEGORY_NEWS);
+  const pillBox = document.getElementById('cat-pills');
+  pillBox.innerHTML = cats.map((cat) => {
+    const count = window.CATEGORY_NEWS[cat].length;
+    const active = cat === state.activeCategory;
+    return `
+      <button type="button" data-cat="${cat}" class="cat-pill shrink-0 px-3.5 py-1.5 rounded-full text-xs font-semibold border transition ${
+        active
+          ? 'bg-slate-900 text-white border-slate-900 dark:bg-white dark:text-slate-900 dark:border-white'
+          : 'bg-white dark:bg-slate-900 text-slate-600 dark:text-slate-300 border-slate-200 dark:border-slate-800 hover:border-slate-400'
+      }">${cat} (${toBn(count)})</button>
+    `;
+  }).join('');
+
+  pillBox.querySelectorAll('.cat-pill').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      state.activeCategory = btn.dataset.cat;
+      renderCategoriesPage();
+    });
+  });
+
+  const items = window.CATEGORY_NEWS[state.activeCategory] || [];
+  document.getElementById('cat-news-list').innerHTML = items.map((n, i) => renderNewsCard(n, i)).join('');
+};
+
+const renderTechPage = () => {
+  document.getElementById('github-list').innerHTML = state.githubRepos.map((r) => `
+    <a href="${escapeHtml(r.url)}" target="_blank" rel="noopener noreferrer"
+      class="block rounded-2xl bg-white dark:bg-slate-900 border border-slate-200/80 dark:border-slate-800 p-3.5 hover:border-indigo-400 dark:hover:border-indigo-600 transition">
+      <div class="flex items-start justify-between gap-2">
+        <p class="text-sm font-bold text-slate-900 dark:text-white break-all leading-snug">${escapeHtml(r.name)}</p>
+        <span class="shrink-0 inline-flex items-center gap-1 text-[11px] font-semibold px-2 py-0.5 rounded-full bg-amber-50 text-amber-700 dark:bg-amber-950/50 dark:text-amber-300">★ ${escapeHtml(r.stars)}</span>
+      </div>
+      <p class="mt-1.5 text-xs text-slate-600 dark:text-slate-400 leading-relaxed line-clamp-2">${escapeHtml(r.desc)}</p>
+      <div class="mt-2 flex items-center justify-between text-[10px] font-medium text-slate-500">
+        <span class="px-2 py-0.5 rounded-full bg-slate-100 dark:bg-slate-800">${escapeHtml(r.lang)}</span>
+        <span class="text-indigo-600 dark:text-indigo-400">GitHub →</span>
+      </div>
+    </a>
+  `).join('');
+
+  document.getElementById('ai-news-list').innerHTML = state.aiNews.map((n, i) => renderNewsCard(n, i)).join('');
+};
+
+const switchPage = (page) => {
+  state.activePage = page;
+  document.getElementById('page-home').classList.toggle('hidden', page !== 'home');
+  document.getElementById('page-categories').classList.toggle('hidden', page !== 'categories');
+  document.getElementById('page-tech').classList.toggle('hidden', page !== 'tech');
+
+  document.querySelectorAll('.page-tab').forEach((btn) => {
+    btn.className = btn.dataset.page === page
+      ? 'page-tab py-2 rounded-xl transition bg-white dark:bg-slate-800 text-slate-900 dark:text-white shadow-sm'
+      : 'page-tab py-2 rounded-xl transition text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white';
+  });
+};
+
+const fetchOpenMeteo = async (lat, lon, label) => {
+  const url = `https://api.open-meteo.com/v1/forecast?latitude=${lat}&longitude=${lon}&current=temperature_2m,relative_humidity_2m,apparent_temperature,weather_code,wind_speed_10m&hourly=temperature_2m,precipitation_probability,weather_code&daily=temperature_2m_max,temperature_2m_min,sunrise,sunset&timezone=auto&forecast_days=2`;
+  const res = await fetch(url);
+  if (!res.ok) throw new Error('Weather error');
+  const data = await res.json();
+  const cur = data.current;
+  const daily = data.daily;
+  const info = wmoToInfo(cur.weather_code);
+  const now = new Date();
+  const nowHour = now.getHours();
+
+  const hourly = [];
+  for (let i = 0; i < data.hourly.time.length; i++) {
+    const t = new Date(data.hourly.time[i]);
+    if (t.getDate() === now.getDate() && t.getHours() >= nowHour && hourly.length < 12) {
+      hourly.push({ hour: t.getHours(), temp: Math.round(data.hourly.temperature_2m[i]), rain: Math.round(data.hourly.precipitation_probability[i] ?? 0), code: data.hourly.weather_code[i] });
+    }
+  }
+  if (hourly.length < 8) {
+    for (let i = 0; i < Math.min(12, data.hourly.time.length); i++) {
+      const t = new Date(data.hourly.time[i]);
+      if (hourly.length >= 12) break;
+      hourly.push({ hour: t.getHours(), temp: Math.round(data.hourly.temperature_2m[i]), rain: Math.round(data.hourly.precipitation_probability[i] ?? 0), code: data.hourly.weather_code[i] });
+    }
+  }
+
+  state.weather = {
+    location: label,
+    isLive: true,
+    currentTemp: Math.round(cur.temperature_2m),
+    feelsLike: Math.round(cur.apparent_temperature),
+    highTemp: Math.round(daily.temperature_2m_max[0]),
+    lowTemp: Math.round(daily.temperature_2m_min[0]),
+    humidity: Math.round(cur.relative_humidity_2m),
+    windKmh: Math.round(cur.wind_speed_10m),
+    condition: info.label,
+    emoji: info.emoji,
+    sunrise: toBn(daily.sunrise?.[0]?.split('T')[1]?.slice(0, 5) || '06:35'),
+    sunset: toBn(daily.sunset?.[0]?.split('T')[1]?.slice(0, 5) || '17:15'),
+    hourly,
+  };
+  renderWeather();
+  document.getElementById('last-updated').textContent = `সর্বশেষ আপডেট: ${formatBnDate()} · ${formatBnTime()}`;
+};
+
+const detectAndFetchWeather = () => {
+  document.getElementById('weather-source-badge').textContent = 'আপডেট হচ্ছে…';
+  if (!navigator.geolocation) {
+    fetchOpenMeteo(23.8103, 90.4125, 'ঢাকা, বাংলাদেশ').catch(() => { state.weather = window.FALLBACK_WEATHER; renderWeather(); });
+    return;
+  }
+  navigator.geolocation.getCurrentPosition(
+    async (pos) => {
+      const { latitude, longitude } = pos.coords;
+      let city = 'আপনার অবস্থান';
+      try {
+        const gRes = await fetch(`https://api.bigdatacloud.net/data/reverse-geocode-client?latitude=${latitude}&longitude=${longitude}&localityLanguage=bn`);
+        if (gRes.ok) {
+          const g = await gRes.json();
+          city = [g.city || g.locality, g.countryName].filter(Boolean).join(', ') || city;
+        }
+      } catch {}
+      try { await fetchOpenMeteo(latitude, longitude, city); } catch { state.weather = window.FALLBACK_WEATHER; renderWeather(); }
+    },
+    async () => {
+      try { await fetchOpenMeteo(23.8103, 90.4125, 'ঢাকা, বাংলাদেশ'); } catch { state.weather = window.FALLBACK_WEATHER; renderWeather(); }
+    },
+    { timeout: 6500, maximumAge: 600000 }
+  );
+};
+
+const fetchLiveGitHubTrending = async () => {
+  try {
+    const since = new Date(Date.now() - 30 * 86400000).toISOString().slice(0, 10);
+    const res = await fetch(`https://api.github.com/search/repositories?q=topic:ai+created:>${since}&sort=stars&order=desc&per_page=10`);
+    if (!res.ok) return;
+    const data = await res.json();
+    if (!Array.isArray(data.items) || data.items.length < 5) return;
+    state.githubRepos = data.items.map((r) => ({
+      name: r.full_name,
+      lang: r.language || 'Code',
+      stars: r.stargazers_count >= 1000 ? `${(r.stargazers_count / 1000).toFixed(1)}k` : String(r.stargazers_count),
+      desc: r.description || 'নতুন ট্রেন্ডিং AI ওপেন-সোর্স প্রজেক্ট।',
+      url: r.html_url,
+    }));
+    renderTechPage();
+  } catch {}
+};
+
+const fetchCustomFeed = async (src) => {
+  try {
+    const res = await fetch(`https://api.rss2json.com/v1/api.json?rss_url=${encodeURIComponent(src.url)}`);
+    if (!res.ok) return false;
+    const data = await res.json();
+    if (data.status !== 'ok' || !Array.isArray(data.items)) return false;
+    const parsed = data.items.slice(0, 5).map((item, idx) => ({
+      id: `c-${src.id}-${idx}`,
+      sourceId: src.id,
+      scope: src.scope,
+      category: src.category || 'কাস্টম',
+      source: src.name,
+      time: 'সাম্প্রতিক',
+      title: item.title || 'শিরোনাম নেই',
+      summary: (item.description || '').replace(/<[^>]*>/g, '').trim().slice(0, 130),
+      url: item.link || src.url,
+    }));
+    state.customNews = [...state.customNews.filter((n) => n.sourceId !== src.id), ...parsed];
+    renderHomeNews();
+    return true;
+  } catch {
+    return false;
+  }
+};
+
+const renderSavedSourcesList = () => {
+  const box = document.getElementById('saved-sources-list');
+  if (!state.customSources.length) {
+    box.innerHTML = '<p class="text-slate-400 py-2">কোনো কাস্টম সোর্স নেই।</p>';
+    return;
+  }
+  box.innerHTML = state.customSources.map((s) => `
+    <div class="flex items-center justify-between gap-2 p-2.5 rounded-xl bg-slate-50 dark:bg-slate-950 border border-slate-200 dark:border-slate-800">
+      <div class="min-w-0">
+        <p class="font-semibold text-slate-800 dark:text-slate-100 truncate">${escapeHtml(s.name)}</p>
+        <p class="text-[10px] text-slate-400 truncate">${escapeHtml(s.url)}</p>
+      </div>
+      <button type="button" data-del-id="${escapeHtml(s.id)}" class="del-src-btn shrink-0 px-2 py-1 rounded-lg text-rose-600 hover:bg-rose-50 dark:hover:bg-rose-950/40 font-semibold">মুছুন</button>
+    </div>
+  `).join('');
+
+  box.querySelectorAll('.del-src-btn').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      const id = btn.dataset.delId;
+      state.customSources = state.customSources.filter((s) => s.id !== id);
+      state.customNews = state.customNews.filter((n) => n.sourceId !== id);
+      safeSetStorage('daily_brief_sources', state.customSources);
+      renderSavedSourcesList();
+      renderHomeNews();
+      showToast('সোর্স মুছে ফেলা হয়েছে');
+    });
+  });
+};
+
+const buildWhatsAppText = () => {
+  const w = state.weather;
+  const adv = computeWeatherAdvice(w);
+  const localTop = window.CATEGORY_NEWS['বাংলাদেশ'].slice(0, 3);
+  const worldTop = window.CATEGORY_NEWS['আন্তর্জাতিক'].slice(0, 3);
+  const lines = [
+    `📰 দৈনিক ব্রিফ — ${formatBnDate()}`,
+    `📍 ${w.location}: ${toBn(Math.round(w.currentTemp))}°C (${w.condition})`,
+    `• সর্বোচ্চ/সর্বনিম্ন: ${toBn(Math.round(w.highTemp))}°/${toBn(Math.round(w.lowTemp))}°`,
+    `• পোশাক: ${adv.clothing.verdict}`,
+  ];
+  if (adv.hasRain) {
+    lines.push(`• ছাতা: ${adv.umbrella.verdict}`);
+    lines.push(`• বৃষ্টির সময়: ${adv.rainWindowText}`);
+  }
+  lines.push('', '🇧🇩 বাংলাদেশ (প্রধান ৩টি):', ...localTop.map((n, i) => `${toBn(i + 1)}. ${n.title} (${n.source})`));
+  lines.push('', '🌍 আন্তর্জাতিক (প্রধান ৩টি):', ...worldTop.map((n, i) => `${toBn(i + 1)}. ${n.title} (${n.source})`));
+  return lines.join('\n');
+};
+
+const openSourcesModal = () => { renderSavedSourcesList(); const m = document.getElementById('modal-sources'); m.classList.remove('hidden'); m.classList.add('flex'); };
+const closeSourcesModal = () => { const m = document.getElementById('modal-sources'); m.classList.add('hidden'); m.classList.remove('flex'); };
+const openWhatsAppModal = () => {
+  const text = buildWhatsAppText();
+  document.getElementById('wa-preview').textContent = text;
+  document.getElementById('btn-wa-send').href = `https://wa.me/?text=${encodeURIComponent(text)}`;
+  const m = document.getElementById('modal-whatsapp');
+  m.classList.remove('hidden');
+  m.classList.add('flex');
+};
+const closeWhatsAppModal = () => { const m = document.getElementById('modal-whatsapp'); m.classList.add('hidden'); m.classList.remove('flex'); };
+
+const init = () => {
+  document.documentElement.classList.toggle('dark', state.darkMode);
+  document.getElementById('header-date').textContent = formatBnDate();
+  renderWeather();
+  renderHomeNews();
+  renderCategoriesPage();
+  renderTechPage();
+
+  document.querySelectorAll('.page-tab').forEach((btn) => btn.addEventListener('click', () => switchPage(btn.dataset.page)));
+  document.getElementById('btn-go-tech').addEventListener('click', () => switchPage('tech'));
+  document.querySelectorAll('.hscope-tab').forEach((btn) => btn.addEventListener('click', () => { state.homeScope = btn.dataset.hscope; renderHomeNews(); }));
+
+  document.getElementById('btn-theme').addEventListener('click', () => {
+    state.darkMode = !state.darkMode;
+    safeSetStorage('daily_brief_dark', state.darkMode);
+    document.documentElement.classList.toggle('dark', state.darkMode);
+  });
+
+  document.getElementById('btn-refresh').addEventListener('click', async () => {
+    const icon = document.getElementById('refresh-icon');
+    icon.classList.add('animate-spin');
+    detectAndFetchWeather();
+    fetchLiveGitHubTrending();
+    for (const s of state.customSources) await fetchCustomFeed(s);
+    setTimeout(() => icon.classList.remove('animate-spin'), 700);
+    showToast('তথ্য আপডেট করা হয়েছে');
+  });
+
+  document.getElementById('btn-gps').addEventListener('click', detectAndFetchWeather);
+  document.getElementById('btn-sources').addEventListener('click', openSourcesModal);
+  document.getElementById('btn-open-sources-cat').addEventListener('click', openSourcesModal);
+  document.getElementById('close-sources').addEventListener('click', closeSourcesModal);
+  document.getElementById('modal-sources').addEventListener('click', (e) => { if (e.target.id === 'modal-sources') closeSourcesModal(); });
+
+  document.getElementById('btn-whatsapp').addEventListener('click', openWhatsAppModal);
+  document.getElementById('close-whatsapp').addEventListener('click', closeWhatsAppModal);
+  document.getElementById('modal-whatsapp').addEventListener('click', (e) => { if (e.target.id === 'modal-whatsapp') closeWhatsAppModal(); });
+
+  document.getElementById('btn-wa-copy').addEventListener('click', async () => {
+    const text = buildWhatsAppText();
+    try { await navigator.clipboard.writeText(text); } catch {
+      const ta = document.createElement('textarea'); ta.value = text; document.body.appendChild(ta); ta.select(); document.execCommand('copy'); document.body.removeChild(ta);
+    }
+    showToast('WhatsApp ব্রিফিং কপি হয়েছে');
+  });
+
+  document.getElementById('form-add-source').addEventListener('submit', async (e) => {
+    e.preventDefault();
+    const name = document.getElementById('src-name').value.trim();
+    const url = document.getElementById('src-url').value.trim();
+    const scope = document.getElementById('src-scope').value;
+    const category = document.getElementById('src-cat').value.trim() || 'সাধারণ';
+    if (!name || !url.startsWith('https://')) { showToast('সঠিক HTTPS RSS URL দিন'); return; }
+    const newSrc = { id: String(Date.now()), name, url, scope, category };
+    state.customSources.push(newSrc);
+    safeSetStorage('daily_brief_sources', state.customSources);
+    e.target.reset();
+    document.getElementById('src-cat').value = 'সাধারণ';
+    renderSavedSourcesList();
+    const ok = await fetchCustomFeed(newSrc);
+    if (ok) { state.homeScope = 'custom'; switchPage('home'); renderHomeNews(); showToast('কাস্টম ফিড থেকে খবর লোড হয়েছে'); }
+    else { showToast('সোর্স সেভ হয়েছে (ফিড এই মুহূর্তে লোড হয়নি)'); }
+  });
+
+  detectAndFetchWeather();
+  fetchLiveGitHubTrending();
+  state.customSources.forEach((s) => fetchCustomFeed(s));
+};
+
+init();
