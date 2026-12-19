@@ -19,6 +19,7 @@ FEEDS = {
     "বাংলাদেশ": [
         ("BBC বাংলা", "local", "https://feeds.bbci.co.uk/bengali/rss.xml"),
         ("প্রথম আলো", "local", "https://www.prothomalo.com/stories.rss"),  # Daily Star frontpage feed stopped in 2022
+        ("ঢাকা পোস্ট", "local", "https://www.dhakapost.com/rss/rss.xml"),
     ],
     "আন্তর্জাতিক": [
         ("BBC World", "world", "https://feeds.bbci.co.uk/news/world/rss.xml"),
@@ -176,6 +177,11 @@ def main():
             except (urllib.error.URLError, ET.ParseError, TimeoutError) as exc:
                 print(f"[WARN] Failed feed {source_name} ({url}): {exc}")
         if collected:
+            # Interleave by position so every source gets a share of the 12 slots.
+            seen_per_source = {}
+            for item in collected:
+                item["_rank"] = seen_per_source[item["source"]] = seen_per_source.get(item["source"], -1) + 1
+            collected.sort(key=lambda x: x.pop("_rank"))
             category_news[category] = collected[:12]
 
     if len(category_news) < 3:
