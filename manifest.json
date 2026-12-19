@@ -1,0 +1,16 @@
+{
+  "name": "দৈনিক ব্রিফ — আবহাওয়া, খবর ও টেক আপডেট",
+  "short_name": "দৈনিক ব্রিফ",
+  "description": "হালকা বাংলা নিউজ, GPS অটো-ডিটেক্ট আবহাওয়া এবং ট্রেন্ডিং AI ও GitHub আপডেট ওয়েব অ্যাপ",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f8fafc",
+  "theme_color": "#0f172a",
+  "icons": [
+    {
+      "src": "./icon.png",
+      "sizes": "256x256",
+      "type": "image/png"
+    }
+  ]
+}
