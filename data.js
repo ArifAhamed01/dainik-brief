@@ -133,14 +133,6 @@ window.CATEGORY_NEWS = {
       "scope": "world",
       "source": "Al Jazeera",
       "time": "১৯ ডিসেম্বর",
-      "title": "White House accused of ‘bypassing Congress’ in $6bn arms sale to Israel",
-      "summary": "Senior Democrats have accused the Trump administration of waiting until the holidays to push through the reported deal.",
-      "url": "https://www.aljazeera.com/news/2026/12/19/white-house-accused-of-bypassing-congress-in-6bn-arms-sale-to-israel?traffic_source=rss"
-    },
-    {
-      "scope": "world",
-      "source": "Al Jazeera",
-      "time": "১৯ ডিসেম্বর",
       "title": "Diaz scores to put Bayern back on the winning trail against Bremen",
       "summary": "Vincent Kompany's Bayern Munich are one point behind leaders Borussia Dortmund, who have a game in hand.",
       "url": "https://www.aljazeera.com/sports/2026/12/19/bayern-munich-werder-bremen-bundesliga-luis-diaz-dalot-upamecano?traffic_source=rss"
@@ -176,6 +168,14 @@ window.CATEGORY_NEWS = {
       "title": "‘My son struggles to breathe’: Sudan’s displaced face medicine shortages",
       "summary": "Charitable efforts in Sudan fund vital treatment as medicine prices rise 500% due to conflict and infrastructure damage.",
       "url": "https://www.aljazeera.com/features/2026/12/19/my-son-struggles-to-breathe-sudans-displaced-face-medicine-shortages?traffic_source=rss"
+    },
+    {
+      "scope": "world",
+      "source": "Al Jazeera",
+      "time": "১৯ ডিসেম্বর",
+      "title": "Hull City under investigation by regulator over stadium security disclosure",
+      "summary": "Hull, who play at the 25,000-capacity MKM Stadium, secured promotion to the Premier League last season.",
+      "url": "https://www.aljazeera.com/sports/2026/12/19/hull-city-investigation-independent-football-regulator-mkm-stadium-premier-league?traffic_source=rss"
     }
   ],
   "অর্থনীতি": [
