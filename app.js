@@ -1,10 +1,31 @@
 const BN_DIGITS = ['০', '১', '২', '৩', '৪', '৫', '৬', '৭', '৮', '৯'];
 const toBn = (val) => String(val).replace(/\d/g, (d) => BN_DIGITS[Number(d)]);
-const safeUrl = (u) => (/^https?:\/\//i.test(String(u || '').trim()) ? String(u).trim() : '#');
 const escapeHtml = (str) => String(str || '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+const safeUrl = (url) => {
+  try {
+    const u = new URL(String(url || ''));
+    return (u.protocol === 'https:' || u.protocol === 'http:') ? u.href : '#';
+  } catch {
+    return '#';
+  }
+};
 
 const safeGetStorage = (k, fb) => { try { const r = localStorage.getItem(k); return r ? JSON.parse(r) : fb; } catch { return fb; } };
 const safeSetStorage = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); } catch {} };
+
+const WEATHER_TTL_MS = 15 * 60 * 1000;
+const GITHUB_TTL_MS = 30 * 60 * 1000;
+
+const readCache = (key, ttlMs) => {
+  const entry = safeGetStorage(key, null);
+  if (!entry || !entry.ts || !entry.data) return null;
+  if (Date.now() - entry.ts > ttlMs) return null;
+  return entry.data;
+};
+
+const writeCache = (key, data) => {
+  safeSetStorage(key, { ts: Date.now(), data });
+};
 
 const showToast = (msg) => {
   const el = document.getElementById('toast');
@@ -47,9 +68,22 @@ const formatShortHourBn = (h24) => {
   return `${label} ${toBn(h12)}`;
 };
 
+const getMergedCategoryNews = () => {
+  const merged = {};
+  for (const [k, v] of Object.entries(window.CATEGORY_NEWS)) {
+    merged[k] = [...v];
+  }
+  state.customNews.forEach((item) => {
+    const cat = item.category || 'সাধারণ';
+    if (!merged[cat]) merged[cat] = [];
+    merged[cat].unshift(item);
+  });
+  return merged;
+};
+
 const getHomeTop14 = () => {
-  const local7 = window.CATEGORY_NEWS['বাংলাদেশ'].slice(0, 7).map((n, i) => ({ ...n, id: `h-bd-${i}`, category: 'বাংলাদেশ' }));
-  const world7 = window.CATEGORY_NEWS['আন্তর্জাতিক'].slice(0, 7).map((n, i) => ({ ...n, id: `h-gl-${i}`, category: 'আন্তর্জাতিক' }));
+  const local7 = (window.CATEGORY_NEWS['বাংলাদেশ'] || []).slice(0, 7).map((n, i) => ({ ...n, id: `h-bd-${i}`, category: 'বাংলাদেশ' }));
+  const world7 = (window.CATEGORY_NEWS['আন্তর্জাতিক'] || []).slice(0, 7).map((n, i) => ({ ...n, id: `h-gl-${i}`, category: 'আন্তর্জাতিক' }));
   return [...local7, ...world7];
 };
 
@@ -57,11 +91,11 @@ const state = {
   activePage: 'home',
   homeScope: 'all',
   activeCategory: 'বাংলাদেশ',
-  weather: window.FALLBACK_WEATHER,
+  weather: readCache('daily_brief_weather_cache', WEATHER_TTL_MS) || window.FALLBACK_WEATHER,
   customSources: safeGetStorage('daily_brief_sources', []),
   customNews: [],
-  githubRepos: window.FALLBACK_GITHUB_REPOS,
-  aiNews: window.CATEGORY_NEWS['প্রযুক্তি ও এআই'].slice(0, 10),
+  githubRepos: readCache('daily_brief_gh_cache', GITHUB_TTL_MS) || window.FALLBACK_GITHUB_REPOS,
+  aiNews: (window.CATEGORY_NEWS['প্রযুক্তি ও এআই'] || []).slice(0, 10),
   darkMode: safeGetStorage('daily_brief_dark', false),
 };
 
@@ -199,6 +233,7 @@ const renderNewsCard = (item, idx = 0) => {
     ? 'bg-emerald-50 text-emerald-700 dark:bg-emerald-950/50 dark:text-emerald-300'
     : 'bg-indigo-50 text-indigo-700 dark:bg-indigo-950/50 dark:text-indigo-300';
   const scopeText = isLocal ? 'বাংলাদেশ' : 'আন্তর্জাতিক';
+  const href = escapeHtml(safeUrl(item.url));
   return `
     <article class="rounded-2xl bg-white dark:bg-slate-900 border border-slate-200/80 dark:border-slate-800 p-4 hover:border-slate-300 dark:hover:border-slate-700 transition animate-in-card" style="animation-delay:${Math.min(idx * 20, 180)}ms">
       <div class="flex items-center flex-wrap gap-1.5 mb-1.5 text-[11px]">
@@ -207,11 +242,11 @@ const renderNewsCard = (item, idx = 0) => {
         <span class="ml-auto text-slate-400">${escapeHtml(item.time)}</span>
       </div>
       <h3 class="text-[15px] font-bold leading-snug text-slate-900 dark:text-slate-50">
-        <a href="${escapeHtml(safeUrl(item.url))}" target="_blank" rel="noopener noreferrer" class="hover:underline underline-offset-2">${escapeHtml(item.title)}</a>
+        <a href="${href}" target="_blank" rel="noopener noreferrer" class="hover:underline underline-offset-2">${escapeHtml(item.title)}</a>
       </h3>
       ${item.summary ? `<p class="mt-1.5 text-xs text-slate-600 dark:text-slate-400 leading-relaxed">${escapeHtml(item.summary)}</p>` : ''}
       <div class="mt-2 flex justify-end">
-        <a href="${escapeHtml(safeUrl(item.url))}" target="_blank" rel="noopener noreferrer" class="text-xs font-semibold text-slate-500 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white transition">মূল খবর →</a>
+        <a href="${href}" target="_blank" rel="noopener noreferrer" class="text-xs font-semibold text-slate-500 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white transition">মূল খবর →</a>
       </div>
     </article>
   `;
@@ -254,17 +289,20 @@ const renderHomeNews = () => {
 };
 
 const renderCategoriesPage = () => {
-  const cats = Object.keys(window.CATEGORY_NEWS);
+  const merged = getMergedCategoryNews();
+  const cats = Object.keys(merged);
+  if (!merged[state.activeCategory]) state.activeCategory = cats[0] || 'বাংলাদেশ';
+
   const pillBox = document.getElementById('cat-pills');
   pillBox.innerHTML = cats.map((cat) => {
-    const count = window.CATEGORY_NEWS[cat].length;
+    const count = merged[cat].length;
     const active = cat === state.activeCategory;
     return `
-      <button type="button" data-cat="${cat}" class="cat-pill shrink-0 px-3.5 py-1.5 rounded-full text-xs font-semibold border transition ${
+      <button type="button" data-cat="${escapeHtml(cat)}" class="cat-pill shrink-0 px-3.5 py-1.5 rounded-full text-xs font-semibold border transition ${
         active
           ? 'bg-slate-900 text-white border-slate-900 dark:bg-white dark:text-slate-900 dark:border-white'
           : 'bg-white dark:bg-slate-900 text-slate-600 dark:text-slate-300 border-slate-200 dark:border-slate-800 hover:border-slate-400'
-      }">${cat} (${toBn(count)})</button>
+      }">${escapeHtml(cat)} (${toBn(count)})</button>
     `;
   }).join('');
 
@@ -275,7 +313,7 @@ const renderCategoriesPage = () => {
     });
   });
 
-  const items = window.CATEGORY_NEWS[state.activeCategory] || [];
+  const items = merged[state.activeCategory] || [];
   document.getElementById('cat-news-list').innerHTML = items.map((n, i) => renderNewsCard(n, i)).join('');
 };
 
@@ -352,11 +390,20 @@ const fetchOpenMeteo = async (lat, lon, label, fromGps = false) => {
     sunset: toBn(daily.sunset?.[0]?.split('T')[1]?.slice(0, 5) || '17:15'),
     hourly,
   };
+  writeCache('daily_brief_weather_cache', state.weather);
   renderWeather();
   document.getElementById('last-updated').textContent = `সর্বশেষ আপডেট: ${formatBnDate()} · ${formatBnTime()}`;
 };
 
-const detectAndFetchWeather = () => {
+const detectAndFetchWeather = (force = false) => {
+  if (!force) {
+    const cached = readCache('daily_brief_weather_cache', WEATHER_TTL_MS);
+    if (cached) {
+      state.weather = cached;
+      renderWeather();
+      return;
+    }
+  }
   document.getElementById('weather-source-badge').textContent = 'আপডেট হচ্ছে…';
   if (!navigator.geolocation) {
     fetchOpenMeteo(23.8103, 90.4125, 'ঢাকা, বাংলাদেশ').catch(() => { state.weather = window.FALLBACK_WEATHER; renderWeather(); });
@@ -382,7 +429,15 @@ const detectAndFetchWeather = () => {
   );
 };
 
-const fetchLiveGitHubTrending = async () => {
+const fetchLiveGitHubTrending = async (force = false) => {
+  if (!force) {
+    const cached = readCache('daily_brief_gh_cache', GITHUB_TTL_MS);
+    if (cached) {
+      state.githubRepos = cached;
+      renderTechPage();
+      return;
+    }
+  }
   try {
     const since = new Date(Date.now() - 30 * 86400000).toISOString().slice(0, 10);
     const res = await fetch(`https://api.github.com/search/repositories?q=topic:ai+created:>${since}&sort=stars&order=desc&per_page=10`);
@@ -396,6 +451,7 @@ const fetchLiveGitHubTrending = async () => {
       desc: r.description || 'নতুন ট্রেন্ডিং AI ওপেন-সোর্স প্রজেক্ট।',
       url: r.html_url,
     }));
+    writeCache('daily_brief_gh_cache', state.githubRepos);
     renderTechPage();
   } catch {}
 };
@@ -410,15 +466,16 @@ const fetchCustomFeed = async (src) => {
       id: `c-${src.id}-${idx}`,
       sourceId: src.id,
       scope: src.scope,
-      category: src.category || 'কাস্টম',
+      category: src.category || 'সাধারণ',
       source: src.name,
       time: 'সাম্প্রতিক',
       title: item.title || 'শিরোনাম নেই',
       summary: (item.description || '').replace(/<[^>]*>/g, '').trim().slice(0, 130),
-      url: item.link || src.url,
+      url: safeUrl(item.link || src.url),
     }));
     state.customNews = [...state.customNews.filter((n) => n.sourceId !== src.id), ...parsed];
     renderHomeNews();
+    renderCategoriesPage();
     return true;
   } catch {
     return false;
@@ -434,7 +491,7 @@ const renderSavedSourcesList = () => {
   box.innerHTML = state.customSources.map((s) => `
     <div class="flex items-center justify-between gap-2 p-2.5 rounded-xl bg-slate-50 dark:bg-slate-950 border border-slate-200 dark:border-slate-800">
       <div class="min-w-0">
-        <p class="font-semibold text-slate-800 dark:text-slate-100 truncate">${escapeHtml(s.name)}</p>
+        <p class="font-semibold text-slate-800 dark:text-slate-100 truncate">${escapeHtml(s.name)} <span class="text-slate-400 font-normal">(${escapeHtml(s.category || 'সাধারণ')})</span></p>
         <p class="text-[10px] text-slate-400 truncate">${escapeHtml(s.url)}</p>
       </div>
       <button type="button" data-del-id="${escapeHtml(s.id)}" class="del-src-btn shrink-0 px-2 py-1 rounded-lg text-rose-600 hover:bg-rose-50 dark:hover:bg-rose-950/40 font-semibold">মুছুন</button>
@@ -449,6 +506,7 @@ const renderSavedSourcesList = () => {
       safeSetStorage('daily_brief_sources', state.customSources);
       renderSavedSourcesList();
       renderHomeNews();
+      renderCategoriesPage();
       showToast('সোর্স মুছে ফেলা হয়েছে');
     });
   });
@@ -457,8 +515,8 @@ const renderSavedSourcesList = () => {
 const buildWhatsAppText = () => {
   const w = state.weather;
   const adv = computeWeatherAdvice(w);
-  const localTop = window.CATEGORY_NEWS['বাংলাদেশ'].slice(0, 3);
-  const worldTop = window.CATEGORY_NEWS['আন্তর্জাতিক'].slice(0, 3);
+  const localTop = (window.CATEGORY_NEWS['বাংলাদেশ'] || []).slice(0, 3);
+  const worldTop = (window.CATEGORY_NEWS['আন্তর্জাতিক'] || []).slice(0, 3);
   const lines = [
     `📰 দৈনিক ব্রিফ — ${formatBnDate()}`,
     `📍 ${w.location}: ${toBn(Math.round(w.currentTemp))}°C (${w.condition})`,
@@ -486,6 +544,12 @@ const openWhatsAppModal = () => {
 };
 const closeWhatsAppModal = () => { const m = document.getElementById('modal-whatsapp'); m.classList.add('hidden'); m.classList.remove('flex'); };
 
+const registerServiceWorker = () => {
+  if ('serviceWorker' in navigator && location.protocol.startsWith('http')) {
+    navigator.serviceWorker.register('./sw.js').catch(() => {});
+  }
+};
+
 const init = () => {
   document.documentElement.classList.toggle('dark', state.darkMode);
   document.getElementById('header-date').textContent = formatBnDate();
@@ -507,14 +571,14 @@ const init = () => {
   document.getElementById('btn-refresh').addEventListener('click', async () => {
     const icon = document.getElementById('refresh-icon');
     icon.classList.add('animate-spin');
-    detectAndFetchWeather();
-    fetchLiveGitHubTrending();
+    detectAndFetchWeather(true);
+    fetchLiveGitHubTrending(true);
     for (const s of state.customSources) await fetchCustomFeed(s);
     setTimeout(() => icon.classList.remove('animate-spin'), 700);
     showToast('তথ্য আপডেট করা হয়েছে');
   });
 
-  document.getElementById('btn-gps').addEventListener('click', detectAndFetchWeather);
+  document.getElementById('btn-gps').addEventListener('click', () => detectAndFetchWeather(true));
   document.getElementById('btn-sources').addEventListener('click', openSourcesModal);
   document.getElementById('btn-open-sources-cat').addEventListener('click', openSourcesModal);
   document.getElementById('close-sources').addEventListener('click', closeSourcesModal);
@@ -550,37 +614,10 @@ const init = () => {
     else { showToast('সোর্স সেভ হয়েছে (ফিড এই মুহূর্তে লোড হয়নি)'); }
   });
 
-  detectAndFetchWeather();
-  fetchLiveGitHubTrending();
+  registerServiceWorker();
+  detectAndFetchWeather(false);
+  fetchLiveGitHubTrending(false);
   state.customSources.forEach((s) => fetchCustomFeed(s));
 };
 
-// Live headlines replace the bundled data.js items when the feed loads; data.js stays as offline fallback.
-const LIVE_FEEDS = [
-  { cat: 'বাংলাদেশ', scope: 'local', source: 'প্রথম আলো', url: 'https://www.prothomalo.com/feed/' },
-  { cat: 'আন্তর্জাতিক', scope: 'world', source: 'বিবিসি বাংলা', url: 'https://feeds.bbci.co.uk/bengali/rss.xml' },
-];
-const fetchLiveNews = async () => {
-  await Promise.all(LIVE_FEEDS.map(async (f) => {
-    try {
-      const res = await fetch(`https://api.rss2json.com/v1/api.json?rss_url=${encodeURIComponent(f.url)}`);
-      if (!res.ok) return;
-      const data = await res.json();
-      if (data.status !== 'ok' || !Array.isArray(data.items) || data.items.length < 3) return;
-      const live = data.items.slice(0, 10).map((item) => ({
-        scope: f.scope, source: f.source,
-        time: item.pubDate ? toBn(item.pubDate.slice(11, 16)) : 'সাম্প্রতিক',
-        title: item.title || 'শিরোনাম নেই',
-        summary: (item.description || '').replace(/<[^>]*>/g, '').trim().slice(0, 130),
-        url: item.link,
-      }));
-      window.CATEGORY_NEWS[f.cat] = [...live, ...window.CATEGORY_NEWS[f.cat]].slice(0, Math.max(10, live.length));
-    } catch {}
-  }));
-  renderHomeNews();
-  renderCategoriesPage();
-};
-
 init();
-fetchLiveNews();
-if ('serviceWorker' in navigator) navigator.serviceWorker.register('./sw.js').catch(() => {});
