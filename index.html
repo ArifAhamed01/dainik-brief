@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="bn" class="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>দৈনিক ব্রিফ — আবহাওয়া, খবর ও টেক আপডেট</title>
+  <link rel="icon" type="image/svg+xml" href="./icon.svg" />
+  <link rel="apple-touch-icon" href="./icon.svg" />
+  <link rel="manifest" href="./manifest.json" />
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['"Noto Sans Bengali"', 'Inter', 'system-ui', 'sans-serif'],
+          }
+        }
+      }
+    };
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Bengali:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body class="bg-slate-50 text-slate-900 dark:bg-slate-950 dark:text-slate-100 antialiased min-h-screen transition-colors duration-200">
+
+  <header class="sticky top-0 z-30 bg-white/90 dark:bg-slate-950/90 backdrop-blur-md border-b border-slate-200/70 dark:border-slate-800/80">
+    <div class="max-w-3xl mx-auto px-4 h-16 flex items-center justify-between gap-2">
+      <div class="min-w-0 flex items-center gap-2.5">
+        <img src="./icon.svg" alt="দৈনিক ব্রিফ আইকন" class="h-9 w-9 rounded-xl shadow-sm shrink-0" />
+        <div class="min-w-0">
+          <h1 class="text-lg font-bold tracking-tight truncate leading-tight">দৈনিক ব্রিফ</h1>
+          <p id="header-date" class="text-[11px] text-slate-500 dark:text-slate-400 truncate">শনিবার, ১৯ ডিসেম্বর ২০২৬</p>
+        </div>
+      </div>
+
+      <div class="flex items-center gap-1.5 shrink-0">
+        <button id="btn-refresh" type="button" title="রিফ্রেশ করুন" aria-label="রিফ্রেশ করুন"
+          class="p-2 rounded-xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 transition">
+          <svg id="refresh-icon" class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 12a9 9 0 1 1-9-9c2.52 0 4.93 1 6.74 2.74L21 8" />
+            <path d="M21 3v5h-5" />
+          </svg>
+        </button>
+
+        <button id="btn-whatsapp" type="button" title="WhatsApp ব্রিফিং" aria-label="WhatsApp ব্রিফিং"
+          class="p-2 rounded-xl border border-emerald-200 dark:border-emerald-900/70 bg-emerald-50 dark:bg-emerald-950/50 text-emerald-700 dark:text-emerald-400 hover:bg-emerald-100 dark:hover:bg-emerald-900/50 transition">
+          <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z" />
+          </svg>
+        </button>
+
+        <button id="btn-sources" type="button" title="কাস্টম সোর্স যোগ করুন" aria-label="কাস্টম সোর্স যোগ করুন"
+          class="p-2 rounded-xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 transition">
+          <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="12" y1="5" x2="12" y2="19" />
+            <line x1="5" y1="12" x2="19" y2="12" />
+          </svg>
+        </button>
+
+        <button id="btn-theme" type="button" title="থিম পরিবর্তন" aria-label="থিম পরিবর্তন"
+          class="p-2 rounded-xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 transition">
+          <svg class="w-4 h-4 hidden dark:block" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="4" /><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41" />
+          </svg>
+          <svg class="w-4 h-4 block dark:hidden" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <div class="max-w-3xl mx-auto px-4 pb-2.5">
+      <nav aria-label="প্রধান নেভিগেশন" class="grid grid-cols-3 gap-1 p-1 rounded-2xl bg-slate-100 dark:bg-slate-900 border border-slate-200/60 dark:border-slate-800 text-xs sm:text-sm font-semibold">
+        <button type="button" data-page="home" class="page-tab py-2 rounded-xl transition bg-white dark:bg-slate-800 text-slate-900 dark:text-white shadow-sm">হোম (টপ ১৪)</button>
+        <button type="button" data-page="categories" class="page-tab py-2 rounded-xl transition text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white">ক্যাটাগরি</button>
+        <button type="button" data-page="tech" class="page-tab py-2 rounded-xl transition text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white">টেক আপডেট</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="max-w-3xl mx-auto px-4 py-5 space-y-6">
+    <div id="page-home" class="space-y-6">
+      <section aria-label="আজকের আবহাওয়া" class="rounded-3xl bg-white dark:bg-slate-900 border border-slate-200/80 dark:border-slate-800 shadow-sm overflow-hidden animate-in-card">
+        <div class="p-5 sm:p-6">
+          <div class="flex items-start justify-between gap-4">
+            <div class="min-w-0">
+              <button id="btn-gps" type="button" class="inline-flex items-center gap-1.5 text-xs font-medium text-slate-500 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white transition">
+                <svg class="w-3.5 h-3.5 text-sky-500 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+                  <circle cx="12" cy="10" r="3" />
+                </svg>
+                <span id="weather-location" class="truncate">ঢাকা, বাংলাদেশ</span>
+                <span id="weather-source-badge" class="ml-1 px-1.5 py-0.5 text-[10px] rounded-full bg-slate-100 dark:bg-slate-800 text-slate-500 dark:text-slate-400">ঢাকা (ডিফল্ট)</span>
+              </button>
+              <div class="mt-2.5 flex items-baseline gap-3">
+                <span id="weather-temp" class="text-5xl font-bold tracking-tight">২০°</span>
+                <div>
+                  <p id="weather-condition" class="text-base font-semibold text-slate-800 dark:text-slate-100">আংশিক রোদ</p>
+                  <p id="weather-range" class="text-xs text-slate-500 dark:text-slate-400">সর্বোচ্চ ২৩° · সর্বনিম্ন ১২° · অনুভূত ২০°</p>
+                </div>
+              </div>
+            </div>
+            <div id="weather-emoji" class="text-4xl sm:text-5xl select-none shrink-0" aria-hidden="true">⛅</div>
+          </div>
+
+          <div class="mt-4 flex flex-wrap gap-x-5 gap-y-1.5 text-xs text-slate-600 dark:text-slate-400">
+            <span id="stat-humidity">আর্দ্রতা: ৫৯%</span>
+            <span id="stat-wind">বাতাস: ৮ কিমি/ঘণ্টা</span>
+            <span id="stat-rain-max" class="hidden">বৃষ্টির সম্ভাবনা: ০%</span>
+            <span id="stat-sun">সূর্যোদয় ০৬:৩৫ · সূর্যাস্ত ১৭:১৫</span>
+          </div>
+
+          <div id="advice-grid" class="mt-5 grid grid-cols-1 gap-3">
+            <div id="card-umbrella" class="hidden rounded-2xl p-3.5 border transition-colors bg-amber-50/80 border-amber-300/80 dark:bg-amber-950/35 dark:border-amber-800/70">
+              <div class="flex items-start gap-3">
+                <span id="icon-umbrella" class="text-xl shrink-0 mt-0.5">☔</span>
+                <div class="min-w-0">
+                  <p class="text-[11px] font-semibold text-amber-700 dark:text-amber-400">ছাতা পরামর্শ</p>
+                  <p id="verdict-umbrella" class="text-sm font-bold text-slate-900 dark:text-white mt-0.5"></p>
+                  <p id="reason-umbrella" class="text-xs text-slate-600 dark:text-slate-300 mt-0.5"></p>
+                </div>
+              </div>
+            </div>
+
+            <div id="card-clothing" class="rounded-2xl p-3.5 border transition-colors bg-sky-50/70 border-sky-200/80 dark:bg-sky-950/30 dark:border-sky-900/60">
+              <div class="flex items-start gap-3">
+                <span id="icon-clothing" class="text-xl shrink-0 mt-0.5">🧥</span>
+                <div class="min-w-0">
+                  <p class="text-[11px] font-semibold text-sky-700 dark:text-sky-400">পোশাক পরামর্শ</p>
+                  <p id="verdict-clothing" class="text-sm font-bold text-slate-900 dark:text-white mt-0.5">সকালে ও রাতে হালকা শীতের পোশাক নিন</p>
+                  <p id="reason-clothing" class="text-xs text-slate-600 dark:text-slate-300 mt-0.5">দিনে আরামদায়ক হলেও সন্ধ্যার পর তাপমাত্রা ১২° পর্যন্ত নেমে আসবে।</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="border-t border-slate-100 dark:border-slate-800/80 bg-slate-50/70 dark:bg-slate-900/60 px-5 sm:px-6 py-3.5">
+          <div class="flex items-center justify-between gap-2 mb-2.5">
+            <p id="hourly-heading" class="text-xs font-semibold text-slate-700 dark:text-slate-200">সারাদিনের আবহাওয়া</p>
+            <span id="rain-window-badge" class="hidden text-xs font-semibold text-amber-700 dark:text-amber-400 text-right"></span>
+          </div>
+          <div id="hourly-strip" class="flex gap-2 overflow-x-auto no-scrollbar pb-1"></div>
+        </div>
+      </section>
+
+      <section aria-label="আজকের প্রধান ১৪টি খবর" class="space-y-3.5">
+        <div class="flex items-center justify-between gap-3">
+          <h2 class="text-base font-bold tracking-tight">আজকের প্রধান খবর (টপ ১৪)</h2>
+          <button id="btn-go-tech" type="button" class="text-xs font-semibold text-indigo-600 dark:text-indigo-400 hover:underline">টেক ও AI আপডেট →</button>
+        </div>
+
+        <div id="home-scope-tabs" class="grid grid-cols-4 gap-1 p-1 rounded-2xl bg-slate-200/70 dark:bg-slate-900 border border-transparent dark:border-slate-800 text-xs font-medium">
+          <button type="button" data-hscope="all" class="hscope-tab py-2 rounded-xl transition bg-white dark:bg-slate-800 text-slate-900 dark:text-white shadow-sm">সব (১৪)</button>
+          <button type="button" data-hscope="local" class="hscope-tab py-2 rounded-xl transition text-slate-600 dark:text-slate-400">বাংলাদেশ (৭)</button>
+          <button type="button" data-hscope="world" class="hscope-tab py-2 rounded-xl transition text-slate-600 dark:text-slate-400">আন্তর্জাতিক (৭)</button>
+          <button type="button" data-hscope="custom" class="hscope-tab py-2 rounded-xl transition text-slate-600 dark:text-slate-400">আমার সোর্স (০)</button>
+        </div>
+
+        <div id="home-news-list" class="space-y-2.5"></div>
+      </section>
+    </div>
+
+    <div id="page-categories" class="hidden space-y-4">
+      <div class="flex items-center justify-between gap-2">
+        <div>
+          <h2 class="text-base font-bold">ক্যাটাগরি অনুযায়ী খবর</h2>
+          <p class="text-xs text-slate-500 dark:text-slate-400">প্রতিটি ক্যাটাগরিতে কমপক্ষে ১০টি নির্বাচিত খবর</p>
+        </div>
+        <button id="btn-open-sources-cat" type="button" class="text-xs font-medium text-slate-600 dark:text-slate-300 border border-slate-200 dark:border-slate-700 px-3 py-1.5 rounded-xl hover:bg-slate-100 dark:hover:bg-slate-800 transition">+ সোর্স</button>
+      </div>
+      <div id="cat-pills" class="flex gap-2 overflow-x-auto no-scrollbar pb-1"></div>
+      <div id="cat-news-list" class="space-y-2.5"></div>
+    </div>
+
+    <div id="page-tech" class="hidden space-y-6">
+      <div class="flex items-center justify-between gap-2">
+        <div>
+          <h2 class="text-base font-bold">টেক আপডেট — AI ও GitHub ট্রেন্ডিং</h2>
+          <p class="text-xs text-slate-500 dark:text-slate-400">শীর্ষ ট্রেন্ডিং AI নিউজ ও ওপেন-সোর্স রিপোজিটরি</p>
+        </div>
+        <span class="px-2 py-0.5 text-[10px] font-semibold rounded-full bg-indigo-50 text-indigo-700 dark:bg-indigo-950/60 dark:text-indigo-300">ডিসেম্বর ২০২৬</span>
+      </div>
+
+      <section aria-label="ট্রেন্ডিং GitHub রিপোজিটরি" class="space-y-3">
+        <div class="flex items-center justify-between">
+          <h3 class="text-sm font-bold flex items-center gap-2">
+            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5C5.65.5.5 5.65.5 12a11.5 11.5 0 0 0 7.86 10.92c.58.1.79-.25.79-.56v-2c-3.2.7-3.87-1.54-3.87-1.54-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.23-1.28-5.23-5.68 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11 11 0 0 1 5.79 0c2.2-1.49 3.18-1.18 3.18-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.41-2.69 5.39-5.25 5.67.41.36.78 1.06.78 2.13v3.16c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/></svg>
+            ট্রেন্ডিং GitHub রিপোজিটরি (১০)
+          </h3>
+          <a href="https://github.com/trending" target="_blank" rel="noopener noreferrer" class="text-[11px] font-semibold text-slate-500 hover:text-slate-900 dark:hover:text-white">সব দেখুন →</a>
+        </div>
+        <div id="github-list" class="grid grid-cols-1 sm:grid-cols-2 gap-2.5"></div>
+      </section>
+
+      <section aria-label="ট্রেন্ডিং AI নিউজ" class="space-y-3">
+        <div class="flex items-center justify-between">
+          <h3 class="text-sm font-bold">শীর্ষ ট্রেন্ডিং AI নিউজ (১০)</h3>
+          <span class="text-[10px] text-slate-400">নির্বাচিত হাইলাইটস</span>
+        </div>
+        <div id="ai-news-list" class="space-y-2.5"></div>
+      </section>
+    </div>
+
+    <footer class="pt-4 pb-8 text-center text-[11px] text-slate-400 dark:text-slate-500 space-y-1">
+      <p id="last-updated">সর্বশেষ আপডেট: শনিবার, ১৯ ডিসেম্বর ২০২৬</p>
+      <p>লাইভ আবহাওয়া: Open-Meteo (GPS অটো-ডিটেক্ট) · GitHub ট্রেন্ডিং: GitHub API</p>
+    </footer>
+  </main>
+
+  <div id="modal-sources" class="fixed inset-0 z-50 hidden items-end sm:items-center justify-center bg-slate-950/50 backdrop-blur-xs p-0 sm:p-4">
+    <div class="w-full max-w-md bg-white dark:bg-slate-900 rounded-t-3xl sm:rounded-3xl border border-slate-200 dark:border-slate-800 shadow-2xl overflow-hidden max-h-[88vh] flex flex-col">
+      <div class="px-5 py-4 border-b border-slate-100 dark:border-slate-800 flex items-center justify-between">
+        <div>
+          <h3 class="text-base font-bold">কাস্টম সোর্স যোগ করুন (ঐচ্ছিক)</h3>
+          <p class="text-xs text-slate-500 dark:text-slate-400">আপনার পছন্দের যেকোনো RSS ফিড যোগ করুন</p>
+        </div>
+        <button id="close-sources" type="button" aria-label="বন্ধ করুন" class="p-1.5 rounded-xl text-slate-500 hover:bg-slate-100 dark:hover:bg-slate-800">
+          <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18" /><line x1="6" y1="6" x2="18" y2="18" /></svg>
+        </button>
+      </div>
+      <div class="p-5 overflow-y-auto space-y-5">
+        <form id="form-add-source" class="space-y-3">
+          <div>
+            <label for="src-name" class="block text-xs font-medium text-slate-600 dark:text-slate-300 mb-1">সোর্সের নাম</label>
+            <input id="src-name" type="text" required placeholder="যেমন: প্রথম আলো / BBC বাংলা" class="w-full px-3.5 py-2.5 text-sm rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-950" />
+          </div>
+          <div>
+            <label for="src-url" class="block text-xs font-medium text-slate-600 dark:text-slate-300 mb-1">RSS Feed URL</label>
+            <input id="src-url" type="url" required placeholder="https://feeds.bbci.co.uk/bengali/rss.xml" class="w-full px-3.5 py-2.5 text-sm rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-950" />
+          </div>
+          <div class="grid grid-cols-2 gap-3">
+            <div>
+              <label for="src-scope" class="block text-xs font-medium text-slate-600 dark:text-slate-300 mb-1">ধরন</label>
+              <select id="src-scope" class="w-full px-3 py-2.5 text-sm rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-950">
+                <option value="local">বাংলাদেশ</option>
+                <option value="world">আন্তর্জাতিক</option>
+              </select>
+            </div>
+            <div>
+              <label for="src-cat" class="block text-xs font-medium text-slate-600 dark:text-slate-300 mb-1">ক্যাটাগরি</label>
+              <input id="src-cat" type="text" placeholder="যেমন: প্রযুক্তি ও AI" value="সাধারণ" class="w-full px-3.5 py-2.5 text-sm rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-950" />
+            </div>
+          </div>
+          <button type="submit" class="w-full py-2.5 rounded-xl bg-slate-900 text-white dark:bg-white dark:text-slate-900 text-sm font-semibold hover:opacity-90 transition">সোর্স সংরক্ষণ ও লোড করুন</button>
+        </form>
+        <div>
+          <p class="text-xs font-semibold text-slate-500 dark:text-slate-400 mb-2">সংরক্ষিত কাস্টম সোর্স</p>
+          <div id="saved-sources-list" class="space-y-2 text-xs"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div id="modal-whatsapp" class="fixed inset-0 z-50 hidden items-end sm:items-center justify-center bg-slate-950/50 backdrop-blur-xs p-0 sm:p-4">
+    <div class="w-full max-w-md bg-white dark:bg-slate-900 rounded-t-3xl sm:rounded-3xl border border-slate-200 dark:border-slate-800 shadow-2xl overflow-hidden max-h-[88vh] flex flex-col">
+      <div class="px-5 py-4 border-b border-slate-100 dark:border-slate-800 flex items-center justify-between">
+        <div>
+          <h3 class="text-base font-bold">WhatsApp ডেইলি ব্রিফিং</h3>
+          <p class="text-xs text-slate-500 dark:text-slate-400">এক ক্লিকে আজকের সারসংক্ষেপ পাঠান</p>
+        </div>
+        <button id="close-whatsapp" type="button" aria-label="বন্ধ করুন" class="p-1.5 rounded-xl text-slate-500 hover:bg-slate-100 dark:hover:bg-slate-800">
+          <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18" /><line x1="6" y1="6" x2="18" y2="18" /></svg>
+        </button>
+      </div>
+      <div class="p-5 overflow-y-auto space-y-4">
+        <pre id="wa-preview" class="whitespace-pre-wrap font-sans text-xs leading-relaxed p-3.5 rounded-2xl bg-slate-50 dark:bg-slate-950 border border-slate-200 dark:border-slate-800 text-slate-700 dark:text-slate-300 max-h-60 overflow-y-auto"></pre>
+        <div class="grid grid-cols-2 gap-2.5">
+          <button id="btn-wa-copy" type="button" class="py-2.5 px-3 rounded-xl border border-slate-200 dark:border-slate-700 text-sm font-semibold hover:bg-slate-100 dark:hover:bg-slate-800 transition">টেক্সট কপি করুন</button>
+          <a id="btn-wa-send" href="#" target="_blank" rel="noopener noreferrer" class="py-2.5 px-3 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-sm font-semibold text-center transition">WhatsApp-এ পাঠান</a>
+        </div>
+        <details class="rounded-2xl border border-slate-200 dark:border-slate-800 p-3.5 text-xs text-slate-600 dark:text-slate-400">
+          <summary class="font-semibold text-slate-800 dark:text-slate-200 cursor-pointer">স্বয়ংক্রিয় সকালের পুশ নোটিফিকেশন সেটআপ গাইড</summary>
+          <p class="mt-2 leading-relaxed">প্রতিদিন সকালে অটোমেটিক মেসেজ পেতে <strong>n8n</strong>, <strong>Make</strong> বা <strong>GitHub Actions</strong>-এ সকাল ৭:৩০ টায় একটি Schedule ট্রিগার সেট করে <strong>CallMeBot WhatsApp API</strong> অথবা <strong>WhatsApp Business Cloud API</strong>-তে Open-Meteo আবহাওয়া ও RSS ডেটা পাঠাতে পারেন।</p>
+        </details>
+      </div>
+    </div>
+  </div>
+
+  <div id="toast" class="fixed bottom-5 left-1/2 -translate-x-1/2 z-[60] pointer-events-none opacity-0 transition-opacity duration-200">
+    <div id="toast-text" class="px-4 py-2 rounded-full bg-slate-900 dark:bg-white text-white dark:text-slate-900 text-xs font-medium shadow-lg"></div>
+  </div>
+
+  <script src="./data.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>
