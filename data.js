@@ -1,4 +1,4 @@
-// Auto-updated by GitHub Actions on 2026-12-19 09:56 UTC
+// Auto-updated by GitHub Actions on 2026-12-19 15:06 UTC
 
 window.FALLBACK_WEATHER = {
   location: 'ঢাকা, বাংলাদেশ',
@@ -35,6 +35,54 @@ window.CATEGORY_NEWS = {
       "scope": "local",
       "source": "BBC বাংলা",
       "time": "১৯ ডিসেম্বর",
+      "title": "আওয়ামী লীগের সঙ্গে পুলিশ-বিজিবির সংঘর্ষে অন্তত পাঁচ জন নিহত",
+      "summary": "ঢাকা-বরিশাল মহাসড়কের টেকেরহাট ও বড়ইতলা এলাকায় কার্যক্রম নিষিদ্ধ আওয়ামী লীগের নেতাকর্মীদের সঙ্গে পুলিশ-বিজিবির ব্যাপক সংঘর্ষে অন্তত পাঁচ জন নিহত হয়েছে বলে জানা গ",
+      "url": "https://www.bbc.com/bengali/articles/c8p3v3xl47xpo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "scope": "local",
+      "source": "প্রথম আলো",
+      "time": "১৯ ডিসেম্বর",
+      "title": "নবম প্রজন্মের টয়োটা হাইলাক্স গাড়ি বাজারে, দাম ৯৩–৯৭ লাখ টাকা",
+      "summary": "",
+      "url": "https://www.prothomalo.com/business/industry/uc0m2kmq2g"
+    },
+    {
+      "scope": "local",
+      "source": "ঢাকা পোস্ট",
+      "time": "১৯ ডিসেম্বর",
+      "title": "বাংলাদেশকে শিক্ষা হাবে পরিণত করা হবে : শিক্ষামন্ত্রী",
+      "summary": "",
+      "url": "https://www.dhakapost.com/national/506508"
+    },
+    {
+      "scope": "local",
+      "source": "BBC বাংলা",
+      "time": "১৯ ডিসেম্বর",
+      "title": "আবার আলোচনায় তারেক রহমানের ভারত সফর",
+      "summary": "এর আগে গত অগাস্টে প্রধানমন্ত্রীর ভারত সফরের জন্য অনুকূল পরিবেশের শর্ত হিসেবে ঢাকার দিক থেকে সাবেক প্রধানমন্ত্রী শেখ হাসিনা ও ভারতে আটক শরীফ ওসমান হাদি হত্যায় অভ",
+      "url": "https://www.bbc.com/bengali/articles/cm5y1yp5pyeeo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "scope": "local",
+      "source": "প্রথম আলো",
+      "time": "১৯ ডিসেম্বর",
+      "title": "গুপ্তচরবৃত্তি ও রাষ্ট্রের তথ্য পাচারের অভিযোগ তিনজনের ৭ দিনের রিমান্ড",
+      "summary": "",
+      "url": "https://www.prothomalo.com/bangladesh/hoszv3klow"
+    },
+    {
+      "scope": "local",
+      "source": "ঢাকা পোস্ট",
+      "time": "১৯ ডিসেম্বর",
+      "title": "যে ফ্যাসিস্টকে হটিয়েছি, তারা ফিরে আসার পাঁয়তারা করছে : প্রতিমন্ত্রী অমিত",
+      "summary": "",
+      "url": "https://www.dhakapost.com/country/506507"
+    },
+    {
+      "scope": "local",
+      "source": "BBC বাংলা",
+      "time": "১৯ ডিসেম্বর",
       "title": "আওয়ামী লীগ নেতা ধরতে রাতে মব, মামলা ও গ্রেফতার নিয়ে উদ্বেগ",
       "summary": "রাজনৈতিক দলের নেতাকর্মীরা কেন আইনশৃঙ্খলা রক্ষাকারী বাহিনীর ভূমিকা পালন করছেন, সেই প্রশ্ন উঠছে। যদিও বিএনপি নেতারা দাবি করছেন, কাউকে ধরতে গভীর রাতে বাড়িতে হানা দ",
       "url": "https://www.bbc.com/bengali/articles/cq4gnnl45kjxo?at_medium=RSS&at_campaign=rss"
@@ -43,17 +91,17 @@ window.CATEGORY_NEWS = {
       "scope": "local",
       "source": "প্রথম আলো",
       "time": "১৯ ডিসেম্বর",
-      "title": "‘আর পারছি না’ মনে হলে: সুরা বাকারার শেষ দুই আয়াত যে আশ্বাস দেয়",
+      "title": "আরাকান আর্মি–নেইবার–বম মিলে ট্রায়াঙ্গুলার প্রেমের কাহিনি: স্বরাষ্ট্রমন্ত্রী",
       "summary": "",
-      "url": "https://www.prothomalo.com/religion/islam/8a745aso53"
+      "url": "https://www.prothomalo.com/video/bangladesh/8an7qvllu8"
     },
     {
       "scope": "local",
       "source": "ঢাকা পোস্ট",
       "time": "১৯ ডিসেম্বর",
-      "title": "সারা জীবনে যা আয় করেছেন কোহলি, তার দ্বিগুণ দিতে রাজি পিএসএল",
+      "title": "ফিক্সিং ইস্যুতে গণমাধ্যমের সঙ্গে মত বিনিময় সভা করবেন তাবিথ",
       "summary": "",
-      "url": "https://www.dhakapost.com/sports/506432"
+      "url": "https://www.dhakapost.com/sports/506506"
     },
     {
       "scope": "local",
@@ -67,68 +115,36 @@ window.CATEGORY_NEWS = {
       "scope": "local",
       "source": "প্রথম আলো",
       "time": "১৯ ডিসেম্বর",
-      "title": "মুক্তিযুদ্ধে ভারত সাহায্য না করলে স্বাধীন হতে পারতাম না, এটা বিশ্বাস করি না: জামায়াত আমির",
-      "summary": "মুক্তিযুদ্ধে ভারতের ভূমিকা প্রসঙ্গে শফিকুর রহমান বলেন, ‘এই যুদ্ধ শুরু করেনি ভারত, শেষ সুযোগটা নিয়েছে। শুরু করেছিল এ দেশের মানুষ, জীবন দিয়েছে এ দেশের মানুষ।’",
-      "url": "https://www.prothomalo.com/politics/tqitcmaapq"
+      "title": "নদে গোসলে নেমে তলিয়ে যান, সাড়ে ৩ ঘণ্টা পর উদ্ধার বুয়েটের অধ্যাপকের ছেলের নিথর দেহ",
+      "summary": "পানিতে ডুবে মারা যাওয়া রাইয়ান বাংলাদেশ প্রকৌশল বিশ্ববিদ্যালয়ের (বুয়েট) গণিত বিভাগের অধ্যাপক মনিরুল আলম সরকারের ছেলে।",
+      "url": "https://www.prothomalo.com/bangladesh/district/b44uv01xn0"
     },
     {
       "scope": "local",
       "source": "ঢাকা পোস্ট",
       "time": "১৯ ডিসেম্বর",
-      "title": "গুলির ঘটনায় মুখ খুললেন গুরু রনধাওয়া",
+      "title": "আ.লীগ এখন মরা সাপ, তাদের নিয়ে কথা বলা মানে সময় নষ্ট",
       "summary": "",
-      "url": "https://www.dhakapost.com/entertainment/506431"
-    },
-    {
-      "scope": "local",
-      "source": "BBC বাংলা",
-      "time": "১৯ ডিসেম্বর",
-      "title": "আগামী এক বছরে ধাপে ধাপে লেবানন ছাড়বে জাতিসংঘের শান্তিরক্ষীরা",
-      "summary": "সাম্প্রতিক মাসগুলোতে লেবানন ও ইসরায়েলের সেনাবাহিনীর মধ্যে সংঘাত এড়াতে সমন্বয় প্রক্রিয়ার অংশ হিসেবে কাজ করেছে শান্তিরক্ষীরা। পাশাপাশি দখলকৃত এলাকায় এখনো জনবসতি র",
-      "url": "https://www.bbc.com/bengali/articles/cke898282jp1o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "scope": "local",
-      "source": "প্রথম আলো",
-      "time": "১৯ ডিসেম্বর",
-      "title": "হামলার পেছনে রাষ্ট্রীয় পৃষ্ঠপোষকতা ছিল",
-      "summary": "হামলাকারীর সংখ্যা খুব বেশি ছিল না। অথচ তারা যখন অগ্নিসংযোগ ও ধ্বংসযজ্ঞ চালাচ্ছিল, তখন ঘটনাস্থলে পুলিশ ও সেনাবাহিনীর সদস্যরা উপস্থিত ছিলেন।",
-      "url": "https://www.prothomalo.com/bangladesh/v7aqk2lkv3"
-    },
-    {
-      "scope": "local",
-      "source": "ঢাকা পোস্ট",
-      "time": "১৯ ডিসেম্বর",
-      "title": "মাদারীপুর ও ফরিদপুরে গুলিবিদ্ধ দুই যুবক ঢামেকে",
-      "summary": "",
-      "url": "https://www.dhakapost.com/national/506430"
-    },
-    {
-      "scope": "local",
-      "source": "BBC বাংলা",
-      "time": "১৯ ডিসেম্বর",
-      "title": "পত্রিকা: 'হেলিকপ্টার ঠেকাতে মাঠে মাঠে বাঁশ পুঁতেছে বিজিবি'",
-      "summary": "শনিবার ঢাকা থেকে প্রকাশিত পত্রিকায় শেখ হাসিনার ফেরার ঘোষণাকে কেন্দ্র করে যশোরে মাঠে মাঠে বাঁশ পুতে রাখা; মবে জড়িতদের বিরুদ্ধে ব্যবস্থা না নিয়ে উল্টো তাদের হাতে ",
-      "url": "https://www.bbc.com/bengali/articles/cw8r7rjk1zr6o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "scope": "local",
-      "source": "প্রথম আলো",
-      "time": "১৯ ডিসেম্বর",
-      "title": "রিপলি’স বিলিভ ইট অর নট!",
-      "summary": "ব্যাগটি তাঁর শরীর থেকে মাত্র কয়েক ইঞ্চি দূরে এসে পড়ে।",
-      "url": "https://www.prothomalo.com/fun/d7elgwhwfz"
-    },
-    {
-      "scope": "local",
-      "source": "ঢাকা পোস্ট",
-      "time": "১৯ ডিসেম্বর",
-      "title": "গ্রামীণ অর্থনীতিকে চাঙ্গা করতেই খাল খনন প্রকল্প : পানিসম্পদ মন্ত্রী",
-      "summary": "",
-      "url": "https://www.dhakapost.com/country/506429"
+      "url": "https://www.dhakapost.com/country/506505"
     }
   ],
   "আন্তর্জাতিক": [
+    {
+      "scope": "world",
+      "source": "BBC World",
+      "time": "১৯ ডিসেম্বর",
+      "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
+      "summary": "Concern has been growing across Europe over Russian hybrid attacks against countries backing Ukraine.",
+      "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "scope": "world",
+      "source": "Al Jazeera",
+      "time": "১৯ ডিসেম্বর",
+      "title": "Liverpool vs Tottenham Hotspur LIVE: Premier League",
+      "summary": "Follow updates from the Premier League clash, including the build-up, analysis and live text commentary of the game.",
+      "url": "https://www.aljazeera.com/sports/liveblog/2026/12/19/liverpool-vs-tottenham-hotspur-live-premier-league?traffic_source=rss"
+    },
     {
       "scope": "world",
       "source": "BBC World",
@@ -141,41 +157,9 @@ window.CATEGORY_NEWS = {
       "scope": "world",
       "source": "Al Jazeera",
       "time": "১৯ ডিসেম্বর",
-      "title": "Trump threatens to pull US troops from South Korea over trade deficit",
-      "summary": "The US president says he will pull the troops out unless the two can reach a deal on trade and military costs.",
-      "url": "https://www.aljazeera.com/news/2026/12/19/trump-threatens-to-pull-us-troops-from-south-korea-over-trade-deficit?traffic_source=rss"
-    },
-    {
-      "scope": "world",
-      "source": "BBC World",
-      "time": "১৯ ডিসেম্বর",
-      "title": "Chinese premiere of Dune: Part Three cancelled",
-      "summary": "Cinemas in several Chinese cities have also pulled advance screenings.",
-      "url": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "scope": "world",
-      "source": "Al Jazeera",
-      "time": "১৯ ডিসেম্বর",
-      "title": "‘We need justice’: Families mourn Nepali soldiers killed by Israel in Syria",
-      "summary": "Relatives of four Nepali peacekeepers killed in Israeli attack on UN post in southern Syria demand accountability.",
-      "url": "https://www.aljazeera.com/features/2026/12/19/we-need-justice-families-mourn-nepali-troops-killed-by-israel-in-syria?traffic_source=rss"
-    },
-    {
-      "scope": "world",
-      "source": "BBC World",
-      "time": "১৯ ডিসেম্বর",
-      "title": "US says thousands of Somali refugees could be deported",
-      "summary": "The State Department claims Somali refugees present a \"persistent terrorist threat\" to the US.",
-      "url": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "scope": "world",
-      "source": "Al Jazeera",
-      "time": "১৯ ডিসেম্বর",
-      "title": "Israel launches large-scale ‘military operation’ in occupied West Bank",
-      "summary": "Israeli forces have launched raids across the occupied West Bank, disrupting life for over two million.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/israel-launches-large-scale-military-operation-in-occupied-west-bank?traffic_source=rss"
+      "title": "Mahjong revival: Why young Americans are trading phones for tiles",
+      "summary": "Young players are filling mahjong tables across the US, saying it’s a great excuse to look up and talk.",
+      "url": "https://www.aljazeera.com/features/longform/2026/12/19/mahjong-revival-why-young-americans-are-trading-phones-for-tiles?traffic_source=rss"
     },
     {
       "scope": "world",
@@ -189,41 +173,57 @@ window.CATEGORY_NEWS = {
       "scope": "world",
       "source": "Al Jazeera",
       "time": "১৯ ডিসেম্বর",
-      "title": "Israeli army shuts roads, tightens restrictions across occupied West Bank",
-      "summary": "Israeli forces impose widespread restrictions on movement across the territory, claiming unspecified 'security threats'.",
-      "url": "https://www.aljazeera.com/news/2026/12/19/israeli-army-shuts-roads-tightens-restrictions-across-occupied-west-bank?traffic_source=rss"
+      "title": "Russian strike kills a child in Ukraine’s Zaporizhzhia",
+      "summary": "Russian strike kills a child in Ukraine’s Zaporizhzhia",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/russian-strike-kills-a-child-in-ukraines-zaporizhzhia?traffic_source=rss"
     },
     {
       "scope": "world",
       "source": "BBC World",
       "time": "১৯ ডিসেম্বর",
-      "title": "'Spirit just fell out of my body' - Rihanna details crawling on floor as gunfire hit LA home in new testimony",
-      "summary": "The newly unsealed court records also detail the suspect's possible motive and evidence from authorities alleging she used ChatGPT to plan the attack.",
-      "url": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&at_campaign=rss"
+      "title": "Sydney to host William's environmental Earthshot Prize in 2027",
+      "summary": "The Prince of Wales says the region \"is on the frontline of so many of the challenges our planet faces\".",
+      "url": "https://www.bbc.co.uk/news/articles/c9m2j2kre53po?at_medium=RSS&at_campaign=rss"
     },
     {
       "scope": "world",
       "source": "Al Jazeera",
       "time": "১৯ ডিসেম্বর",
-      "title": "Somali refugees in the US face deportation under new plans",
-      "summary": "US Secretary of State Marco Rubio has cleared the way to deport thousands of Somali refugees without a green card.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/somali-refugees-in-the-us-face-deportation-under-new-plans?traffic_source=rss"
+      "title": "Nepal, Syria press Israel for accountability over peacekeepers’ deaths",
+      "summary": "Nepal and Syria are demanding accountability from Israel over the killing of four Nepali peacekeepers this week.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/nepal-syria-press-israel-for-accountability-over-peacekeepers-deaths?traffic_source=rss"
     },
     {
       "scope": "world",
       "source": "BBC World",
       "time": "১৯ ডিসেম্বর",
-      "title": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster",
-      "summary": "Gannon Ken Van Dyke was acquitted on four other charges, including using confidential information unlawfully to bet on the Venezuelan leader's capture.",
-      "url": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o?at_medium=RSS&at_campaign=rss"
+      "title": "US says thousands of Somali refugees could be deported",
+      "summary": "The State Department claims Somali refugees present a \"persistent terrorist threat\" to the US.",
+      "url": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss"
     },
     {
       "scope": "world",
       "source": "Al Jazeera",
       "time": "১৯ ডিসেম্বর",
-      "title": "Amid the rubble, Gaza’s ‘red gold’ strawberries grow again",
-      "summary": "Hashem Khudair's modest strawberry farm seeks to revive Gaza's agricultural spirit after years of destruction from war.",
-      "url": "https://www.aljazeera.com/features/2026/12/19/amid-the-rubble-gazas-red-gold-strawberries-grow-again?traffic_source=rss"
+      "title": "Is Israel funding five Palestinian armed groups accused of Gaza war crimes?",
+      "summary": "Israel alleged to provide the groups combatting Hamas with financing, intelligence, tactical equipment and drones.",
+      "url": "https://www.aljazeera.com/news/2026/12/19/is-israel-funding-five-palestinian-armed-groups-accused-of-gaza-war-crimes?traffic_source=rss"
+    },
+    {
+      "scope": "world",
+      "source": "BBC World",
+      "time": "১৯ ডিসেম্বর",
+      "title": "Release of new Epstein files faces uncertain path even with new law, legal experts say",
+      "summary": "The Trump administration has threatened a legal fight over the new Epstein law - and legal experts say it could delay any new revelations in the case.",
+      "url": "https://www.bbc.co.uk/news/articles/cwx2e25pp62vo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "scope": "world",
+      "source": "Al Jazeera",
+      "time": "১৯ ডিসেম্বর",
+      "title": "Iran targets ship-to-ship transfers – can it drive down Hormuz shipping?",
+      "summary": "The IRGC says tankers swapping cargo at sea will be watched 'with greater sensitivity and seriousness'.",
+      "url": "https://www.aljazeera.com/news/2026/12/19/iran-targets-ship-to-ship-transfers-can-it-drive-down-hormuz-shipping?traffic_source=rss"
     }
   ],
   "অর্থনীতি": [
@@ -239,9 +239,9 @@ window.CATEGORY_NEWS = {
       "scope": "local",
       "source": "The Daily Star",
       "time": "১৯ ডিসেম্বর",
-      "title": "MGI sponsors BUET's 8th international chemical engineering conference",
-      "summary": "The three-day conference was inaugurated at the BUET Council Building by Iqbal Hasan Mahmud, minister of power, energy and mineral resources, as the chief guest",
-      "url": "https://www.thedailystar.net/business/organisation-news/news/mgi-sponsors-buets-8th-international-chemical-engineering-conference-4364561"
+      "title": "Anwar Group brings Leapmotor electric SUVs to Bangladesh",
+      "summary": "Anwar Group introduced the electric vehicle brand Leapmotor to Bangladesh on 17 December 2026, launching the midsize C10 and compact B10 SUVs in Dhaka.",
+      "url": "https://www.thedailystar.net/business/organisation-news/press-releases/news/anwar-group-brings-leapmotor-electric-suvs-bangladesh-4364661"
     },
     {
       "scope": "world",
@@ -255,9 +255,9 @@ window.CATEGORY_NEWS = {
       "scope": "local",
       "source": "The Daily Star",
       "time": "১৯ ডিসেম্বর",
-      "title": "Toyota Bangladesh introduces new Hilux, reintroduces Yaris Cross Hybrid",
-      "summary": "The initiatives mark a significant milestone for the company, the sole official and authorised distributor of brand-new Toyota vehicles, Toyota Genuine Parts, a",
-      "url": "https://www.thedailystar.net/business/organisation-news/news/toyota-bangladesh-introduces-new-hilux-reintroduces-yaris-cross-hybrid-4364551"
+      "title": "MGI sponsors BUET's 8th international chemical engineering conference",
+      "summary": "The three-day conference was inaugurated at the BUET Council Building by Iqbal Hasan Mahmud, minister of power, energy and mineral resources, as the chief guest",
+      "url": "https://www.thedailystar.net/business/organisation-news/news/mgi-sponsors-buets-8th-international-chemical-engineering-conference-4364561"
     },
     {
       "scope": "world",
@@ -271,9 +271,9 @@ window.CATEGORY_NEWS = {
       "scope": "local",
       "source": "The Daily Star",
       "time": "১৯ ডিসেম্বর",
-      "title": "US agrees to extend Trump tariff refunds for smaller importers",
-      "summary": "The government is considering appealing Eaton's earlier ruling that allowed importers who had not individually sued to seek refunds, according to its court fili",
-      "url": "https://www.thedailystar.net/business/news/us-agrees-extend-trump-tariff-refunds-smaller-importers-4364531"
+      "title": "Toyota Bangladesh introduces new Hilux, reintroduces Yaris Cross Hybrid",
+      "summary": "The initiatives mark a significant milestone for the company, the sole official and authorised distributor of brand-new Toyota vehicles, Toyota Genuine Parts, a",
+      "url": "https://www.thedailystar.net/business/organisation-news/news/toyota-bangladesh-introduces-new-hilux-reintroduces-yaris-cross-hybrid-4364551"
     },
     {
       "scope": "world",
@@ -287,9 +287,9 @@ window.CATEGORY_NEWS = {
       "scope": "local",
       "source": "The Daily Star",
       "time": "১৯ ডিসেম্বর",
-      "title": "US consumer sentiment improves in December, but inflation concerns remain",
-      "summary": "For the first time this year, the share of consumers expressing uncertainty over business conditions in the next 12 months outnumbered those expecting poor cond",
-      "url": "https://www.thedailystar.net/business/news/us-consumer-sentiment-improves-december-inflation-concerns-remain-4364526"
+      "title": "US agrees to extend Trump tariff refunds for smaller importers",
+      "summary": "The government is considering appealing Eaton's earlier ruling that allowed importers who had not individually sued to seek refunds, according to its court fili",
+      "url": "https://www.thedailystar.net/business/news/us-agrees-extend-trump-tariff-refunds-smaller-importers-4364531"
     },
     {
       "scope": "world",
@@ -303,9 +303,9 @@ window.CATEGORY_NEWS = {
       "scope": "local",
       "source": "The Daily Star",
       "time": "১৯ ডিসেম্বর",
-      "title": "Trump says Bessent, Lutnick 'straightened out' China chip export dispute",
-      "summary": "Trump's comments, made to reporters at his Mar-a-Lago estate in Florida, followed an unusually public feud between the two senior cabinet officials over the adm",
-      "url": "https://www.thedailystar.net/business/news/trump-says-bessent-lutnick-straightened-out-china-chip-export-dispute-4364521"
+      "title": "US consumer sentiment improves in December, but inflation concerns remain",
+      "summary": "For the first time this year, the share of consumers expressing uncertainty over business conditions in the next 12 months outnumbered those expecting poor cond",
+      "url": "https://www.thedailystar.net/business/news/us-consumer-sentiment-improves-december-inflation-concerns-remain-4364526"
     },
     {
       "scope": "world",
@@ -319,9 +319,9 @@ window.CATEGORY_NEWS = {
       "scope": "local",
       "source": "The Daily Star",
       "time": "১৯ ডিসেম্বর",
-      "title": "How plastic waste becomes pipes, chairs and exports",
-      "summary": "Collectors, scrap dealers and processors feed a growing plastic recycling industry estimated at over Tk 2,000cr",
-      "url": "https://www.thedailystar.net/business/news/how-plastic-waste-becomes-pipes-chairs-and-exports-4364266"
+      "title": "Trump says Bessent, Lutnick 'straightened out' China chip export dispute",
+      "summary": "Trump's comments, made to reporters at his Mar-a-Lago estate in Florida, followed an unusually public feud between the two senior cabinet officials over the adm",
+      "url": "https://www.thedailystar.net/business/news/trump-says-bessent-lutnick-straightened-out-china-chip-export-dispute-4364521"
     }
   ],
   "খেলাধুলা": [
@@ -329,97 +329,97 @@ window.CATEGORY_NEWS = {
       "scope": "world",
       "source": "BBC Sport",
       "time": "১৯ ডিসেম্বর",
-      "title": "Muller helps Vancouver Whitecaps win first MLS Cup",
-      "summary": "Former Germany forward Thomas Muller helps Vancouver Whitecaps claim their first MLS Cup with a 1-0 win against New England Revolution.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cmx272925q9do?at_medium=RSS&at_campaign=rss"
+      "title": "Funeral home worker Sevada aiming to shock Littler",
+      "summary": "American funeral home worker Adam Sevada says \"anyone can be beaten on the day\" as he prepares to take on Luke Littler in the second round of the PDC World Dart",
+      "url": "https://www.bbc.co.uk/sport/darts/articles/c6e9k9ynypgpo?at_medium=RSS&at_campaign=rss"
     },
     {
       "scope": "local",
       "source": "The Daily Star",
       "time": "১৯ ডিসেম্বর",
-      "title": "Head hits fifth straight Adelaide ton, Inglis misses out as NZ lead",
-      "summary": "Head's 14th Test century ended soon before tea on 151 when he played on to New Zealand's best bowler Nathan Smith, who took 5-45.",
-      "url": "https://www.thedailystar.net/sports/cricket/news/head-hits-fifth-straight-adelaide-ton-inglis-misses-out-nz-lead-4364616"
+      "title": "D3 Trophy T20 opener shifted from Barishal to Dhaka due to ‘unavoidable circumstances’",
+      "summary": "The tournament was originally scheduled to get underway in Barishal on December 22. However, the competition will now be inaugurated at the Sher-e-Bangla Nation",
+      "url": "https://www.thedailystar.net/sports/cricket/news/d3-trophy-t20-opener-shifted-barishal-dhaka-due-unavoidable-circumstances-4364706"
     },
     {
       "scope": "world",
       "source": "BBC Sport",
       "time": "১৯ ডিসেম্বর",
-      "title": "Second Test evenly poised after Head hits 151 - Australia v New Zealand scorecard",
-      "summary": "Latest scorecard as Australia face New Zealand in the second Test in Adelaide.",
-      "url": "https://www.bbc.co.uk/sport/cricket/scorecard/e-237190?at_medium=RSS&at_campaign=rss"
+      "title": "New Zealand lead despite another Head century",
+      "summary": "Australia opener Travis Head hits another big hundred in Adelaide but New Zealand build a slender lead on day three of the second Test.",
+      "url": "https://www.bbc.co.uk/sport/cricket/articles/cwrkgkjkr12ko?at_medium=RSS&at_campaign=rss"
     },
     {
       "scope": "local",
       "source": "The Daily Star",
       "time": "১৯ ডিসেম্বর",
-      "title": "$50 million offer: PSL owner wants Virat Kohli for three-year stint",
-      "summary": "A Pakistan Super League (PSL) franchise owner has made a staggering USD 50 million offer for former India captain Virat Kohli, although the proposal remains pur",
-      "url": "https://www.thedailystar.net/sports/cricket/news/50-million-offer-psl-owner-wants-virat-kohli-three-year-stint-4364536"
+      "title": "2027 could be my last ODI World Cup: Taskin",
+      "summary": "Bangladesh pacer Taskin Ahmed on Saturday said that the 2027 ODI World Cup, set to be co-hosted by South Africa, Zimbabwe and Namibia in October-November, could",
+      "url": "https://www.thedailystar.net/sports/cricket/news/2027-could-be-my-last-odi-world-cup-taskin-4364696"
     },
     {
       "scope": "world",
       "source": "BBC Sport",
       "time": "১৯ ডিসেম্বর",
-      "title": "Russell leads Bath to record away win at Newcastle",
-      "summary": "Finn Russell scores two tries and enjoys a 100% success rate with the boot as Bath overwhelm Newcastle Red Bulls.",
-      "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cv36gly600e8o?at_medium=RSS&at_campaign=rss"
+      "title": "Door 'even more closed' on Endrick exit - Mourinho",
+      "summary": "Real Madrid manager Jose Mourinho says Endrick's chances of leaving the club have only got worse after the striker's public request to depart.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c9vg2g8ejk0no?at_medium=RSS&at_campaign=rss"
     },
     {
       "scope": "local",
       "source": "The Daily Star",
       "time": "১৯ ডিসেম্বর",
-      "title": "Ancelotti considers Brazil exit despite 2030 contract: Reports",
-      "summary": "The Italian tactician's future has become increasingly uncertain following a reported breakdown in relations with the Brazilian Football Confederation (CBF).",
-      "url": "https://www.thedailystar.net/sports/football/news/ancelotti-considers-brazil-exit-despite-2030-contract-reports-4364501"
+      "title": "BCB, not Govt, to have final say on Shakib’s NOC: Aminul",
+      "summary": "“The authority to issue an NOC rests with the cricket board. This decision is entirely up to the cricket board,” Aminul told reporters on Saturday on the sideli",
+      "url": "https://www.thedailystar.net/sports/cricket/news/bcb-not-govt-have-final-say-shakibs-noc-aminul-4364691"
     },
     {
       "scope": "world",
       "source": "BBC Sport",
       "time": "১৯ ডিসেম্বর",
-      "title": "The future is now? Breaking down Netflix's £3.1bn World Cup swoop",
-      "summary": "BBC Sport looks at Netflix's £3.1bn deal to show the 2030 and 2034 men's World Cups in the United States.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cqx2e20mdg6ko?at_medium=RSS&at_campaign=rss"
+      "title": "Beauden who? Russell shows off Prem star quality",
+      "summary": "Finn Russell scores 32 points in Bath's 77-17 win at Newcastle Red Bulls in a \"world class\" performance.",
+      "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cmwy0y7x4pgno?at_medium=RSS&at_campaign=rss"
     },
     {
       "scope": "local",
       "source": "The Daily Star",
       "time": "১৯ ডিসেম্বর",
-      "title": "What to watch on TV today (19 Dec, 2026)",
-      "summary": "Get the complete lowdown on sports schedules from around the world.",
-      "url": "https://www.thedailystar.net/sports/more-sports/news/what-watch-tv-today-19-dec-2026-4364496"
+      "title": "Mourinho shuts door on Endrick's Real Madrid exit",
+      "summary": "\"If the door was closed before, it's even more firmly shut now,\" Mourinho told reporters before Madrid's visit to face Deportivo La Coruna on Sunday.",
+      "url": "https://www.thedailystar.net/sports/football/news/mourinho-shuts-door-endricks-real-madrid-exit-4364666"
     },
     {
       "scope": "world",
       "source": "BBC Sport",
       "time": "১৯ ডিসেম্বর",
-      "title": "Van Gerwen through and Coates beats Wright",
-      "summary": "Three-time winner Michael van Gerwen progresses at the PDC World Championship after 20-year-old Henry Coates knocks out two-time champion Peter Wright.",
-      "url": "https://www.bbc.co.uk/sport/darts/articles/crz6q6xyge6yo?at_medium=RSS&at_campaign=rss"
+      "title": "Chiesa seeking Liverpool exit - Saturday's gossip",
+      "summary": "Federico Chiesa wants Serie A return, Real Madrid hope to complete JJ Gabriel signing, and Bruno Fernandes is wanted by European trio.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/ck3wgwpjpypjo?at_medium=RSS&at_campaign=rss"
     },
     {
       "scope": "local",
       "source": "The Daily Star",
       "time": "১৯ ডিসেম্বর",
-      "title": "Arsenal's Arteta backs United to beat relegation threat",
-      "summary": "Arsenal manager Mikel Arteta shut down suggestions Manchester United could be relegated from the Premier League ahead of what could be a top-versus-bottom showd",
-      "url": "https://www.thedailystar.net/sports/football/news/arsenals-arteta-backs-united-beat-relegation-threat-4364486"
+      "title": "5th Pallima Inter-School and College Table Tennis begins",
+      "summary": "The 5th Pallima Inter-School and College Table Tennis Competition got underway at the Pallima Sangsad office in the capital on Friday, marking the 55th Victory ",
+      "url": "https://www.thedailystar.net/sports/more-sports/news/5th-pallima-inter-school-and-college-table-tennis-begins-4364656"
     },
     {
       "scope": "world",
       "source": "BBC Sport",
       "time": "১৯ ডিসেম্বর",
-      "title": "Fernandez v Cherki - Man City's revolving door at number 10",
-      "summary": "BBC Sport analyses the evolution of Manchester City’s midfield, focusing on the differing profiles of Enzo Fernandez and Rayan Cherki.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cmgrevlzevzwo?at_medium=RSS&at_campaign=rss"
+      "title": "How swimming is trying to catch the eye beyond the Olympics",
+      "summary": "BBC Sport looks at the two competitions trying to help swimming outside of its Olympic \"mountain\".",
+      "url": "https://www.bbc.co.uk/sport/swimming/articles/ckx27dxey1lwo?at_medium=RSS&at_campaign=rss"
     },
     {
       "scope": "local",
       "source": "The Daily Star",
       "time": "১৯ ডিসেম্বর",
-      "title": "Of historic highs, hard truths",
-      "summary": "A maiden appearance at the AFC Women's Asian Cup, a runners-up finish in the SAFF Championship and a difficult Asian Games campaign took the women in red and gr",
-      "url": "https://www.thedailystar.net/sports/year-ender-2026/news/historic-highs-hard-truths-4364481"
+      "title": "Dhaka Derby returns to home of football with entertaining draw",
+      "summary": "Mohammedan Sporting Club fought back from a goal down twice to hold Abahan to a 2-2 draw in their Bangladesh Football League fixture at the National Stadium on ",
+      "url": "https://www.thedailystar.net/sports/football/news/dhaka-derby-returns-home-football-entertaining-draw-4364651"
     }
   ],
   "প্রযুক্তি ও এআই": [
@@ -435,9 +435,9 @@ window.CATEGORY_NEWS = {
       "scope": "world",
       "source": "The Verge",
       "time": "১৯ ডিসেম্বর",
-      "title": "Linux app support fixes one of the Googlebooks’ biggest problems",
-      "summary": "Googlebooks finally have something they should have launched with: a full desktop version of Chrome. When we tested the first handful of Googlebooks earlier thi",
-      "url": "https://www.theverge.com/gadgets/1059753/googlebooks-linux-chrome-apps-lab"
+      "title": "The Verge’s 2026 holiday gift guide for kids",
+      "summary": "Buying a great gift for a friend or loved one can be tricky, but kids can be even harder. Toy and game trends change far too often, and with so many age ranges ",
+      "url": "https://www.theverge.com/gadgets/1056926/best-gifts-for-kids-2026"
     },
     {
       "scope": "world",
@@ -451,9 +451,9 @@ window.CATEGORY_NEWS = {
       "scope": "world",
       "source": "The Verge",
       "time": "১৯ ডিসেম্বর",
-      "title": "ChatGPT’s Skydive voice control is now on Windows",
-      "summary": "OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows, Ope",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control"
+      "title": "The year AI got better, and the backlash got worse",
+      "summary": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a ",
+      "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review"
     },
     {
       "scope": "world",
@@ -467,9 +467,9 @@ window.CATEGORY_NEWS = {
       "scope": "world",
       "source": "The Verge",
       "time": "১৯ ডিসেম্বর",
-      "title": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
-      "summary": "Deals where one company acquires both talent and technology from another have become common for tech giants swallowing up startups, particularly in the age of A",
-      "url": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust"
+      "title": "Of course AI can’t make GTA VI",
+      "summary": "The biggest and most influential piece of culture from this year is notable in large part because it was made by people. Grand Theft Auto VI, which had the bigg",
+      "url": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games"
     },
     {
       "scope": "world",
@@ -483,9 +483,9 @@ window.CATEGORY_NEWS = {
       "scope": "world",
       "source": "The Verge",
       "time": "১৯ ডিসেম্বর",
-      "title": "Vampire Survivors’ new ‘time-waster’ party spinoff is free until Sunday",
-      "summary": "Vampire Survivors developer Poncle's next title is Vampire Party, a party game with a retro style where you throw rocks at your opponents. It's out now on Steam",
-      "url": "https://www.theverge.com/games/1059335/vampire-survivors-party-poncle"
+      "title": "It sure looks like LG tried to cheat on TV benchmarks earlier this year",
+      "summary": "A video from product test site Rtings this week found something suspicious buried in the firmware of TVs from multiple companies, including Samsung, Hisense, TC",
+      "url": "https://www.theverge.com/tech/1059729/tv-companies-naming-rtings-firmware"
     },
     {
       "scope": "world",
@@ -499,9 +499,9 @@ window.CATEGORY_NEWS = {
       "scope": "world",
       "source": "The Verge",
       "time": "১৯ ডিসেম্বর",
-      "title": "Amazon’s latest streaming sticks are over 50 percent off right now",
-      "summary": "If your holiday plans include catching up on your favorite shows, you can pick up either of Amazon’s midrange streaming sticks for less than $30. Now through De",
-      "url": "https://www.theverge.com/gadgets/1058639/amazon-fire-tv-stick-4k-plus-ozlo-sleepbuds-deal-sale"
+      "title": "Our favorite Installer things of 2026",
+      "summary": "Hi, friends! Welcome to Installer No. 156, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, stay warm, and also you can r",
+      "url": "https://www.theverge.com/tech/1059462/best-things-installer-2026"
     },
     {
       "scope": "world",
@@ -515,9 +515,9 @@ window.CATEGORY_NEWS = {
       "scope": "world",
       "source": "The Verge",
       "time": "১৯ ডিসেম্বর",
-      "title": "007 First Light is getting a sequel",
-      "summary": "Hitman developer IO Interactive crafted a big hit with its take on James Bond, and now the game is getting a sequel. There aren't many details available yet, bu",
-      "url": "https://www.theverge.com/entertainment/1059072/007-first-light-sequel"
+      "title": "Linux app support fixes one of the Googlebooks’ biggest problems",
+      "summary": "Googlebooks finally have something they should have launched with: a full desktop version of Chrome. When we tested the first handful of Googlebooks earlier thi",
+      "url": "https://www.theverge.com/gadgets/1059753/googlebooks-linux-chrome-apps-lab"
     }
   ]
 };
@@ -526,14 +526,14 @@ window.FALLBACK_GITHUB_REPOS = [
   {
     "name": "mrnote-ai/MRNote",
     "lang": "TypeScript",
-    "stars": "3.6k",
+    "stars": "3.7k",
     "desc": "There can be more than Notion, Miro and Microsoft Office. MRNote is a next-gen AI workspace that brings writing, drawing, planning and real ",
     "url": "https://github.com/mrnote-ai/MRNote"
   },
   {
     "name": "erkamyaman/sleepytoken",
     "lang": "Rust",
-    "stars": "2.2k",
+    "stars": "2.3k",
     "desc": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.",
     "url": "https://github.com/erkamyaman/sleepytoken"
   },
@@ -547,28 +547,28 @@ window.FALLBACK_GITHUB_REPOS = [
   {
     "name": "sherwinvishesh/Intelligent-Model-Router",
     "lang": "Python",
-    "stars": "979",
+    "stars": "1.0k",
     "desc": "Stop paying top-model prices for easy prompts. A free, open-source router scores every prompt on your machine and sends it to the cheapest m",
     "url": "https://github.com/sherwinvishesh/Intelligent-Model-Router"
   },
   {
     "name": "aporiafox/AI-Xue",
     "lang": "Typst",
-    "stars": "957",
+    "stars": "961",
     "desc": "Foundations of AI (《AI学》/ AI-Xue) — Free-to-read high-school AI & LLM math textbook (Typst + interactive labs). English Vol. 2 (71p, 20 boun",
     "url": "https://github.com/aporiafox/AI-Xue"
   },
   {
     "name": "DominikScholz/walzer",
     "lang": "TypeScript",
-    "stars": "936",
+    "stars": "944",
     "desc": "The three.js of audio: write songs in a few lines of JavaScript in a live editor, then play them in any app with a small Rust/WASM engine. A",
     "url": "https://github.com/DominikScholz/walzer"
   },
   {
     "name": "wzc520pyfm/open-intelligent-ui",
     "lang": "TypeScript",
-    "stars": "736",
+    "stars": "742",
     "desc": "Intelligent Generative UI without a component catalog — the model builds pages on UI SDK and DESIGN.md.",
     "url": "https://github.com/wzc520pyfm/open-intelligent-ui"
   },
@@ -582,14 +582,14 @@ window.FALLBACK_GITHUB_REPOS = [
   {
     "name": "xuliang2024/lowb",
     "lang": "TypeScript",
-    "stars": "641",
+    "stars": "706",
     "desc": "AI 订阅卡网比价、自助小店行情与 API 中转站监控雷达（lowb.cc）：聚合 1,400+ 卡网/发卡站 39,500+ 商品报价，对比 ChatGPT Plus/Pro、Claude、Gemini、Grok、Cursor 有货最低价、90 天价格历史与 170+ API ",
     "url": "https://github.com/xuliang2024/lowb"
   },
   {
     "name": "genalyu/office-cursor",
     "lang": "Swift",
-    "stars": "527",
+    "stars": "529",
     "desc": "Preview suggested PowerPoint and Word edits on macOS. Press Tab to accept.",
     "url": "https://github.com/genalyu/office-cursor"
   }
