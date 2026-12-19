@@ -1,4 +1,4 @@
-// Grounded fallback weather & categorized news data (December 19, 2026)
+// Auto-updated by GitHub Actions on 2026-12-19 08:11 UTC
 
 window.FALLBACK_WEATHER = {
   location: 'ঢাকা, বাংলাদেশ',
@@ -30,77 +30,423 @@ window.FALLBACK_WEATHER = {
 };
 
 window.CATEGORY_NEWS = {
-  'বাংলাদেশ': [
-    { scope: 'local', source: 'Dhaka Tribune', time: '১৯ ডিসেম্বর', title: 'দেশের ১০ জেলা ও ময়মনসিংহ বিভাগে মৃদু শৈত্যপ্রবাহ বয়ে যাচ্ছে', summary: 'তেঁতুলিয়ায় সর্বনিম্ন তাপমাত্রা ৭.৬°C রেকর্ড; রাত থেকে সকাল পর্যন্ত কুয়াশার সম্ভাবনা।', url: 'https://www.dhakatribune.com/bangladesh/weather/427975/cold-wave-sweeps-10-districts-mymensingh-division' },
-    { scope: 'local', source: 'The Daily Star', time: '১৮ ডিসেম্বর', title: 'ঢাকা ও গোপালগঞ্জসহ ৯ জেলায় ১৩১ প্লাটুন বিজিবি মোতায়েন', summary: 'আইনশৃঙ্খলা রক্ষা ও জননিরাপত্তায় সাভার, গাজীপুর, নারায়ণগঞ্জ ও খুলনাসহ বিভিন্ন এলাকায় টহল জোরদার।', url: 'https://www.thedailystar.net/news/news/131-bgb-platoons-deployed-across-nine-districts-including-dhaka-4363936' },
-    { scope: 'local', source: 'The Daily Star', time: '১৯ ডিসেম্বর', title: 'গুণীজন সংবর্ধনা ২০২৬-এ অধ্যাপক মাহবুব উল্লাহ ও প্রয়াত স্যামসন এইচ চৌধুরী সম্মানিত', summary: 'বণিক বার্তা ও বিআইডিএস-এর যৌথ আয়োজনে নবম আসরে এই দুই ব্যক্তিত্বকে সম্মাননা দেওয়া হয়।', url: 'https://www.thedailystar.net/news/bangladesh/news/honouring-2-exemplary-figures-4364321' },
-    { scope: 'local', source: 'The Daily Star', time: '১৬ ডিসেম্বর', title: 'গুরুত্বপূর্ণ খাতকে সাইবার হামলা থেকে রক্ষায় ৭৯০ কোটি টাকার প্রকল্প পরিকল্পনা', summary: 'আর্থিক ও সরকারি ডিজিটাল অবকাঠামোর নিরাপত্তা বাড়াতে বিশেষ উদ্যোগ নিচ্ছে সরকার।', url: 'https://www.thedailystar.net/' },
-    { scope: 'local', source: 'প্রথম আলো', time: '১৬ ডিসেম্বর', title: 'শাহজালাল বিমানবন্দরের তৃতীয় টার্মিনালে স্থানীয় নির্মাতাদের অংশগ্রহণ', summary: 'নতুন টার্মিনাল উদ্বোধনের পাশাপাশি দেশীয় শিল্পপ্রতিষ্ঠানের সক্ষমতা সামনে এসেছে।', url: 'https://www.prothomalo.com/video/bangladesh/qvepvmwsyt' },
-    { scope: 'local', source: 'The Daily Star', time: '১৯ ডিসেম্বর', title: 'বছরব্যাপী ডেঙ্গু নিয়ন্ত্রণে ধারাবাহিক নজরদারির ওপর গুরুত্বারোপ', summary: 'মৌসুমের বাইরেও মশা নিধন ও সচেতনতামূলক কার্যক্রম চালু রাখার পরামর্শ বিশেষজ্ঞদের।', url: 'https://www.thedailystar.net/news/bangladesh/news/honouring-2-exemplary-figures-4364321' },
-    { scope: 'local', source: 'The Daily Star', time: '১৯ ডিসেম্বর', title: 'মামলাজট কমাতে সুপ্রিম কোর্টে উদ্যোগ বাড়ানোর আহ্বান প্রধান বিচারপতির', summary: 'দ্রুত বিচার নিষ্পত্তির লক্ষ্যে আদালতের ব্যবস্থাপনা আরও আধুনিক করার নির্দেশনা।', url: 'https://www.thedailystar.net/news/news/131-bgb-platoons-deployed-across-nine-districts-including-dhaka-4363936' },
-    { scope: 'local', source: 'The Daily Star', time: '১৭ ডিসেম্বর', title: 'টেক্সটাইল, পোল্ট্রি ও মৎস্য খাতে কর সুবিধা পুনর্বহাল', summary: 'দেশীয় উৎপাদন ও রপ্তানি খাতকে চাঙা করতে পূর্বের কর ছাড় ফিরিয়ে আনা হয়েছে।', url: 'https://www.thedailystar.net/' },
-    { scope: 'local', source: 'The Daily Star', time: '১৭ ডিসেম্বর', title: 'সুন্দরবনের বন্যপ্রাণী অভয়ারণ্য সংরক্ষণে নতুন উদ্বেগ', summary: 'পরিবেশবিদরা মনে করছেন সুন্দরবনের সুরক্ষা কমানো হলে জীববৈচিত্র্য বড় ঝুঁকিতে পড়বে।', url: 'https://www.thedailystar.net/' },
-    { scope: 'local', source: 'The Daily Star', time: '১৪ ডিসেম্বর', title: 'নাসা-সংশ্লিষ্ট মহাকাশ প্রতিযোগিতায় চুয়েট দলের প্রথম স্থান অর্জন', summary: 'বিশ্বমানের প্রতিযোগিতায় বাংলাদেশের শিক্ষার্থীদের এই জয় প্রযুক্তি অঙ্গনে সাড়া ফেলেছে।', url: 'https://www.thedailystar.net/' },
+  "বাংলাদেশ": [
+    {
+      "scope": "local",
+      "source": "BBC বাংলা",
+      "time": "১৯ ডিসেম্বর",
+      "title": "আওয়ামী লীগ নেতা ধরতে রাতে মব, মামলা ও গ্রেফতার নিয়ে উদ্বেগ",
+      "summary": "রাজনৈতিক দলের নেতাকর্মীরা কেন আইনশৃঙ্খলা রক্ষাকারী বাহিনীর ভূমিকা পালন করছেন, সেই প্রশ্ন উঠছে। যদিও বিএনপি নেতারা দাবি করছেন, কাউকে ধরতে গভীর রাতে বাড়িতে হানা দ",
+      "url": "https://www.bbc.com/bengali/articles/cq4gnnl45kjxo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "scope": "local",
+      "source": "BBC বাংলা",
+      "time": "১৯ ডিসেম্বর",
+      "title": "তিস্তায় নতুন প্রকল্পের প্রস্তাব, বাংলাদেশে যাওয়ার আগে জল নিয়ন্ত্রণ করতে চাইছে ভারত?",
+      "summary": "তিস্তা ব্যারাজ প্রকল্পের কয়েকটি অংশে গতি আনতে নতুন পদক্ষেপ শুরু করতে চলেছে ভারত। পশ্চিমবঙ্গের নতুন সরকার আসার পরে এই প্রকল্পের সঙ্গে জড়িত কয়েকটি উপ-প্রকল্পের জন",
+      "url": "https://www.bbc.com/bengali/articles/cm20q2g62envo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "scope": "local",
+      "source": "BBC বাংলা",
+      "time": "১৯ ডিসেম্বর",
+      "title": "আগামী এক বছরে ধাপে ধাপে লেবানন ছাড়বে জাতিসংঘের শান্তিরক্ষীরা",
+      "summary": "সাম্প্রতিক মাসগুলোতে লেবানন ও ইসরায়েলের সেনাবাহিনীর মধ্যে সংঘাত এড়াতে সমন্বয় প্রক্রিয়ার অংশ হিসেবে কাজ করেছে শান্তিরক্ষীরা। পাশাপাশি দখলকৃত এলাকায় এখনো জনবসতি র",
+      "url": "https://www.bbc.com/bengali/articles/cke898282jp1o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "scope": "local",
+      "source": "BBC বাংলা",
+      "time": "১৯ ডিসেম্বর",
+      "title": "পত্রিকা: 'হেলিকপ্টার ঠেকাতে মাঠে মাঠে বাঁশ পুঁতেছে বিজিবি'",
+      "summary": "শনিবার ঢাকা থেকে প্রকাশিত পত্রিকায় শেখ হাসিনার ফেরার ঘোষণাকে কেন্দ্র করে যশোরে মাঠে মাঠে বাঁশ পুতে রাখা; মবে জড়িতদের বিরুদ্ধে ব্যবস্থা না নিয়ে উল্টো তাদের হাতে ",
+      "url": "https://www.bbc.com/bengali/articles/cw8r7rjk1zr6o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "scope": "local",
+      "source": "BBC বাংলা",
+      "time": "১৯ ডিসেম্বর",
+      "title": "বাড়িওয়ালারা চাইলেই কি ভাড়া বাড়াতে পারেন, ভাড়াটিয়াদের কী করার আছে?",
+      "summary": "ঢাকায় বসবাস করছেন, এমন অনেকেরই অভিযোগ, ডিসেম্বর এলেই বাড়িওয়ালারা ভাড়া বাড়াতে চান। যদিও আইনে প্রতিবছর বাড়ি ভাড়া বাড়ানোর সুযোগ নেই। অযৌক্তিকভাবে ভাড়া বাড়ানো হলে এ",
+      "url": "https://www.bbc.com/bengali/articles/cwe9kke2e2j9o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "scope": "local",
+      "source": "BBC বাংলা",
+      "time": "১৯ ডিসেম্বর",
+      "title": "জাজিরায় আওয়ামী লীগ ও যৌথ বাহিনীর মধ্যে সংঘর্ষে গুলির ব্যবহার নিয়ে প্রশ্ন",
+      "summary": "শরীয়তপুরের জাজিরায় কার্যক্রম নিষিদ্ধ থাকা আওয়ামী লীগের কর্মী-সমর্থকদের সঙ্গে যৌথবাহিনীর সংঘর্ষের ঘটনায় আইনশৃঙ্খলা বাহিনী বাড়তি বলপ্রয়োগের করেছে কিনা এই প্",
+      "url": "https://www.bbc.com/bengali/articles/cmkgkkkkpnkvo?at_medium=RSS&at_campaign=rss"
+    }
   ],
-  'আন্তর্জাতিক': [
-    { scope: 'world', source: 'The Daily Star / Reuters', time: '১৮ ডিসেম্বর', title: 'যুক্তরাষ্ট্র-চীন বাণিজ্য বিরতি জানুয়ারির পরও বাড়ানোর ইঙ্গিত ট্রাম্পের', summary: 'দুই দেশের বাণিজ্যিক উত্তেজনা কমাতে ও শুল্ক বিরতি বাড়াতে আলোচনা চলছে।', url: 'https://www.thedailystar.net/news/news/131-bgb-platoons-deployed-across-nine-districts-including-dhaka-4363936' },
-    { scope: 'world', source: 'Reuters Briefing / MFA', time: '১৭ ডিসেম্বর', title: 'রাশিয়ার ওপর ইউরোপীয় ইউনিয়নের ২২তম নিষেধাজ্ঞা প্যাকেজ অনুমোদন', summary: 'আর্থিক ও জ্বালানি খাতে নতুন বিধিনিষেধের পাশাপাশি ক্রীড়াবিদদের ওপরও সীমাবদ্ধতা আরোপ।', url: 'https://www.fmprc.gov.cn/mfa_eng/xw/fyrbt/202612/t20261218_12082567.html' },
-    { scope: 'world', source: 'WHO', time: '১৮ ডিসেম্বর', title: 'টোকিও ফোরামে সর্বজনীন স্বাস্থ্য সুরক্ষায় বাংলাদেশসহ ৮ দেশের নতুন প্রতিশ্রুতি', summary: 'সরকারি স্বাস্থ্য অর্থায়ন ও বাজেট দক্ষতা বাড়াতে দ্বিতীয় ব্যাচের দেশগুলোর অঙ্গীকার।', url: 'https://www.who.int/news/item/18-12-2026-tokyo-forum-advances-country-led-reforms-towards-universal-health-coverage' },
-    { scope: 'world', source: 'Inter Press Service', time: '১৮ ডিসেম্বর', title: 'এল নিনো ঝুঁকি মোকাবিলায় আগাম প্রস্তুতির আহ্বান বিশেষজ্ঞদের', summary: 'লাতিন আমেরিকা ও ক্যারিবীয় অঞ্চলে খাদ্য সংকট এড়াতে পূর্বাভাস ব্যবহারের তাগিদ।', url: 'https://www.globalissues.org/news/2026/12' },
-    { scope: 'world', source: 'Inter Press Service', time: '১৮ ডিসেম্বর', title: 'স্পেনে নতুন সরকার গঠনে রক্ষণশীল পিপি ও ভক্স দলের আলোচনা', summary: '২৩ ডিসেম্বর নতুন পার্লামেন্ট অধিবেশনের আগেই জোট গঠনে সমঝোতার চেষ্টা চলছে।', url: 'https://www.globalissues.org/news/2026/12' },
-    { scope: 'world', source: 'Inter Press Service', time: '১৮ ডিসেম্বর', title: 'বৈশ্বিক সংঘাতে শীর্ষ ১০০ অস্ত্র প্রস্তুতকারক প্রতিষ্ঠানের আয় রেকর্ড ৭.৭% বৃদ্ধি', summary: 'ইউক্রেন, গাজাসহ বিভিন্ন সংঘাতের কারণে সামরিক সরঞ্জামের চাহিদা নতুন উচ্চতায়।', url: 'https://www.globalissues.org/news/2026/12' },
-    { scope: 'world', source: 'UN News', time: '১৭ ডিসেম্বর', title: 'দক্ষিণ সুদানে মানবিক সহায়তায় জাতিসংঘের ১.৯ বিলিয়ন ডলারের আবেদন', summary: 'বেসামরিক নিরাপত্তা ও অবাধ ত্রাণ সরবরাহ নিশ্চিতের আহ্বান জানিয়েছে জাতিসংঘ।', url: 'https://www.globalissues.org/news/2026/12' },
-    { scope: 'world', source: 'UN News', time: '১৭ ডিসেম্বর', title: 'জাতিসংঘ শান্তিরক্ষীদের ওপর হামলার বিচার নিশ্চিতে নিরাপত্তা পরিষদের বৈঠক', summary: 'শান্তিরক্ষীদের নিরাপত্তা জোরদার ও দায়ীদের বিচারের আওতায় আনার দাবি।', url: 'https://www.globalissues.org/news/2026/12' },
-    { scope: 'world', source: 'Inter Press Service', time: '১৭ ডিসেম্বর', title: 'COP31-এ জলবায়ু অর্থায়নে ঋণের বদলে অনুদান দেওয়ার দাবি বাংলাদেশের', summary: 'উন্নয়নশীল দেশগুলোর ওপর ঋণের চাপ না বাড়িয়ে অভিযোজন অনুদান বাড়ানোর আহ্বান।', url: 'https://www.globalissues.org/news/2026/12' },
-    { scope: 'world', source: 'Reuters Briefing / MFA', time: '১৮ ডিসেম্বর', title: 'ডোমিনিকার সাধারণ নির্বাচনে রুজভেল্ট স্কেরিট পুনরায় প্রধানমন্ত্রী নির্বাচিত', summary: 'সদ্য সমাপ্ত নির্বাচনের ফলাফলে আবারও ক্ষমতায় ফিরলেন বর্তমান প্রধানমন্ত্রী।', url: 'https://www.fmprc.gov.cn/mfa_eng/xw/fyrbt/202612/t20261218_12082567.html' },
+  "আন্তর্জাতিক": [
+    {
+      "scope": "world",
+      "source": "BBC World",
+      "time": "১৯ ডিসেম্বর",
+      "title": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
+      "summary": "Before the sentence, Brian Thompson's family offered tearful testimony and Mangione gave a detailed apology in the targeted killing.",
+      "url": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "scope": "world",
+      "source": "BBC World",
+      "time": "১৯ ডিসেম্বর",
+      "title": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster",
+      "summary": "Gannon Ken Van Dyke was acquitted on four other charges, including using confidential information unlawfully to bet on the Venezuelan leader's capture.",
+      "url": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "scope": "world",
+      "source": "BBC World",
+      "time": "১৯ ডিসেম্বর",
+      "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
+      "summary": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.",
+      "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "scope": "world",
+      "source": "BBC World",
+      "time": "১৯ ডিসেম্বর",
+      "title": "Release of new Epstein files face uncertain path even with new law, legal experts say",
+      "summary": "The Trump administration has threatened a legal fight over the new Epstein law - and legal experts say it could delay any new revelations in the case.",
+      "url": "https://www.bbc.co.uk/news/articles/cwx2e25pp62vo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "scope": "world",
+      "source": "BBC World",
+      "time": "১৯ ডিসেম্বর",
+      "title": "Chinese chef Liang Jie Cai, who was killed in subway attack, remembered at NYC memorial",
+      "summary": "\"We are standing here, not because of hatred but because of love,\" his cousin told the crowd, which included immigrants and people who'd never met \"Jacky\".",
+      "url": "https://www.bbc.co.uk/news/articles/c6greryl1xlvo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "scope": "world",
+      "source": "BBC World",
+      "time": "১৯ ডিসেম্বর",
+      "title": "'Spirit just fell out of my body' - Rihanna details crawling on floor as gunfire hit LA home in new testimony",
+      "summary": "The newly unsealed court records also detail the suspect's possible motive and evidence from authorities alleging she used ChatGPT to plan the attack.",
+      "url": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "scope": "world",
+      "source": "Al Jazeera",
+      "time": "১৯ ডিসেম্বর",
+      "title": "White House accused of ‘bypassing Congress’ in $6bn arms sale to Israel",
+      "summary": "Senior Democrats have accused the Trump administration of waiting until the holidays to push through the reported deal.",
+      "url": "https://www.aljazeera.com/news/2026/12/19/white-house-accused-of-bypassing-congress-in-6bn-arms-sale-to-israel?traffic_source=rss"
+    },
+    {
+      "scope": "world",
+      "source": "Al Jazeera",
+      "time": "১৯ ডিসেম্বর",
+      "title": "Diaz scores to put Bayern back on the winning trail against Bremen",
+      "summary": "Vincent Kompany's Bayern Munich are one point behind leaders Borussia Dortmund, who have a game in hand.",
+      "url": "https://www.aljazeera.com/sports/2026/12/19/bayern-munich-werder-bremen-bundesliga-luis-diaz-dalot-upamecano?traffic_source=rss"
+    },
+    {
+      "scope": "world",
+      "source": "Al Jazeera",
+      "time": "১৯ ডিসেম্বর",
+      "title": "UN extends peacekeeping mission in DR Congo for a year",
+      "summary": "France-led UN resolution urges armed groups to halt violence in eastern DRC and calls for Rwandan troop withdrawal.",
+      "url": "https://www.aljazeera.com/news/2026/12/19/un-extends-peacekeeping-mission-in-dr-congo-for-a-year?traffic_source=rss"
+    },
+    {
+      "scope": "world",
+      "source": "Al Jazeera",
+      "time": "১৯ ডিসেম্বর",
+      "title": "Thousands of Arab nomads expelled from Niger seek refuge in Nigeria",
+      "summary": "Thousands of Arab nomads expelled from Niger seek refuge in Nigeria",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/thousands-of-arab-nomads-expelled-from-niger-seek-refuge-in-nigeria?traffic_source=rss"
+    },
+    {
+      "scope": "world",
+      "source": "Al Jazeera",
+      "time": "১৯ ডিসেম্বর",
+      "title": "‘I just want my son’: Families of Indian miners reject compensation offer",
+      "summary": "The loved ones of Indian miners who are still missing after an explosion last Sunday have rejected compensation.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/i-just-want-my-son-families-of-indian-miners-reject-compensation-offer?traffic_source=rss"
+    },
+    {
+      "scope": "world",
+      "source": "Al Jazeera",
+      "time": "১৯ ডিসেম্বর",
+      "title": "‘My son struggles to breathe’: Sudan’s displaced face medicine shortages",
+      "summary": "Charitable efforts in Sudan fund vital treatment as medicine prices rise 500% due to conflict and infrastructure damage.",
+      "url": "https://www.aljazeera.com/features/2026/12/19/my-son-struggles-to-breathe-sudans-displaced-face-medicine-shortages?traffic_source=rss"
+    }
   ],
-  'অর্থনীতি': [
-    { scope: 'local', source: 'The Daily Star', time: '১৯ ডিসেম্বর', title: 'বিশ্বব্যাংকের হিসাবে বাংলাদেশে দারিদ্র্যের হার বেড়ে ২২.৫%', summary: 'দীর্ঘস্থায়ী মূল্যস্ফীতি ও কর্মসংস্থান মন্থর থাকায় সংস্কার কার্যক্রম দ্রুত বাস্তবায়নের তাগিদ।', url: 'https://www.thedailystar.net/opinion/views/news/delayed-reforms-keep-bangladesh-trapped-slow-growth-4362676' },
-    { scope: 'local', source: 'The Daily Star', time: '১৭ ডিসেম্বর', title: 'টেক্সটাইল, পোল্ট্রি ও মৎস্য খাতে কর সুবিধা পুনর্বহাল', summary: 'উৎপাদন ব্যয় কমাতে ও বাজার স্থিতিশীল রাখতে এই খাতগুলোতে পুনরায় কর ছাড়।', url: 'https://www.thedailystar.net/' },
-    { scope: 'local', source: 'The Daily Star', time: '১৭ ডিসেম্বর', title: 'ইউরোপীয় ইউনিয়নের সাথে এফটিএ আলোচনায় রুলস অব অরিজিন ও শুল্ক ইস্যু', summary: 'এলডিসি উত্তরণের পর রপ্তানি সুবিধা ধরে রাখতে বাণিজ্য চুক্তি নিয়ে আলোচনা চলছে।', url: 'https://www.thedailystar.net/' },
-    { scope: 'local', source: 'The Daily Star', time: '১৬ ডিসেম্বর', title: 'সাইবার নিরাপত্তা খাতে ৭৯০ কোটি টাকার নতুন প্রকল্প পরিকল্পনা', summary: 'ব্যাংকিং ও গুরুত্বপূর্ণ সরকারি খাতকে সাইবার ঝুঁকি থেকে সুরক্ষিত করার লক্ষ্য।', url: 'https://www.thedailystar.net/' },
-    { scope: 'local', source: 'The Daily Star', time: '১৭ ডিসেম্বর', title: 'মার্কেটাইল ব্যাংকের ৮৫ কোটি টাকা সন্দেহজনকভাবে উত্তোলনের অভিযোগ', summary: 'অর্থ লেনদেনের স্বচ্ছতা নিয়ে তদন্ত শুরু হয়েছে বলে ব্যাংক সূত্র জানিয়েছে।', url: 'https://www.thedailystar.net/' },
-    { scope: 'local', source: 'The Daily Star', time: '১৭ ডিসেম্বর', title: 'দাম কম পাওয়ায় আলু চাষ কমাচ্ছেন কৃষকরা', summary: 'গত মৌসুমের লোকসানের কারণে অনেক জেলায় আলু আবাদে আগ্রহ কমেছে।', url: 'https://www.thedailystar.net/' },
-    { scope: 'local', source: 'The Daily Star', time: '৪ ডিসেম্বর', title: 'বাংলা কিউআর পেমেন্টের চেয়ে এখনো নগদ লেনদেনের ওপর বেশি নির্ভরতা', summary: 'ডিজিটাল পেমেন্ট বাড়াতে প্রণোদনা ও অবকাঠামো উন্নয়নের পরামর্শ।', url: 'https://www.thedailystar.net/' },
-    { scope: 'local', source: 'The Daily Star', time: '৪ ডিসেম্বর', title: 'এলডিসি উত্তরণ নিয়ে নতুন করে ভাবনার সময় এসেছে: বিশেষজ্ঞ মত', summary: 'অর্থনৈতিক প্রস্তুতি ও রপ্তানি বৈচিত্র্য না বাড়লে চ্যালেঞ্জ বাড়তে পারে।', url: 'https://www.thedailystar.net/' },
-    { scope: 'local', source: 'The Daily Star', time: '৩ ডিসেম্বর', title: 'রমজান সামনে রেখে আমদানি বাড়লেও কমছে না পণ্যের দাম', summary: 'বাজার তদারকি ও সরবরাহ চেইন স্বাভাবিক রাখার দাবি ভোক্তাদের।', url: 'https://www.thedailystar.net/' },
-    { scope: 'world', source: 'WHO', time: '১৮ ডিসেম্বর', title: 'বৈশ্বিক স্বাস্থ্য বাজেটে ধনী-দরিদ্র দেশের বৈষম্য ৩০০ গুণের বেশি', summary: 'উচ্চ আয়ের দেশে মাথাপিছু ব্যয় ২৮১৪ ডলার হলেও নিম্ন আয়ের দেশে মাত্র ৯ ডলার।', url: 'https://www.who.int/news/item/18-12-2026-tokyo-forum-advances-country-led-reforms-towards-universal-health-coverage' },
+  "অর্থনীতি": [
+    {
+      "scope": "world",
+      "source": "BBC Business",
+      "time": "১৯ ডিসেম্বর",
+      "title": "Cartel of building firms overcharged for schools and hospitals, regulator says",
+      "summary": "An illegal cartel in the construction industry rigged bids for public projects, the Competition and Markets Authority has found.",
+      "url": "https://www.bbc.co.uk/news/articles/c9n70004py6ko?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "scope": "world",
+      "source": "BBC Business",
+      "time": "১৯ ডিসেম্বর",
+      "title": "Huge demand for Grand Theft Auto VI drives up shop sales",
+      "summary": "Black Friday discounts also helped to boost demand, and sales volumes rose 0.3% in November from the previous month.",
+      "url": "https://www.bbc.co.uk/news/articles/ckvg22dl1nq2o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "scope": "world",
+      "source": "BBC Business",
+      "time": "১৯ ডিসেম্বর",
+      "title": "Why some cyclists run red lights - and what could stop them",
+      "summary": "What the evidence tell us about how best to tackle it - including a potential role for behavioural science.",
+      "url": "https://www.bbc.co.uk/news/articles/c6kgrr3kxl47o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "scope": "world",
+      "source": "BBC Business",
+      "time": "১৯ ডিসেম্বর",
+      "title": "We have never seen this many cyber-attacks. This is why they're happening",
+      "summary": "There has been an explosion in hacking in the last two months, hitting services and big brands alike.",
+      "url": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "scope": "world",
+      "source": "BBC Business",
+      "time": "১৯ ডিসেম্বর",
+      "title": "Japan lifts interest rate again, ending the year with most hikes since 1989",
+      "summary": "The move is the third time the BoJ has lifted borrowing costs this year as it grapples with controlling inflation.",
+      "url": "https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "scope": "world",
+      "source": "BBC Business",
+      "time": "১৯ ডিসেম্বর",
+      "title": "Amazon versus Walmart – the race for faster delivery",
+      "summary": "The two retail giants are investing billions of dollars in speeding up delivery. Who will win?",
+      "url": "https://www.bbc.co.uk/news/articles/cqd01ryg2jy1o?at_medium=RSS&at_campaign=rss"
+    }
   ],
-  'খেলাধুলা': [
-    { scope: 'local', source: 'প্রথম আলো', time: 'ডিসেম্বর ২০২৬', title: 'আইপিএল নিলামে রেকর্ড ১৫ কোটি রুপিতে বাংলাদেশের পেসার নাহিদ রানা', summary: 'অসাধারণ গতির কারণে ফ্র্যাঞ্চাইজিগুলোর তীব্র লড়াইয়ের পর রেকর্ড দামে দল পেলেন তিনি।', url: 'https://www.prothomalo.com/video/bangladesh/qvepvmwsyt' },
-    { scope: 'local', source: 'The Daily Star', time: '১৯ ডিসেম্বর', title: 'সরকারি নির্দেশনা অনুযায়ী এখন থেকে সাকিবের এনওসি আবেদন পর্যালোচনা হবে', summary: 'বিদেশি লিগে খেলার ছাড়পত্রের ক্ষেত্রে নতুন নীতিমালা অনুসরণ করবে বিসিবি।', url: 'https://www.thedailystar.net/' },
-    { scope: 'local', source: 'প্রথম আলো / ডেইলি স্টার', time: '১৮ ডিসেম্বর', title: '২২ ডিসেম্বর বরিশালে শুরু হচ্ছে ৬ দলের ডি৩ ট্রফি টি-টোয়েন্টি', summary: 'একমি, ওয়ালটন, ফরচুনসহ ছয় দলের অংশগ্রহণে ফাইনাল ৭ জানুয়ারি।', url: 'https://bangla.thedailystar.net/sports/other-sports/news-3991171' },
-    { scope: 'local', source: 'ডেইলি স্টার বাংলা', time: '১৮ ডিসেম্বর', title: 'রিজার্ভ ক্রিকেটার হিসেবে মোসাদ্দেককে দলে ফেরাল একমি', summary: 'দলীয় সমন্বয় বিবেচনায় বাদ পড়ার পর পুনরায় স্কোয়াডে যুক্ত হলেন তিনি।', url: 'https://bangla.thedailystar.net/sports/other-sports/news-3991171' },
-    { scope: 'local', source: 'The Daily Star', time: '১৯ ডিসেম্বর', title: 'নিরাপত্তা বিবেচনায় আবাহনী-মোহামেডান ডার্বি ঢাকায় স্থানান্তর', summary: 'জনসমাগম ও নিরাপত্তা নিশ্চিত করতে ভেন্যু পরিবর্তনের সিদ্ধান্ত নেওয়া হয়েছে।', url: 'https://www.thedailystar.net/' },
-    { scope: 'local', source: 'The Daily Star', time: '১৯ ডিসেম্বর', title: '২৮ রানে ৭ উইকেটের ধসে অনূর্ধ্ব-১৯ নারী এশিয়া কাপ থেকে বিদায় বাংলাদেশের', summary: 'ব্যাটিং বিপর্যয়ের কারণে সেমিফাইনালের স্বপ্ন ভেঙে গেল জুনিয়র টাইগ্রেসদের।', url: 'https://www.thedailystar.net/' },
-    { scope: 'world', source: 'The Daily Star', time: '১৯ ডিসেম্বর', title: 'তেভেজের বিদায়ী ম্যাচকে বিশেষ করে তুলল মেসির প্রতিশ্রুতি', summary: 'মাঠে নামা ও বিদায়ী আয়োজন নিয়ে দুই আর্জেন্টাইন তারকার আবেগঘন মুহূর্ত।', url: 'https://www.thedailystar.net/' },
-    { scope: 'world', source: 'The Daily Star', time: '১৯ ডিসেম্বর', title: 'পিএসএল-আইপিএল বিতর্কে রাজনীতি না জড়ানোর আহ্বান নাকভির', summary: 'ক্রিকেটীয় পরিবেশ বজায় রাখতে সংশ্লিষ্ট সবার প্রতি সমন্বিত আচরণের অনুরোধ।', url: 'https://www.thedailystar.net/' },
-    { scope: 'world', source: 'MFA Briefing', time: '১৭ ডিসেম্বর', title: 'রাশিয়ান ক্রীড়াবিদদের ওপর ইইউ-এর নতুন নিষেধাজ্ঞা', summary: '২২তম নিষেধাজ্ঞা প্যাকেজে আর্থিক ও জ্বালানি খাতের পাশাপাশি ক্রীড়াঙ্গনও অন্তর্ভুক্ত।', url: 'https://www.fmprc.gov.cn/mfa_eng/xw/fyrbt/202612/t20261218_12082567.html' },
-    { scope: 'local', source: 'ডেইলি স্টার বাংলা', time: '১৮ ডিসেম্বর', title: 'জানুয়ারিতে চার দিনের ও মে মাসে ওয়ানডে সংস্করণে ডি৩ ট্রফি', summary: 'ঘরোয়া ক্রিকেটের আকর্ষণ ফেরাতে তিন ফরম্যাটকে এক কাঠামোয় আনল বিসিবি।', url: 'https://bangla.thedailystar.net/sports/other-sports/news-3991171' },
+  "খেলাধুলা": [
+    {
+      "scope": "world",
+      "source": "BBC Sport",
+      "time": "১৯ ডিসেম্বর",
+      "title": "Russell leads Bath to record away win at Newcastle",
+      "summary": "Finn Russell scores two tries and enjoys a 100% success rate with the boot as Bath overwhelm Newcastle Red Bulls.",
+      "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cv36gly600e8o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "scope": "world",
+      "source": "BBC Sport",
+      "time": "১৯ ডিসেম্বর",
+      "title": "Muller helps Vancouver Whitecaps win first MLS Cup",
+      "summary": "Former Germany forward Thomas Muller helps Vancouver Whitecaps claim their first MLS Cup with a 1-0 win against New England Revolution.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmx272925q9do?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "scope": "world",
+      "source": "BBC Sport",
+      "time": "১৯ ডিসেম্বর",
+      "title": "Fernandez v Cherki - Man City's revolving door at number 10",
+      "summary": "BBC Sport analyses the evolution of Manchester City’s midfield, focusing on the differing profiles of Enzo Fernandez and Rayan Cherki.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmgrevlzevzwo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "scope": "world",
+      "source": "BBC Sport",
+      "time": "১৯ ডিসেম্বর",
+      "title": "Van Gerwen through and Coates beats Wright",
+      "summary": "Three-time winner Michael van Gerwen progresses at the PDC World Championship after 20-year-old Henry Coates knocks out two-time champion Peter Wright.",
+      "url": "https://www.bbc.co.uk/sport/darts/articles/crz6q6xyge6yo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "scope": "world",
+      "source": "BBC Sport",
+      "time": "১৯ ডিসেম্বর",
+      "title": "The future is now? Breaking down Netflix's £3.1bn World Cup swoop",
+      "summary": "BBC Sport looks at Netflix's £3.1bn deal to show the 2030 and 2034 men's World Cups in the United States.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cqx2e20mdg6ko?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "scope": "world",
+      "source": "BBC Sport",
+      "time": "১৯ ডিসেম্বর",
+      "title": "Frank 'irritated and angry' as Palace face 14 matches in 45 days",
+      "summary": "Thomas Frank says he is \"irritated and angry\" about Crystal Palace's upcoming schedule as the manager arrives at Friday's news conference armed with sheets of A",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cjkgkgwvv9yko?at_medium=RSS&at_campaign=rss"
+    }
   ],
-  'প্রযুক্তি ও এআই': [
-    { scope: 'world', source: 'Real Python', time: '১৮ ডিসেম্বর', title: 'ভিডিও দেখা ও শব্দ শোনার সক্ষমতাসহ ওপেনএআই-এর নতুন শীর্ষ মডেল ‘Astra’', summary: 'মাল্টিমোডাল এআই-তে বড় অগ্রগতি; রিয়েল-টাইম ভিশন ও অডিও বুঝতে সক্ষম।', url: 'https://realpython.com/ai-news-weekly-2026-12-18/' },
-    { scope: 'world', source: 'The Guardian', time: '১৮ ডিসেম্বর', title: 'এআই ঝুঁকি নিয়ে সতর্কবার্তা দিয়ে পদত্যাগ করলেন গুগলের শীর্ষ গবেষক', summary: 'গতির বদলে এআই নিরাপত্তা নিশ্চিত করতে গবেষণা ধীর করার আহ্বান জানিয়েছেন তিনি।', url: 'https://www.theguardian.com/technology/2026/dec/18/google-ai-researcher-resigns-slowdown' },
-    { scope: 'local', source: 'The Daily Star', time: '১৫ ডিসেম্বর', title: 'দৈনন্দিন কাজের জন্য গুগলের নতুন জেমিনি এজেন্ট উন্মোচন', summary: 'একাধিক অ্যাপ ও টাস্ক স্বয়ংক্রিয়ভাবে সম্পন্ন করতে সক্ষম নতুন এজেন্ট।', url: 'https://www.thedailystar.net/' },
-    { scope: 'world', source: 'The Guardian / illuminem', time: '১৯ ডিসেম্বর', title: 'জেনেটিক ডেটা বিশ্লেষণে অ্যানথ্রপিকের ক্লড, বিজ্ঞানীদের সহায়তার আহ্বান', summary: 'নতুন বৈজ্ঞানিক আবিষ্কার যাচাই করতে ক্লডের প্রস্তাবিত ডেটা পরীক্ষার উদ্যোগ।', url: 'https://illuminem.com/illuminemvoices/summary-these-10-charts-show-what-changed-in-ai-in-2026' },
-    { scope: 'world', source: 'The Guardian', time: '১৯ ডিসেম্বর', title: 'এফটিসি চুক্তির আওতায় যুক্তরাষ্ট্রে স্কুলে AI Mode বন্ধের সুযোগ দিচ্ছে গুগল', summary: 'সমঝোতার অংশ হিসেবে ১ বিলিয়ন ডলার পরিশোধের ঘোষণা দিয়েছে প্রতিষ্ঠানটি।', url: 'https://www.theguardian.com/technology/2026/dec/18/google-ai-researcher-resigns-slowdown' },
-    { scope: 'world', source: 'illuminem', time: '১৯ ডিসেম্বর', title: 'পানিবিহীন এআই ডেটা সেন্টার কুলিংয়ে ৩২০ মিলিয়ন ডলার ফান্ডিং পেল কারমান', summary: 'এআই কম্পিউটেশনের পরিবেশগত প্রভাব কমাতে নতুন কুলিং প্রযুক্তিতে বিনিয়োগ।', url: 'https://illuminem.com/illuminemvoices/summary-these-10-charts-show-what-changed-in-ai-in-2026' },
-    { scope: 'world', source: 'illuminem', time: '১৯ ডিসেম্বর', title: '২০৩০ সাল নাগাদ এআই ডেটা সেন্টারে লাগবে আরও ৬.৭ ট্রিলিয়ন ডলার বিনিয়োগ', summary: 'বিশ্বজুড়ে কম্পিউটিং চাহিদা মেটাতে চীনে সোডিয়াম-আয়ন ব্যাটারির ব্যবহারও বাড়ছে।', url: 'https://illuminem.com/illuminemvoices/summary-these-10-charts-show-what-changed-in-ai-in-2026' },
-    { scope: 'world', source: 'The Guardian', time: '১৯ ডিসেম্বর', title: 'যুক্তরাজ্যে সপ্তাহে ১০০টির বেশি সাইবার হামলা: ওয়াচডগের সতর্কবার্তা', summary: 'সরকারি ও বেসরকারি অবকাঠামোর নিরাপত্তা বাড়াতে জরুরি পদক্ষেপের আহ্বান।', url: 'https://www.theguardian.com/technology/2026/dec/18/google-ai-researcher-resigns-slowdown' },
-    { scope: 'local', source: 'The Daily Star', time: '৯ ডিসেম্বর', title: 'মাইক্রোসফটকে চিন্তায় ফেলা নতুন এআই ‘ভাষা’ neuralese কী?', summary: 'মানুষের ভাষার বাইরে অভ্যন্তরীণ ভেক্টর ভাষায় মডেলগুলোর যুক্তি বিশ্লেষণের ঝুঁকি ও সম্ভাবনা।', url: 'https://www.thedailystar.net/' },
-    { scope: 'local', source: 'The Daily Star', time: '১৪ ডিসেম্বর', title: 'নাসা-সংশ্লিষ্ট মহাকাশ প্রতিযোগিতায় চুয়েট দলের প্রথম স্থান অর্জন', summary: 'মহাকাশ ও অ্যালগরিদম চ্যালেঞ্জে বিশ্বজুড়ে প্রতিযোগীদের পেছনে ফেলেছে বাংলাদেশ।', url: 'https://www.thedailystar.net/' },
-  ],
+  "প্রযুক্তি ও এআই": [
+    {
+      "scope": "world",
+      "source": "TechCrunch AI",
+      "time": "১৯ ডিসেম্বর",
+      "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
+      "summary": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.",
+      "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/"
+    },
+    {
+      "scope": "world",
+      "source": "TechCrunch AI",
+      "time": "১৯ ডিসেম্বর",
+      "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+      "summary": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.",
+      "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/"
+    },
+    {
+      "scope": "world",
+      "source": "TechCrunch AI",
+      "time": "১৯ ডিসেম্বর",
+      "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+      "summary": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of deve",
+      "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/"
+    },
+    {
+      "scope": "world",
+      "source": "TechCrunch AI",
+      "time": "১৯ ডিসেম্বর",
+      "title": "OpenAI adds live video chat to ChatGPT",
+      "summary": "This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing.",
+      "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/"
+    },
+    {
+      "scope": "world",
+      "source": "TechCrunch AI",
+      "time": "১৯ ডিসেম্বর",
+      "title": "Thinking Machines launches its real-time AI model in limited preview",
+      "summary": "After a bumpy year, Murati's Thinking Machines delivered a small but real win — the real-time AI model it said was coming.",
+      "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/"
+    },
+    {
+      "scope": "world",
+      "source": "TechCrunch AI",
+      "time": "১৯ ডিসেম্বর",
+      "title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
+      "summary": "Copperhead's fundraising struggles come as the number of Indian deep tech startups securing their first investment fell 53% in 2026.",
+      "url": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/"
+    },
+    {
+      "scope": "world",
+      "source": "The Verge",
+      "time": "১৯ ডিসেম্বর",
+      "title": "Linux app support fixes one of the Googlebooks’ biggest problems",
+      "summary": "Googlebooks finally have something they should have launched with: a full desktop version of Chrome. When we tested the first handful of Googlebooks earlier thi",
+      "url": "https://www.theverge.com/gadgets/1059753/googlebooks-linux-chrome-apps-lab"
+    },
+    {
+      "scope": "world",
+      "source": "The Verge",
+      "time": "১৯ ডিসেম্বর",
+      "title": "ChatGPT’s Skydive voice control is now on Windows",
+      "summary": "OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows, Ope",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control"
+    },
+    {
+      "scope": "world",
+      "source": "The Verge",
+      "time": "১৯ ডিসেম্বর",
+      "title": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
+      "summary": "Deals where one company acquires both talent and technology from another have become common for tech giants swallowing up startups, particularly in the age of A",
+      "url": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust"
+    },
+    {
+      "scope": "world",
+      "source": "The Verge",
+      "time": "১৯ ডিসেম্বর",
+      "title": "Vampire Survivors’ new ‘time-waster’ party spinoff is free until Sunday",
+      "summary": "Vampire Survivors developer Poncle's next title is Vampire Party, a party game with a retro style where you throw rocks at your opponents. It's out now on Steam",
+      "url": "https://www.theverge.com/games/1059335/vampire-survivors-party-poncle"
+    },
+    {
+      "scope": "world",
+      "source": "The Verge",
+      "time": "১৯ ডিসেম্বর",
+      "title": "Amazon’s latest streaming sticks are over 50 percent off right now",
+      "summary": "If your holiday plans include catching up on your favorite shows, you can pick up either of Amazon’s midrange streaming sticks for less than $30. Now through De",
+      "url": "https://www.theverge.com/gadgets/1058639/amazon-fire-tv-stick-4k-plus-ozlo-sleepbuds-deal-sale"
+    },
+    {
+      "scope": "world",
+      "source": "The Verge",
+      "time": "১৯ ডিসেম্বর",
+      "title": "007 First Light is getting a sequel",
+      "summary": "Hitman developer IO Interactive crafted a big hit with its take on James Bond, and now the game is getting a sequel. There aren't many details available yet, bu",
+      "url": "https://www.theverge.com/entertainment/1059072/007-first-light-sequel"
+    }
+  ]
 };
 
 window.FALLBACK_GITHUB_REPOS = [
-  { name: 'mattpocock/skills', lang: 'Shell', stars: '352k', desc: 'সফটওয়্যার ইঞ্জিনিয়ার ও AI কোডিং এজেন্টের জন্য কার্যকর স্কিলস সংগ্রহ।', url: 'https://github.com/trending' },
-  { name: 'obra/superpowers', lang: 'Shell', stars: '340k', desc: 'প্ল্যানিং, টেস্টিং ও কোড রিভিউ অনুসরণকারী এজেন্টিক স্কিলস ফ্রেমওয়ার্ক।', url: 'https://github.com/obra/superpowers' },
-  { name: 'affaan-m/ECC', lang: 'JavaScript', stars: '323k', desc: 'Claude Code, Codex ও Cursor-এর জন্য মেমোরি ও অপটিমাইজেশন হারনেস।', url: 'https://github.com/affaan-m/ECC' },
-  { name: 'deepseek-ai/deepseek-harness', lang: 'TypeScript', stars: '295k', desc: 'সবকিছু প্লাগইন-ভিত্তিক ওপেন-সোর্স AI এজেন্ট অর্কেস্ট্রেশন হারনেস।', url: 'https://github.com/deepseek-ai/deepseek-harness' },
-  { name: 'DietrichGebert/ponytail', lang: 'JavaScript', stars: '213k', desc: 'কোডিং এজেন্টদের অপ্রয়োজনীয় জটিল কোড লেখা থেকে আটকানোর হালকা প্লাগইন।', url: 'https://github.com/DietrichGebert/ponytail' },
-  { name: 'stablyai/orca', lang: 'TypeScript', stars: '184k', desc: 'একাধিক AI বট ও এজেন্ট একসাথে চালানোর মাল্টি-বট ফ্লিট রানার।', url: 'https://github.com/trending' },
-  { name: 'nextlevelbuilder/ui-ux-pro-max-skill', lang: 'Shell', stars: '163k', desc: 'AI কোডিং এজেন্টের জন্য প্রফেশনাল UI/UX ডিজাইন স্কিল।', url: 'https://github.com/trending' },
-  { name: 'garrytan/gstack', lang: 'Shell', stars: '144k', desc: 'AI কোড রিভিউ ও QA গার্ডের জন্য কার্যকর ডেভেলপার টুলকিট।', url: 'https://github.com/trending' },
-  { name: 'HKUDS/nanobot', lang: 'Python', stars: '50k', desc: 'ব্যক্তিগত অটোমেশনের জন্য হালকা ও দ্রুত ওপেন-সোর্স পার্সোনাল এজেন্ট।', url: 'https://github.com/trending' },
-  { name: 'google-gemini/gemini-skills', lang: 'Python', stars: '6.6k', desc: 'Gemini API, SDK ও এজেন্ট ইন্টারঅ্যাকশনের জন্য অফিসিয়াল স্কিলস।', url: 'https://github.com/trending' },
+  {
+    "name": "mrnote-ai/MRNote",
+    "lang": "TypeScript",
+    "stars": "3.6k",
+    "desc": "There can be more than Notion, Miro and Microsoft Office. MRNote is a next-gen AI workspace that brings writing, drawing, planning and real ",
+    "url": "https://github.com/mrnote-ai/MRNote"
+  },
+  {
+    "name": "erkamyaman/sleepytoken",
+    "lang": "Rust",
+    "stars": "2.2k",
+    "desc": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.",
+    "url": "https://github.com/erkamyaman/sleepytoken"
+  },
+  {
+    "name": "Gradiated/grad",
+    "lang": "Python",
+    "stars": "1.5k",
+    "desc": "Open-source post-training stack for developers. Train, evaluate and ship task-specific models.",
+    "url": "https://github.com/Gradiated/grad"
+  },
+  {
+    "name": "sherwinvishesh/Intelligent-Model-Router",
+    "lang": "Python",
+    "stars": "971",
+    "desc": "Stop paying top-model prices for easy prompts. A free, open-source router scores every prompt on your machine and sends it to the cheapest m",
+    "url": "https://github.com/sherwinvishesh/Intelligent-Model-Router"
+  },
+  {
+    "name": "aporiafox/AI-Xue",
+    "lang": "Typst",
+    "stars": "956",
+    "desc": "Foundations of AI (《AI学》/ AI-Xue) — Free-to-read high-school AI & LLM math textbook (Typst + interactive labs). English Vol. 2 (71p, 20 boun",
+    "url": "https://github.com/aporiafox/AI-Xue"
+  },
+  {
+    "name": "DominikScholz/walzer",
+    "lang": "TypeScript",
+    "stars": "934",
+    "desc": "The three.js of audio: write songs in a few lines of JavaScript in a live editor, then play them in any app with a small Rust/WASM engine. A",
+    "url": "https://github.com/DominikScholz/walzer"
+  },
+  {
+    "name": "wzc520pyfm/open-intelligent-ui",
+    "lang": "TypeScript",
+    "stars": "736",
+    "desc": "Intelligent Generative UI without a component catalog — the model builds pages on UI SDK and DESIGN.md.",
+    "url": "https://github.com/wzc520pyfm/open-intelligent-ui"
+  },
+  {
+    "name": "onuncapca1973/patchmind-free-api-for-blender",
+    "lang": "Code",
+    "stars": "717",
+    "desc": "Free AI for Blender that edits only what you select: draw a region, pick faces or click an object to retexture, restyle, sculpt or swap it. ",
+    "url": "https://github.com/onuncapca1973/patchmind-free-api-for-blender"
+  },
+  {
+    "name": "xuliang2024/lowb",
+    "lang": "TypeScript",
+    "stars": "609",
+    "desc": "AI 订阅卡网比价、自助小店行情与 API 中转站监控雷达（lowb.cc）：聚合 1,400+ 卡网/发卡站 39,500+ 商品报价，对比 ChatGPT Plus/Pro、Claude、Gemini、Grok、Cursor 有货最低价、90 天价格历史与 170+ API ",
+    "url": "https://github.com/xuliang2024/lowb"
+  },
+  {
+    "name": "genalyu/office-cursor",
+    "lang": "Swift",
+    "stars": "526",
+    "desc": "Preview suggested PowerPoint and Word edits on macOS. Press Tab to accept.",
+    "url": "https://github.com/genalyu/office-cursor"
+  }
 ];
