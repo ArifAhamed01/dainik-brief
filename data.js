@@ -1,4 +1,4 @@
-// Auto-updated by GitHub Actions on 2026-12-19 19:13 UTC
+// Auto-updated by GitHub Actions on 2026-12-19 23:56 UTC
 
 window.FALLBACK_WEATHER = {
   location: 'ঢাকা, বাংলাদেশ',
@@ -43,17 +43,17 @@ window.CATEGORY_NEWS = {
       "scope": "local",
       "source": "প্রথম আলো",
       "time": "২০ ডিসেম্বর",
-      "title": "সহিংসতা কঠোরভাবে মোকাবিলা করার সিদ্ধান্ত সরকারের",
-      "summary": "",
-      "url": "https://www.prothomalo.com/bangladesh/xsz6e345oy"
+      "title": "গাজীপুরে কাগজের মিলে লুকিয়ে রাখা সরকারি পাঠ্যবই উদ্ধারের ঘটনায় গ্রেপ্তার ৬",
+      "summary": "গত বৃহস্পতিবার সন্ধ্যায় শ্রীপুরের তেলিহাটি ইউনিয়নের তালতলী এলাকার একটি কাগজের মিলে পরিবেশ অধিদপ্তরের ভ্রাম্যমাণ আদালত পরিচালনার সময় এসব সরকারি পাঠ্যবই মজুত থাকা",
+      "url": "https://www.prothomalo.com/bangladesh/crime/8iai72hrde"
     },
     {
       "scope": "local",
       "source": "ঢাকা পোস্ট",
       "time": "২০ ডিসেম্বর",
-      "title": "প্রতিদিন অতিরিক্ত ৬০ টাকা সার্ভিস চার্জ, পটিয়ায় ৬ ঘণ্টা বাস চলাচল বন্ধ",
+      "title": "মানিকগঞ্জে চেকসংক্রান্ত মামলায় এনসিপি নেতা গ্রেপ্তার",
       "summary": "",
-      "url": "https://www.dhakapost.com/national/506537"
+      "url": "https://www.dhakapost.com/country/506543"
     },
     {
       "scope": "local",
@@ -67,17 +67,17 @@ window.CATEGORY_NEWS = {
       "scope": "local",
       "source": "প্রথম আলো",
       "time": "২০ ডিসেম্বর",
-      "title": "হামলার এক বছর পর পোড়া ভবনে শিল্প প্রদর্শনী ‘আলো: ২’",
-      "summary": "",
-      "url": "https://www.prothomalo.com/video/bangladesh/jpuh3gbm0m"
+      "title": "শায়রুল কবির খানের বাবা আবদুর রহিম খান মারা গেছেন",
+      "summary": "ময়মনসিংহ মেডিকেল কলেজ হাসপাতালের আইসিইউতে চিকিৎসাধীন অবস্থায় নেত্রকোনার প্রবীণ রাজনীতিক আবদুর রহিম খানের মৃত্যু হয়।",
+      "url": "https://www.prothomalo.com/bangladesh/6iiyh6se0s"
     },
     {
       "scope": "local",
       "source": "ঢাকা পোস্ট",
       "time": "২০ ডিসেম্বর",
-      "title": "শূন্য আয় দেখানো রিটার্নে বাড়তি নজরদারি",
+      "title": "পদ্মা সেতু হয়ে খুলনা থেকে ঢাকায় ফের যাত্রীবাহী বাস চলাচল বন্ধ",
       "summary": "",
-      "url": "https://www.dhakapost.com/economy/506536"
+      "url": "https://www.dhakapost.com/country/506542"
     },
     {
       "scope": "local",
@@ -91,17 +91,17 @@ window.CATEGORY_NEWS = {
       "scope": "local",
       "source": "প্রথম আলো",
       "time": "২০ ডিসেম্বর",
-      "title": "যে রিকশায় কাটত রাত, সেই রিকশায় পড়েছিল নিথর দেহ",
-      "summary": "বাহার মিয়া দীর্ঘ ৩০ বছর ধরে রিকশা চালিয়ে জীবিকা নির্বাহ করে আসছিলেন। রাত হলে সেই রিকশাতেই ঘুমাতেন। সেই রিকশার ওপরই পাওয়া গেছে তাঁর নিথর দেহ।",
-      "url": "https://www.prothomalo.com/bangladesh/district/eax52vnaz6"
+      "title": "আরও ২৩টি রুটে বাস চালু হচ্ছে ১ জানুয়ারি",
+      "summary": "এর আগে গত ১ নভেম্বর সাতটি রুটে চালু হয়েছিল। মোট রুট হতে যাচ্ছে ৩০টি।",
+      "url": "https://www.prothomalo.com/bangladesh/capital/0ssyw2a9mu"
     },
     {
       "scope": "local",
       "source": "ঢাকা পোস্ট",
       "time": "২০ ডিসেম্বর",
-      "title": "গোপালগঞ্জ ও মাদারীপুরে সংঘর্ষে নিহতের সংখ্যা বেড়ে ৮",
+      "title": "গোপালগঞ্জে সংঘর্ষে নিহত ৬ জনের সুরতহাল-ময়নাতদন্ত ছাড়াই দাফন",
       "summary": "",
-      "url": "https://www.dhakapost.com/country/506535"
+      "url": "https://www.dhakapost.com/country/506541"
     },
     {
       "scope": "local",
@@ -115,17 +115,17 @@ window.CATEGORY_NEWS = {
       "scope": "local",
       "source": "প্রথম আলো",
       "time": "২০ ডিসেম্বর",
-      "title": "ইসরায়েলকে ৭০০ কোটি ডলারের অস্ত্র দিচ্ছে যুক্তরাষ্ট্র",
-      "summary": "মার্কিন পররাষ্ট্র দপ্তর জানায়, ইসরায়েলের নিরাপত্তায় যুক্তরাষ্ট্রের অঙ্গীকার অটুট। হামাস, হিজবুল্লাহ ও ইরান-সমর্থিত শক্তির বিরুদ্ধে লড়াইয়ে অস্ত্রগুলো কাজে লাগবে।",
-      "url": "https://www.prothomalo.com/world/middle-east/i895co73iq"
+      "title": "সহিংসতা কঠোরভাবে মোকাবিলা করার সিদ্ধান্ত সরকারের",
+      "summary": "",
+      "url": "https://www.prothomalo.com/bangladesh/xsz6e345oy"
     },
     {
       "scope": "local",
       "source": "ঢাকা পোস্ট",
       "time": "২০ ডিসেম্বর",
-      "title": "আনোয়ারায় নির্মাণাধীন সড়কে বাস উল্টে আহত ২৫, চালক-হেলপার পলাতক",
+      "title": "ডিসি জাহিদের প্রস্তাবে এক ভর্তি পরীক্ষায় পাঁচ বিদ্যালয় পছন্দের সুযোগ",
       "summary": "",
-      "url": "https://www.dhakapost.com/national/506534"
+      "url": "https://www.dhakapost.com/education/506540"
     }
   ],
   "আন্তর্জাতিক": [
@@ -141,9 +141,25 @@ window.CATEGORY_NEWS = {
       "scope": "world",
       "source": "Al Jazeera",
       "time": "২০ ডিসেম্বর",
-      "title": "China scraps ‘Dune’ premiere amid Dalai Lama-inspired costume controversy",
-      "summary": "Tickets remain on sale for the film’s nationwide release despite the cancellation of advance screenings.",
-      "url": "https://www.aljazeera.com/news/2026/12/19/china-scraps-dune-premiere-amid-dalai-lama-inspired-costume-controversy?traffic_source=rss"
+      "title": "UN set for caretaker leader: Here’s what we know",
+      "summary": "Members of the UN Security Council will meet on Monday to formalise their choice for the interim leader.",
+      "url": "https://www.aljazeera.com/news/2026/12/19/un-set-for-caretaker-leader-heres-what-we-know?traffic_source=rss"
+    },
+    {
+      "scope": "world",
+      "source": "BBC World",
+      "time": "২০ ডিসেম্বর",
+      "title": "Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel",
+      "summary": "The US Department of State says it will sell $7.8bn (£6.1bn) in weapons to four allies.",
+      "url": "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "scope": "world",
+      "source": "Al Jazeera",
+      "time": "২০ ডিসেম্বর",
+      "title": "Arsenal vs Manchester United: Premier League – teams, prediction, lineups",
+      "summary": "Man United could spend Christmas at the bottom of the EPL table, but Arsenal manager says rivals will not be relegated.",
+      "url": "https://www.aljazeera.com/sports/2026/12/19/arsenal-vs-manchester-united-premier-league-teams-prediction-lineups?traffic_source=rss"
     },
     {
       "scope": "world",
@@ -157,57 +173,25 @@ window.CATEGORY_NEWS = {
       "scope": "world",
       "source": "Al Jazeera",
       "time": "২০ ডিসেম্বর",
-      "title": "As the US slashes food aid, charities in its capital struggle to keep up",
-      "summary": "Across the US, millions of people per month receive aid from the largest food assistance programme in the country.",
-      "url": "https://www.aljazeera.com/news/2026/12/19/as-the-us-slashes-food-aid-charities-in-its-capital-struggle-to-keep-up?traffic_source=rss"
+      "title": "Bangladeshi forces kill five and injure 61 at pro-Sheikh Hasina protests",
+      "summary": "Security forces in Bangladesh clashed with supporters of ousted leader Sheikh Hasina at a protest.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/bangladeshi-forces-kill-five-and-injure-61-at-pro-sheikh-hasina-protests?traffic_source=rss"
     },
     {
       "scope": "world",
       "source": "BBC World",
       "time": "২০ ডিসেম্বর",
-      "title": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
-      "summary": "Before the sentence, Brian Thompson's family offered tearful testimony and Mangione gave a detailed apology in the targeted killing.",
-      "url": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss"
+      "title": "Anglo American copper mine in Chile ordered to suspend operations after spill",
+      "summary": "Chile's environmental watchdog has ordered the mine, east of the capital, to halt work for 10 days.",
+      "url": "https://www.bbc.co.uk/news/articles/cm8686eyen6vo?at_medium=RSS&at_campaign=rss"
     },
     {
       "scope": "world",
       "source": "Al Jazeera",
       "time": "২০ ডিসেম্বর",
-      "title": "Gas station explosion injures several and destroys cars in Nigeria",
-      "summary": "An explosion and fire started in NIPCO gas station in Lagos on Saturday, injuring three people and damaging vehicles.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/gas-station-explosion-injures-several-and-destroys-cars-in-nigeria?traffic_source=rss"
-    },
-    {
-      "scope": "world",
-      "source": "BBC World",
-      "time": "২০ ডিসেম্বর",
-      "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
-      "summary": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.",
-      "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "scope": "world",
-      "source": "Al Jazeera",
-      "time": "২০ ডিসেম্বর",
-      "title": "Gaza family mourns mother and daughter killed in Israeli strike",
-      "summary": "A 15-year-old Palestinian girl and her mother were killed in an Israeli strike on their home in Gaza.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/gaza-family-mourns-mother-and-daughter-killed-in-israeli-strike?traffic_source=rss"
-    },
-    {
-      "scope": "world",
-      "source": "BBC World",
-      "time": "২০ ডিসেম্বর",
-      "title": "Sydney to host William's environmental Earthshot Prize in 2027",
-      "summary": "The Prince of Wales says the region \"is on the frontline of so many of the challenges our planet faces\".",
-      "url": "https://www.bbc.co.uk/news/articles/c9m2j2kre53po?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "scope": "world",
-      "source": "Al Jazeera",
-      "time": "২০ ডিসেম্বর",
-      "title": "Saudi-led strikes hit Sanaa as Houthis target Saudi power stations",
-      "summary": "Saudi-led airstrikes hit sites in Yemen’s capital, Sanaa, including gas facilities, according to Houthi media.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/saudi-led-strikes-hit-sanaa-as-houthis-target-saudi-power-stations?traffic_source=rss"
+      "title": "Police fire tear gas as anti-government protests sweep France",
+      "summary": "Police fired tear gas and arrested hundreds as anti-government protests swept across France.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/police-fire-tear-gas-as-anti-government-protests-sweep-france?traffic_source=rss"
     },
     {
       "scope": "world",
@@ -221,9 +205,25 @@ window.CATEGORY_NEWS = {
       "scope": "world",
       "source": "Al Jazeera",
       "time": "২০ ডিসেম্বর",
-      "title": "‘Palestinian prisoners’ protest Israel’s death penalty law outside embassy",
-      "summary": "Protesters gathered at Israel’s London embassy to protest Israel's amended death penalty law.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/palestinian-prisoners-protest-israels-death-penalty-law-outside-embassy?traffic_source=rss"
+      "title": "Three survivors rescued after US boat strike in Pacific",
+      "summary": "Three survivors rescued after US military strike on vessel allegedly linked to drug trafficking in Pacific waters.",
+      "url": "https://www.aljazeera.com/news/2026/12/19/three-survivors-rescued-after-us-boat-strike-in-pacific?traffic_source=rss"
+    },
+    {
+      "scope": "world",
+      "source": "BBC World",
+      "time": "২০ ডিসেম্বর",
+      "title": "Fiji extends state of disaster as El Niño fuels severe drought",
+      "summary": "Water supplies are also under threat, with more than 65% of the country's monitored sources at critical levels.",
+      "url": "https://www.bbc.co.uk/news/articles/cknv4v5pg1leo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "scope": "world",
+      "source": "Al Jazeera",
+      "time": "২০ ডিসেম্বর",
+      "title": "Cuba’s leader warns of ‘hell on earth’ if attacked as tensions with US rise",
+      "summary": "Miguel Diaz-Canel says Havana does not seek war with the US but will defend itself.",
+      "url": "https://www.aljazeera.com/news/2026/12/19/cubas-leader-warns-of-hell-on-earth-if-attacked-as-tensions-with-us-rise?traffic_source=rss"
     }
   ],
   "অর্থনীতি": [
@@ -239,9 +239,9 @@ window.CATEGORY_NEWS = {
       "scope": "local",
       "source": "The Daily Star",
       "time": "২০ ডিসেম্বর",
-      "title": "Young people fear AI is taking their jobs. Mounting evidence suggests they’re right",
-      "summary": "For three decades, an IT job provided a path to a better life in India. Over the years, millions of graduates, mostly studying engineering or computer sciences,",
-      "url": "https://www.thedailystar.net/business/global-economy/news/young-people-fear-ai-taking-their-jobs-mounting-evidence-suggests-theyre-right-4364881"
+      "title": "Vegetable exports eye bigger global markets",
+      "summary": "Bangladesh has the potential to earn significantly more foreign exchange from vegetable exports as global demand grows. However, poor cold-chain facilities, hig",
+      "url": "https://www.thedailystar.net/business/economy/news/vegetable-exports-eye-bigger-global-markets-4364926"
     },
     {
       "scope": "world",
@@ -255,9 +255,9 @@ window.CATEGORY_NEWS = {
       "scope": "local",
       "source": "The Daily Star",
       "time": "২০ ডিসেম্বর",
-      "title": "US agrees to extend Trump tariff refunds for smaller importers",
-      "summary": "The Trump administration agreed on Friday to begin processing potentially billions of dollars in refunds for smaller importers excluded from earlier reimburseme",
-      "url": "https://www.thedailystar.net/business/global-economy/news/us-agrees-extend-trump-tariff-refunds-smaller-importers-4364886"
+      "title": "Bank Asia donates ultrasound machine to Sylhet heart foundation",
+      "summary": "Bank Asia PLC has donated a colour Doppler ultrasonography machine to the National Heart Foundation, Sylhet, as part of its corporate social responsibility (CSR",
+      "url": "https://www.thedailystar.net/business/organisation-news/news/bank-asia-donates-ultrasound-machine-sylhet-heart-foundation-4364921"
     },
     {
       "scope": "world",
@@ -271,9 +271,9 @@ window.CATEGORY_NEWS = {
       "scope": "local",
       "source": "The Daily Star",
       "time": "২০ ডিসেম্বর",
-      "title": "Cable industry buckles under demand slump",
-      "summary": "Bangladesh’s cable manufacturers have an annual production capacity of around Tk 15,000 crore.",
-      "url": "https://www.thedailystar.net/business/economy/news/cable-industry-buckles-under-demand-slump-4364876"
+      "title": "NCC Bank wins Mastercard award for SME card services",
+      "summary": "NCC Bank PLC has received the ‘Excellence in Mastercard SME Business 2025-26’ at the eighth edition of the Mastercard Excellence Awards for its innovative banki",
+      "url": "https://www.thedailystar.net/business/organisation-news/news/ncc-bank-wins-mastercard-award-sme-card-services-4364906"
     },
     {
       "scope": "world",
@@ -287,9 +287,9 @@ window.CATEGORY_NEWS = {
       "scope": "local",
       "source": "The Daily Star",
       "time": "২০ ডিসেম্বর",
-      "title": "Is Bangladesh ready for a sovereign bond?",
-      "summary": "Global debt markets reward patience, not urgency. After treating a sovereign bond as a distant idea for a decade, Bangladesh suddenly seems hurried. The first s",
-      "url": "https://www.thedailystar.net/business/column/news/bangladesh-ready-sovereign-bond-4364871"
+      "title": "Prime Bank signs payroll banking deal with GMS Group",
+      "summary": "Prime Bank PLC recently signed a payroll banking agreement with GMS Group, an integrated knitwear and textile manufacturer in Bangladesh, to provide banking ser",
+      "url": "https://www.thedailystar.net/business/organisation-news/news/prime-bank-signs-payroll-banking-deal-gms-group-4364901"
     },
     {
       "scope": "world",
@@ -303,9 +303,9 @@ window.CATEGORY_NEWS = {
       "scope": "local",
       "source": "The Daily Star",
       "time": "২০ ডিসেম্বর",
-      "title": "Bangladesh denim retains top spot in EU",
-      "summary": "Bangladesh remained the European Union’s (EU) largest denim supplier during January-October 2026, maintaining a nearly 30 percent market share despite a slight ",
-      "url": "https://www.thedailystar.net/business/economy/news/bangladesh-denim-retains-top-spot-eu-4364866"
+      "title": "Young people fear AI is taking their jobs. Mounting evidence suggests they’re right",
+      "summary": "For three decades, an IT job provided a path to a better life in India. Over the years, millions of graduates, mostly studying engineering or computer sciences,",
+      "url": "https://www.thedailystar.net/business/global-economy/news/young-people-fear-ai-taking-their-jobs-mounting-evidence-suggests-theyre-right-4364881"
     },
     {
       "scope": "world",
@@ -319,9 +319,9 @@ window.CATEGORY_NEWS = {
       "scope": "local",
       "source": "The Daily Star",
       "time": "২০ ডিসেম্বর",
-      "title": "RSRM posts Tk 560cr loss in 3yrs as factory stays shut",
-      "summary": "Ratanpur Steel Re-Rolling Mills (RSRM), a company that once won a premium on listing, has reported heavy losses for three fiscal years, leaving its shareholders",
-      "url": "https://www.thedailystar.net/business/economy/news/rsrm-posts-tk-560cr-loss-3yrs-factory-stays-shut-4364861"
+      "title": "US agrees to extend Trump tariff refunds for smaller importers",
+      "summary": "The Trump administration agreed on Friday to begin processing potentially billions of dollars in refunds for smaller importers excluded from earlier reimburseme",
+      "url": "https://www.thedailystar.net/business/global-economy/news/us-agrees-extend-trump-tariff-refunds-smaller-importers-4364886"
     }
   ],
   "খেলাধুলা": [
@@ -329,9 +329,9 @@ window.CATEGORY_NEWS = {
       "scope": "world",
       "source": "BBC Sport",
       "time": "২০ ডিসেম্বর",
-      "title": "Brook defended after ugly dismissal in first Test",
-      "summary": "Emilio Gay defends Harry Brook after the England vice-captain succumbs to an ugly dismissal on day three of the first Test against South Africa in Johannesburg.",
-      "url": "https://www.bbc.co.uk/sport/cricket/articles/cwe85846nl2ro?at_medium=RSS&at_campaign=rss"
+      "title": "Gakpo nets twice as Liverpool beat Spurs to keep pressure on top two",
+      "summary": "Cody Gakpo's double gives Liverpool a 2-1 win over Tottenham in a tightly contested fixture, to move third in the Premier League.",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cx8dvllr906vo?at_medium=RSS&at_campaign=rss"
     },
     {
       "scope": "local",
@@ -345,15 +345,15 @@ window.CATEGORY_NEWS = {
       "scope": "world",
       "source": "BBC Sport",
       "time": "২০ ডিসেম্বর",
-      "title": "Greaves last woman standing as Chisnall beats Ashton",
-      "summary": "Lisa Ashton is defeated by Dave Chisnall to leave Beau Greaves as the final woman left in the PDC World Darts Championship.",
-      "url": "https://www.bbc.co.uk/sport/darts/articles/cm5y1yvveql2o?at_medium=RSS&at_campaign=rss"
+      "title": "Haaland scores twice as Man City beat Hull to keep pressure on Arsenal",
+      "summary": "Erling Haaland scores either side of half-time to give Manchester City just their second win in the Premier League in two months, with a 2-1 victory over Hull C",
+      "url": "https://www.bbc.co.uk/sport/football/videos/ck868ee7wx5no?at_medium=RSS&at_campaign=rss"
     },
     {
       "scope": "local",
       "source": "The Daily Star",
       "time": "২০ ডিসেম্বর",
-      "title": "Haaland double fires Man City to victory over Hull",
+      "title": "Haaland double fires Man City past Hull; Liverpool edge Spurs",
       "summary": "Erling Haaland struck twice as Manchester City beat Hull 2-1 to close the gap on Premier League leaders Arsenal on Saturday.",
       "url": "https://www.thedailystar.net/sports/football/news/haaland-double-fires-man-city-victory-over-hull-4364801"
     },
@@ -361,9 +361,9 @@ window.CATEGORY_NEWS = {
       "scope": "world",
       "source": "BBC Sport",
       "time": "২০ ডিসেম্বর",
-      "title": "Jaissle's improving Newcastle are Premier League's best away team",
-      "summary": "Newcastle supporters suffered a painful experience in their last match at St James' Park with a derby loss to Sunderland, but the Magpies' travelling fans are h",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cwx2e23g8zvxo?at_medium=RSS&at_campaign=rss"
+      "title": "Barnes scores twice as Newcastle come back to thrash Brentford",
+      "summary": "Harvey Barnes scores twice as Newcastle United come from behind to beat 10-man Brentford 4-1 at the Gtech Community Stadium in the Premier League.",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cw7v2vjddpv5o?at_medium=RSS&at_campaign=rss"
     },
     {
       "scope": "local",
@@ -377,9 +377,9 @@ window.CATEGORY_NEWS = {
       "scope": "world",
       "source": "BBC Sport",
       "time": "২০ ডিসেম্বর",
-      "title": "Emotional Root leads England before Ackerman ton",
-      "summary": "Joe Root’s emotional century pushes his England team closer to a significant win in the first Test against South Africa, despite a scintillating ton in response",
-      "url": "https://www.bbc.co.uk/sport/cricket/articles/cvy0e07rdr96o?at_medium=RSS&at_campaign=rss"
+      "title": "Calvert-Lewin at the double as Leeds see off 10-man Fulham",
+      "summary": "Dominic Calvert-Lewin scores twice as Leeds United beat 10-man Fulham 3-0 at Elland Road, to move up to fifth in the Premier League table.",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cmq5v990lle9o?at_medium=RSS&at_campaign=rss"
     },
     {
       "scope": "local",
@@ -393,9 +393,9 @@ window.CATEGORY_NEWS = {
       "scope": "world",
       "source": "BBC Sport",
       "time": "২০ ডিসেম্বর",
-      "title": "Ford guides Sale to shock win at leaders Leicester",
-      "summary": "George Ford kicks 16 points as Sale upset the form book to win 31-24 at Prem leaders Leicester.",
-      "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cmj4r7neknr9o?at_medium=RSS&at_campaign=rss"
+      "title": "Coventry earn late point to extend Bournemouth's winless run",
+      "summary": "Substitute Tatsuhiro Sakamoto's 89th-minute equaliser earns Coventry City a 1-1 away draw at Bournemouth, as Marco Rose's side go six games without a win in all",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cmy8611vnp78o?at_medium=RSS&at_campaign=rss"
     },
     {
       "scope": "local",
@@ -409,9 +409,9 @@ window.CATEGORY_NEWS = {
       "scope": "world",
       "source": "BBC Sport",
       "time": "২০ ডিসেম্বর",
-      "title": "Chiesa seeking Liverpool exit - Saturday's gossip",
-      "summary": "Federico Chiesa wants Serie A return, Real Madrid hope to complete JJ Gabriel signing, and Bruno Fernandes is wanted by European trio.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/ck3wgwpjpypjo?at_medium=RSS&at_campaign=rss"
+      "title": "Pochettino was once his 'protection', now Arteta is the benchmark",
+      "summary": "Mikel Arteta has overseen a big transformation at Arsenal since taking charge in his first managerial role seven years ago, but what lies ahead for the Spaniard",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cr15e59v5ggdo?at_medium=RSS&at_campaign=rss"
     },
     {
       "scope": "local",
@@ -427,9 +427,9 @@ window.CATEGORY_NEWS = {
       "scope": "world",
       "source": "TechCrunch AI",
       "time": "২০ ডিসেম্বর",
-      "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
-      "summary": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.",
-      "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/"
+      "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+      "summary": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “c",
+      "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/"
     },
     {
       "scope": "world",
@@ -443,9 +443,9 @@ window.CATEGORY_NEWS = {
       "scope": "world",
       "source": "TechCrunch AI",
       "time": "২০ ডিসেম্বর",
-      "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
-      "summary": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.",
-      "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/"
+      "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+      "summary": "Anthropic said, \"We expect this approach to be unpopular.\"",
+      "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/"
     },
     {
       "scope": "world",
@@ -459,9 +459,9 @@ window.CATEGORY_NEWS = {
       "scope": "world",
       "source": "TechCrunch AI",
       "time": "২০ ডিসেম্বর",
-      "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
-      "summary": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of deve",
-      "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/"
+      "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
+      "summary": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.",
+      "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/"
     },
     {
       "scope": "world",
@@ -475,9 +475,9 @@ window.CATEGORY_NEWS = {
       "scope": "world",
       "source": "TechCrunch AI",
       "time": "২০ ডিসেম্বর",
-      "title": "OpenAI adds live video chat to ChatGPT",
-      "summary": "This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing.",
-      "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/"
+      "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+      "summary": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.",
+      "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/"
     },
     {
       "scope": "world",
@@ -491,9 +491,9 @@ window.CATEGORY_NEWS = {
       "scope": "world",
       "source": "TechCrunch AI",
       "time": "২০ ডিসেম্বর",
-      "title": "Thinking Machines launches its real-time AI model in limited preview",
-      "summary": "After a bumpy year, Murati's Thinking Machines delivered a small but real win — the real-time AI model it said was coming.",
-      "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/"
+      "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+      "summary": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of deve",
+      "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/"
     },
     {
       "scope": "world",
@@ -507,9 +507,9 @@ window.CATEGORY_NEWS = {
       "scope": "world",
       "source": "TechCrunch AI",
       "time": "২০ ডিসেম্বর",
-      "title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
-      "summary": "Copperhead's fundraising struggles come as the number of Indian deep tech startups securing their first investment fell 53% in 2026.",
-      "url": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/"
+      "title": "OpenAI adds live video chat to ChatGPT",
+      "summary": "This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing.",
+      "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/"
     },
     {
       "scope": "world",
@@ -547,7 +547,7 @@ window.FALLBACK_GITHUB_REPOS = [
   {
     "name": "sherwinvishesh/Intelligent-Model-Router",
     "lang": "Python",
-    "stars": "1.0k",
+    "stars": "1.1k",
     "desc": "Stop paying top-model prices for easy prompts. A free, open-source router scores every prompt on your machine and sends it to the cheapest m",
     "url": "https://github.com/sherwinvishesh/Intelligent-Model-Router"
   },
@@ -561,14 +561,14 @@ window.FALLBACK_GITHUB_REPOS = [
   {
     "name": "DominikScholz/walzer",
     "lang": "TypeScript",
-    "stars": "954",
+    "stars": "961",
     "desc": "The three.js of audio: write songs in a few lines of JavaScript in a live editor, then play them in any app with a small Rust/WASM engine. A",
     "url": "https://github.com/DominikScholz/walzer"
   },
   {
     "name": "wzc520pyfm/open-intelligent-ui",
     "lang": "TypeScript",
-    "stars": "742",
+    "stars": "747",
     "desc": "Intelligent Generative UI without a component catalog — the model builds pages on UI SDK and DESIGN.md.",
     "url": "https://github.com/wzc520pyfm/open-intelligent-ui"
   },
