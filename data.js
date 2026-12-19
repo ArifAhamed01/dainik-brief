@@ -1,4 +1,4 @@
-// Auto-updated by GitHub Actions on 2026-12-19 08:05 UTC
+// Auto-updated by GitHub Actions on 2026-12-19 08:11 UTC
 
 window.FALLBACK_WEATHER = {
   location: 'ঢাকা, বাংলাদেশ',
@@ -43,6 +43,14 @@ window.CATEGORY_NEWS = {
       "scope": "local",
       "source": "BBC বাংলা",
       "time": "১৯ ডিসেম্বর",
+      "title": "তিস্তায় নতুন প্রকল্পের প্রস্তাব, বাংলাদেশে যাওয়ার আগে জল নিয়ন্ত্রণ করতে চাইছে ভারত?",
+      "summary": "তিস্তা ব্যারাজ প্রকল্পের কয়েকটি অংশে গতি আনতে নতুন পদক্ষেপ শুরু করতে চলেছে ভারত। পশ্চিমবঙ্গের নতুন সরকার আসার পরে এই প্রকল্পের সঙ্গে জড়িত কয়েকটি উপ-প্রকল্পের জন",
+      "url": "https://www.bbc.com/bengali/articles/cm20q2g62envo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "scope": "local",
+      "source": "BBC বাংলা",
+      "time": "১৯ ডিসেম্বর",
       "title": "আগামী এক বছরে ধাপে ধাপে লেবানন ছাড়বে জাতিসংঘের শান্তিরক্ষীরা",
       "summary": "সাম্প্রতিক মাসগুলোতে লেবানন ও ইসরায়েলের সেনাবাহিনীর মধ্যে সংঘাত এড়াতে সমন্বয় প্রক্রিয়ার অংশ হিসেবে কাজ করেছে শান্তিরক্ষীরা। পাশাপাশি দখলকৃত এলাকায় এখনো জনবসতি র",
       "url": "https://www.bbc.com/bengali/articles/cke898282jp1o?at_medium=RSS&at_campaign=rss"
@@ -70,14 +78,6 @@ window.CATEGORY_NEWS = {
       "title": "জাজিরায় আওয়ামী লীগ ও যৌথ বাহিনীর মধ্যে সংঘর্ষে গুলির ব্যবহার নিয়ে প্রশ্ন",
       "summary": "শরীয়তপুরের জাজিরায় কার্যক্রম নিষিদ্ধ থাকা আওয়ামী লীগের কর্মী-সমর্থকদের সঙ্গে যৌথবাহিনীর সংঘর্ষের ঘটনায় আইনশৃঙ্খলা বাহিনী বাড়তি বলপ্রয়োগের করেছে কিনা এই প্",
       "url": "https://www.bbc.com/bengali/articles/cmkgkkkkpnkvo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "scope": "local",
-      "source": "BBC বাংলা",
-      "time": "১৯ ডিসেম্বর",
-      "title": "'তাজমহলের টুকরো' কী ভাবে লন্ডনের নিলাম- ঘরে পৌঁছাল?",
-      "summary": "মনে করা হয়, তাজমহলের একটি ভূগর্ভস্থ ঘরে মার্বেলের এই টুকরোটি পেয়েছিলেন কর্নেল পোনল ফিপ্স। ইংল্যান্ডে ফেরার সময় সেটি সঙ্গে করে নিয়ে যান তিনি।",
-      "url": "https://www.bbc.com/bengali/articles/cqj6ll4ngjxeo?at_medium=RSS&at_campaign=rss"
     }
   ],
   "আন্তর্জাতিক": [
@@ -133,6 +133,14 @@ window.CATEGORY_NEWS = {
       "scope": "world",
       "source": "Al Jazeera",
       "time": "১৯ ডিসেম্বর",
+      "title": "White House accused of ‘bypassing Congress’ in $6bn arms sale to Israel",
+      "summary": "Senior Democrats have accused the Trump administration of waiting until the holidays to push through the reported deal.",
+      "url": "https://www.aljazeera.com/news/2026/12/19/white-house-accused-of-bypassing-congress-in-6bn-arms-sale-to-israel?traffic_source=rss"
+    },
+    {
+      "scope": "world",
+      "source": "Al Jazeera",
+      "time": "১৯ ডিসেম্বর",
       "title": "Diaz scores to put Bayern back on the winning trail against Bremen",
       "summary": "Vincent Kompany's Bayern Munich are one point behind leaders Borussia Dortmund, who have a game in hand.",
       "url": "https://www.aljazeera.com/sports/2026/12/19/bayern-munich-werder-bremen-bundesliga-luis-diaz-dalot-upamecano?traffic_source=rss"
@@ -168,14 +176,6 @@ window.CATEGORY_NEWS = {
       "title": "‘My son struggles to breathe’: Sudan’s displaced face medicine shortages",
       "summary": "Charitable efforts in Sudan fund vital treatment as medicine prices rise 500% due to conflict and infrastructure damage.",
       "url": "https://www.aljazeera.com/features/2026/12/19/my-son-struggles-to-breathe-sudans-displaced-face-medicine-shortages?traffic_source=rss"
-    },
-    {
-      "scope": "world",
-      "source": "Al Jazeera",
-      "time": "১৯ ডিসেম্বর",
-      "title": "Hull City under investigation by regulator over stadium security disclosure",
-      "summary": "Hull, who play at the 25,000-capacity MKM Stadium, secured promotion to the Premier League last season.",
-      "url": "https://www.aljazeera.com/sports/2026/12/19/hull-city-investigation-independent-football-regulator-mkm-stadium-premier-league?traffic_source=rss"
     }
   ],
   "অর্থনীতি": [
@@ -233,14 +233,6 @@ window.CATEGORY_NEWS = {
       "scope": "world",
       "source": "BBC Sport",
       "time": "১৯ ডিসেম্বর",
-      "title": "Fernandez v Cherki - Man City's revolving door at number 10",
-      "summary": "BBC Sport analyses the evolution of Manchester City’s midfield, focusing on the differing profiles of Enzo Fernandez and Rayan Cherki.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cmgrevlzevzwo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "scope": "world",
-      "source": "BBC Sport",
-      "time": "১৯ ডিসেম্বর",
       "title": "Russell leads Bath to record away win at Newcastle",
       "summary": "Finn Russell scores two tries and enjoys a 100% success rate with the boot as Bath overwhelm Newcastle Red Bulls.",
       "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cv36gly600e8o?at_medium=RSS&at_campaign=rss"
@@ -252,6 +244,14 @@ window.CATEGORY_NEWS = {
       "title": "Muller helps Vancouver Whitecaps win first MLS Cup",
       "summary": "Former Germany forward Thomas Muller helps Vancouver Whitecaps claim their first MLS Cup with a 1-0 win against New England Revolution.",
       "url": "https://www.bbc.co.uk/sport/football/articles/cmx272925q9do?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "scope": "world",
+      "source": "BBC Sport",
+      "time": "১৯ ডিসেম্বর",
+      "title": "Fernandez v Cherki - Man City's revolving door at number 10",
+      "summary": "BBC Sport analyses the evolution of Manchester City’s midfield, focusing on the differing profiles of Enzo Fernandez and Rayan Cherki.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmgrevlzevzwo?at_medium=RSS&at_campaign=rss"
     },
     {
       "scope": "world",
@@ -438,7 +438,7 @@ window.FALLBACK_GITHUB_REPOS = [
   {
     "name": "xuliang2024/lowb",
     "lang": "TypeScript",
-    "stars": "608",
+    "stars": "609",
     "desc": "AI 订阅卡网比价、自助小店行情与 API 中转站监控雷达（lowb.cc）：聚合 1,400+ 卡网/发卡站 39,500+ 商品报价，对比 ChatGPT Plus/Pro、Claude、Gemini、Grok、Cursor 有货最低价、90 天价格历史与 170+ API ",
     "url": "https://github.com/xuliang2024/lowb"
   },
