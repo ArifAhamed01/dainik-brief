@@ -334,6 +334,8 @@ img { max-width: 100%; height: auto; }
 .dark .dark\:text-amber-400 { color: #fbbf24; }
 .dark .dark\:text-emerald-400 { color: #34d399; }
 .dark .dark\:text-indigo-300 { color: #a5b4fc; }
+.dark .dark\:text-emerald-300 { color: #6ee7b7; }
+.dark .dark\:bg-indigo-950\/50 { background-color: rgb(30 27 75 / 0.5); }
 .dark .dark\:text-indigo-400 { color: #818cf8; }
 
 .dark .dark\:border-white { border-color: #ffffff; }
