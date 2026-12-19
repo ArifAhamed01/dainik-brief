@@ -1,0 +1,45 @@
+@font-face { font-family: 'Noto Sans Bengali'; font-weight: 400 700; font-display: swap; src: url(kit/noto-sans-bengali-bengali.woff2) format('woff2'); unicode-range: U+0951-0952, U+0964-0965, U+0980-09FE, U+200C-200D, U+25CC; }
+:root { --paper: #f4f1ea; --ink: #16201b; --muted: #4d5a53; --mark: #0f6b4a; --line: #d9d3c6; color-scheme: light; }
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); scroll-behavior: smooth; }
+body { margin: 0; font-family: "Instrument Sans", "Noto Sans Bengali", system-ui, sans-serif; font-size: 1.0625rem; line-height: 1.55; }
+.ts-track, .ts-track > .title, .ts-flow .heading { font-family: "Instrument Sans", "Noto Sans Bengali", system-ui, sans-serif; }
+.ts-flow .heading { font-weight: 600; }
+a { color: inherit; text-underline-offset: .2em; }
+a:not(.ts-button):hover { color: var(--mark); }
+:focus-visible { outline: 2px solid var(--mark); outline-offset: 3px; }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.skip { position: absolute; left: 1rem; top: -4rem; z-index: 9; padding: .6rem 1rem; background: var(--ink); color: var(--paper); }
+.skip:focus { top: 1rem; }
+.ts-track > .menu a { text-decoration: none; min-block-size: 44px; display: inline-flex; align-items: center; }
+.ts-track > .context, .ts-flow .context, .piece-3 .action p { color: var(--muted); }
+.ts-track > .work video { border-radius: 22px; box-shadow: 0 20px 50px -24px #16201b66; background: #000; aspect-ratio: 9/16; max-block-size: 66svh; }
+.ts-track > .action { display: flex; flex-wrap: wrap; gap: .75rem; }
+.play, #mode { font: inherit; font-weight: 590; min-block-size: 3.125em; padding: .7em 1.2em; border-radius: .48em; border: 1.5px solid var(--ink); background: transparent; color: var(--ink); cursor: pointer; transition: transform .2s; }
+.play:hover, #mode:hover { transform: translateY(-1px); }
+.play:active, #mode:active { transform: scale(.97); }
+input[type=range] { accent-color: var(--mark); min-block-size: 44px; }
+.ts-flow { padding-block-end: clamp(4rem, 9vw, 9rem); }
+.ts-flow img, .swap { border-radius: 18px; box-shadow: 0 18px 44px -26px #16201b55; }
+.ts-flow .work img, .ts-flow .other img { max-block-size: 80svh; margin-inline: auto; }
+.swap { position: relative; margin: 0; max-inline-size: min(100%, 37svh); margin-inline: auto; aspect-ratio: 780/1688; overflow: hidden; }
+.swap img { position: absolute; inset: 0; width: 100%; height: 100%; box-shadow: none; border-radius: 0; transition: opacity .45s; }
+.swap[data-mode=light] .dark, .swap[data-mode=dark] .light { opacity: 0; }
+.piece-3 .action { display: flex; flex-wrap: wrap; align-items: center; gap: 1rem 1.5rem; }
+.piece-3 .action p { margin: 0; max-inline-size: 40ch; }
+.records { display: grid; grid-template-columns: max-content 1fr; gap: 0; margin: 0; }
+.records dt, .records dd { margin: 0; padding: .9rem 0; border-top: 1px solid var(--line); }
+.records dt { font-weight: 600; padding-inline-end: 2rem; }
+.live { display: block; inline-size: min(100%, 420px); block-size: min(80svh, 820px); margin-inline: auto; border: 10px solid var(--ink); border-radius: 34px; background: #fff; }
+.piece-8 .work img { max-block-size: 70svh; }
+.foot { border-top: 1px solid var(--line); padding: 2rem clamp(1.25rem, 4vw, 6rem); color: var(--muted); font-size: .95rem; }
+.foot p { margin: .3rem 0; }
+@media (max-width: 760px) {
+  .ts-track > .action > * { flex: 1 1 100%; }
+  .records { grid-template-columns: 1fr; }
+  .records dd { border-top: 0; padding-top: 0; }
+}
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .swap img, .play, #mode { transition: none; } }
+.ts-flow .ts-button { display: inline-block; min-block-size: 3.125em; padding: .78em 1.42em; border-radius: .48em; background: var(--mark); color: #fff; font-weight: 590; text-decoration: none; transition: transform .2s; }
+.ts-flow .ts-button:hover { transform: translateY(-1px); color: #fff; }
+.ts-flow .ts-button:active { transform: scale(.97); }

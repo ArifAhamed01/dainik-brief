@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="bn" data-type="software">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>দৈনিক ব্রিফ — সকালের খবর, আবহাওয়া আর টেক আপডেট এক জায়গায়</title>
+<meta name="description" content="ফ্রি বাংলা ওয়েব অ্যাপ: GPS আবহাওয়ায় ছাতার পরামর্শ, বাংলাদেশ ও বিশ্বের শীর্ষ ১৪ খবর, এআই আর GitHub ট্রেন্ডিং। ইন্টারনেট ছাড়াও চলে।">
+<meta name="page-type" content="software">
+<meta name="site-kind" content="software">
+<meta name="theme-color" content="#f4f1ea">
+<meta property="og:title" content="দৈনিক ব্রিফ">
+<meta property="og:description" content="খবর, আবহাওয়া আর টেক আপডেট এক জায়গায়। সম্পূর্ণ ফ্রি।">
+<meta property="og:image" content="img/promo.jpg">
+<link rel="icon" href="../icon-192.png">
+<link rel="stylesheet" href="kit/font.css">
+<link rel="stylesheet" href="kit/opening.css">
+<link rel="stylesheet" href="kit/menu.css">
+<link rel="stylesheet" href="kit/body.css">
+<link rel="stylesheet" href="site.css">
+<script src="kit/menu.js" defer></script>
+<script src="site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">মূল অংশে যান</a>
+
+<section class="ts-track">
+  <nav class="menu" data-ts-menu="মেনু" aria-label="প্রধান">
+    <a href="./" rel="home">দৈনিক ব্রিফ</a>
+    <a href="#problem">আবহাওয়া</a>
+    <a href="#sources">খবরের উৎস</a>
+    <a href="#offline">অফলাইন</a>
+    <a href="../" data-ts-keep>অ্যাপ খুলুন</a>
+  </nav>
+  <h1 class="title">বাংলা খবর, আবহাওয়া আর টেক এক স্ক্রিনে</h1>
+  <p class="context">প্রতি ৩ ঘণ্টায় নতুন শিরোনাম। কোনো অ্যাকাউন্ট লাগে না, খরচও নেই।</p>
+  <div class="work">
+    <video id="promo" src="img/promo.mp4" poster="img/promo.jpg" muted playsinline preload="metadata" aria-describedby="promo-alt"></video>
+    <p id="promo-alt" class="sr">২৫ সেকেন্ডের ডেমো: আবহাওয়া কার্ড, শীর্ষ ১৪ খবর, টেক ট্যাব, ডার্ক মোড আর হোয়াটসঅ্যাপ শেয়ার।</p>
+  </div>
+  <div class="action">
+    <a class="ts-button" href="../">অ্যাপ খুলুন</a>
+    <button type="button" class="play" id="play" aria-pressed="false">ডেমো চালান</button>
+  </div>
+  <div class="other">
+    <label for="seek" class="sr">ডেমোর সময়</label>
+    <input type="range" id="seek" min="0" max="25" step="0.1" value="10">
+  </div>
+</section>
+
+<main id="main" class="ts-flow">
+  <section class="piece-2" id="problem">
+    <h2 class="heading">ছাতা নেবেন কি না, বের হওয়ার আগেই জানুন</h2>
+    <div class="work"><img src="img/weather.webp" alt="আবহাওয়া কার্ড: তাপমাত্রা, পোশাকের পরামর্শ আর সারাদিনের পূর্বাভাস" width="780" height="900" loading="lazy"></div>
+    <p class="context">ফোনের GPS থেকে আপনার এলাকার আবহাওয়া আসে। বৃষ্টির সম্ভাবনা দেখে অ্যাপ বলে দেয় ছাতা লাগবে কি না, আর তাপমাত্রা দেখে কেমন পোশাক পরবেন। GPS বন্ধ থাকলে ঢাকার আবহাওয়া দেখায়।</p>
+  </section>
+
+  <div class="piece-3" id="theme">
+    <div class="work">
+      <figure class="swap" data-mode="light">
+        <img class="light" src="img/home.webp" alt="লাইট মোডে হোম স্ক্রিন" width="780" height="1688" loading="lazy">
+        <img class="dark" src="img/home-dark.webp" alt="ডার্ক মোডে হোম স্ক্রিন" width="780" height="1688" loading="lazy">
+      </figure>
+    </div>
+    <div class="action">
+      <button type="button" id="mode" aria-pressed="false">ডার্ক মোড দেখুন</button>
+      <p>রাতে পড়ার জন্য এক ট্যাপে ডার্ক মোড। অ্যাপ আপনার পছন্দ মনে রাখে।</p>
+    </div>
+  </div>
+
+  <div class="piece-4">
+    <div class="work"><img src="img/news.webp" alt="শীর্ষ খবরের তালিকা, প্রতিটির পাশে উৎসের নাম" width="780" height="1688" loading="lazy"></div>
+    <p class="context">হোম পেজে বাংলাদেশের ৭টা আর বিশ্বের ৭টা, মোট ১৪টা শিরোনাম। প্রতিটা খবরের পাশে উৎসের নাম থাকে, ট্যাপ করলে মূল লেখায় যায়।</p>
+  </div>
+
+  <section class="piece-5" id="sources">
+    <h2 class="heading">পাঁচ বিভাগে বারোটা উৎস</h2>
+    <dl class="records">
+      <dt>বাংলাদেশ</dt><dd>BBC বাংলা, প্রথম আলো, ঢাকা পোস্ট</dd>
+      <dt>আন্তর্জাতিক</dt><dd>BBC World, Al Jazeera</dd>
+      <dt>অর্থনীতি</dt><dd>BBC Business, The Daily Star</dd>
+      <dt>খেলাধুলা</dt><dd>BBC Sport, The Daily Star</dd>
+      <dt>প্রযুক্তি ও এআই</dt><dd>TechCrunch AI, The Verge, আর GitHub-এর ট্রেন্ডিং রিপো</dd>
+      <dt>নিজের উৎস</dt><dd>যেকোনো RSS লিংক যোগ করুন, সেটার খবরও তালিকায় আসবে</dd>
+    </dl>
+  </section>
+
+  <section class="piece-6" id="offline">
+    <h2 class="heading">ইন্টারনেট চলে গেলেও শেষবার দেখা খবর পড়া যায়</h2>
+    <p class="context">একবার খুললেই অ্যাপ নিজের কপি ফোনে রেখে দেয়। বাসে, লিফটে বা নেট না থাকলে আবার খুলুন, আগের খবর আর আবহাওয়া সেখানেই থাকবে। হোম স্ক্রিনে যোগ করলে অ্যাপের মতোই খোলে।</p>
+  </section>
+
+  <div class="piece-7">
+    <div class="work">
+      <iframe class="live" src="../" title="দৈনিক ব্রিফ অ্যাপ, সরাসরি" loading="lazy"></iframe>
+    </div>
+  </div>
+
+  <div class="piece-8">
+    <div class="work"><img src="img/share.webp" alt="হোয়াটসঅ্যাপে আজকের ব্রিফ শেয়ার করার স্ক্রিন" width="780" height="1688" loading="lazy"></div>
+    <p class="context">পছন্দের শিরোনামগুলো এক ট্যাপে হোয়াটসঅ্যাপে পাঠান। পরিবারের গ্রুপে সকালের ব্রিফ একবারে চলে যায়।</p>
+    <div class="action"><a class="ts-button" href="../">আজকের ব্রিফ খুলুন</a></div>
+  </div>
+</main>
+
+<footer class="foot">
+  <p>দৈনিক ব্রিফ · ফ্রি ও ওপেন সোর্স · <a href="https://github.com/ArifAhamed01/dainik-brief">GitHub</a></p>
+  <p>খবরের স্বত্ব নিজ নিজ প্রকাশকের। আবহাওয়া: Open-Meteo। ফন্ট: Instrument Sans ও Noto Sans Bengali (SIL OFL)।</p>
+</footer>
+</body>
+</html>
