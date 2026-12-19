@@ -18,7 +18,7 @@ DATA_FILE = "data.js"
 FEEDS = {
     "বাংলাদেশ": [
         ("BBC বাংলা", "local", "https://feeds.bbci.co.uk/bengali/rss.xml"),
-        ("The Daily Star", "local", "https://www.thedailystar.net/frontpage/rss.xml"),
+        ("প্রথম আলো", "local", "https://www.prothomalo.com/stories.rss"),  # Daily Star frontpage feed stopped in 2022
     ],
     "আন্তর্জাতিক": [
         ("BBC World", "world", "https://feeds.bbci.co.uk/news/world/rss.xml"),
@@ -84,7 +84,7 @@ def parse_rss(xml_bytes: bytes, source: str, scope: str, limit: int = 6):
         if desc_el is None:
             desc_el = node.find("{http://www.w3.org/2005/Atom}summary")
 
-        title = strip_html(title_el.text if title_el is not None else "")
+        title = strip_html("".join(title_el.itertext()) if title_el is not None else "")
         link = ""
         if link_el is not None:
             link = (link_el.text or link_el.attrib.get("href") or "").strip()

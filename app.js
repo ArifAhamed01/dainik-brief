@@ -349,7 +349,7 @@ const switchPage = (page) => {
   });
 };
 
-const fetchOpenMeteo = async (lat, lon, label) => {
+const fetchOpenMeteo = async (lat, lon, label, fromGps = false) => {
   const url = `https://api.open-meteo.com/v1/forecast?latitude=${lat}&longitude=${lon}&current=temperature_2m,relative_humidity_2m,apparent_temperature,weather_code,wind_speed_10m&hourly=temperature_2m,precipitation_probability,weather_code&daily=temperature_2m_max,temperature_2m_min,sunrise,sunset&timezone=auto&forecast_days=2`;
   const res = await fetch(url);
   if (!res.ok) throw new Error('Weather error');
@@ -377,7 +377,7 @@ const fetchOpenMeteo = async (lat, lon, label) => {
 
   state.weather = {
     location: label,
-    isLive: true,
+    isLive: fromGps,
     currentTemp: Math.round(cur.temperature_2m),
     feelsLike: Math.round(cur.apparent_temperature),
     highTemp: Math.round(daily.temperature_2m_max[0]),
@@ -420,7 +420,7 @@ const detectAndFetchWeather = (force = false) => {
           city = [g.city || g.locality, g.countryName].filter(Boolean).join(', ') || city;
         }
       } catch {}
-      try { await fetchOpenMeteo(latitude, longitude, city); } catch { state.weather = window.FALLBACK_WEATHER; renderWeather(); }
+      try { await fetchOpenMeteo(latitude, longitude, city, true); } catch { state.weather = window.FALLBACK_WEATHER; renderWeather(); }
     },
     async () => {
       try { await fetchOpenMeteo(23.8103, 90.4125, 'ঢাকা, বাংলাদেশ'); } catch { state.weather = window.FALLBACK_WEATHER; renderWeather(); }
