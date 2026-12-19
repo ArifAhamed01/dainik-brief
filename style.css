@@ -263,6 +263,7 @@ img { max-width: 100%; height: auto; }
 
 .text-white { color: #ffffff; }
 .text-slate-400 { color: #94a3b8; }
+html:not(.dark) .text-slate-400 { color: #64748b; }  /* WCAG AA contrast on light backgrounds */
 .text-slate-500 { color: #64748b; }
 .text-slate-600 { color: #475569; }
 .text-slate-700 { color: #334155; }
@@ -366,3 +367,7 @@ img { max-width: 100%; height: auto; }
   .sm\:text-5xl { font-size: 3rem; line-height: 1; }
   .sm\:text-sm { font-size: 0.875rem; line-height: 1.25rem; }
 }
+
+/* Reserve space before app.js fills these, so content below doesn't jump (CLS). */
+#hourly-strip:empty { min-height: 84px; }
+#home-news-list:empty { min-height: 100vh; }
