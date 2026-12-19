@@ -1,4 +1,6 @@
-const CACHE_NAME = 'dainik-brief-v4';
+const CACHE_NAME = 'dainik-brief-v5';
+const NETWORK_FIRST_SUFFIXES = ['/data.js', '/index.html', '/style.css', '/app.js', '/'];
+const CACHE_FIRST_SUFFIXES = ['/icon.svg', '/icon-192.png', '/icon-512.png', '/manifest.json'];
 const CORE_ASSETS = [
   './',
   './index.html',
@@ -34,15 +36,33 @@ self.addEventListener('fetch', (event) => {
   const url = new URL(req.url);
   if (url.origin !== self.location.origin) return;
 
-  if (url.pathname.endsWith('/data.js') || url.pathname.endsWith('/index.html') || url.pathname.endsWith('/')) {
+  if (NETWORK_FIRST_SUFFIXES.some((suffix) => url.pathname.endsWith(suffix))) {
     event.respondWith(
       fetch(req)
         .then((res) => {
-          const clone = res.clone();
-          caches.open(CACHE_NAME).then((cache) => cache.put(req, clone));
+          if (res && res.ok) {
+            const clone = res.clone();
+            caches.open(CACHE_NAME).then((cache) => cache.put(req, clone));
+          }
           return res;
         })
         .catch(() => caches.match(req, { ignoreSearch: true }))  // shared links add ?fbclid etc.
+    );
+    return;
+  }
+
+  if (CACHE_FIRST_SUFFIXES.some((suffix) => url.pathname.endsWith(suffix)) || url.pathname.includes('/fonts/')) {
+    event.respondWith(
+      caches.match(req).then((cached) => {
+        if (cached) return cached;
+        return fetch(req).then((res) => {
+          if (res && res.ok) {
+            const clone = res.clone();
+            caches.open(CACHE_NAME).then((cache) => cache.put(req, clone));
+          }
+          return res;
+        });
+      })
     );
     return;
   }
@@ -51,8 +71,10 @@ self.addEventListener('fetch', (event) => {
     caches.match(req).then((cached) => {
       const fetchPromise = fetch(req)
         .then((res) => {
-          const clone = res.clone();
-          caches.open(CACHE_NAME).then((cache) => cache.put(req, clone));
+          if (res && res.ok) {
+            const clone = res.clone();
+            caches.open(CACHE_NAME).then((cache) => cache.put(req, clone));
+          }
           return res;
         })
         .catch(() => cached);
