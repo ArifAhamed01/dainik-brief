@@ -1,4 +1,4 @@
-// Auto-updated by GitHub Actions on 2026-12-19 23:56 UTC
+// Auto-updated by GitHub Actions on 2026-12-20 05:26 UTC
 
 window.FALLBACK_WEATHER = {
   location: 'ঢাকা, বাংলাদেশ',
@@ -35,6 +35,54 @@ window.CATEGORY_NEWS = {
       "scope": "local",
       "source": "BBC বাংলা",
       "time": "২০ ডিসেম্বর",
+      "title": "এপস্টিন ফাইলসে 'বিব্রতকর তথ্য' থাকার অভিযোগ নিয়ে যা বলছেন মেলানিয়া ট্রাম্প",
+      "summary": "কেন্টাকি অঙ্গরাজ্যের রিপাবলিকান নেতা টমাস ম্যাসি অভিযোগ করেন, মেলানিয়ার সম্পর্কে 'বিব্রতকর' তথ্য থাকার কারণেই ডোনাল্ড ট্রাম্প এপস্টিন সম্পর্কিত নথি প্রকাশের ",
+      "url": "https://www.bbc.com/bengali/articles/c5m2l2lrd7g9o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "scope": "local",
+      "source": "প্রথম আলো",
+      "time": "২০ ডিসেম্বর",
+      "title": "মেক্সিকোর আগ্নেয়গিরি থেকে ছাই ও জ্বলন্ত খণ্ডের উদ্‌গিরণ",
+      "summary": "",
+      "url": "https://www.prothomalo.com/video/international/51z6xid07a"
+    },
+    {
+      "scope": "local",
+      "source": "ঢাকা পোস্ট",
+      "time": "২০ ডিসেম্বর",
+      "title": "গুজরাটে ফার্নিচারের গুদামে আগুন লেগে ৯ জনের মৃত্যু",
+      "summary": "",
+      "url": "https://www.dhakapost.com/international/506594"
+    },
+    {
+      "scope": "local",
+      "source": "BBC বাংলা",
+      "time": "২০ ডিসেম্বর",
+      "title": "পত্রিকা: 'ডিসেম্বরের শেষ ১০ দিন ঘিরে শঙ্কা'",
+      "summary": "রোববার ঢাকা থেকে প্রকাশিত পত্রিকাগুলোর শিরোনামে আওয়ামী লীগের অবরোধে গোপালগঞ্জ ও মাদারীপুরে সংঘর্ষ-প্রাণহানি, ডিসেম্বরের শেষ ১০ দিনে নাশকতার শঙ্কা, মুক্তিযোদ্ধা",
+      "url": "https://www.bbc.com/bengali/articles/cmqj5jkn1v2po?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "scope": "local",
+      "source": "প্রথম আলো",
+      "time": "২০ ডিসেম্বর",
+      "title": "চট্টগ্রামের আলোচিত সন্ত্রাসী রায়হান গ্রেপ্তার",
+      "summary": "এর আগে বেশ কয়েকবার অভিযানের মধ্যেই পালিয়ে যেতে সমর্থ হলেও এবার পুলিশের হাতে তিনি গ্রেপ্তার হয়েছেন। তাঁর কাছ থেকে দুটি অস্ত্র উদ্ধার করা হয়েছে।",
+      "url": "https://www.prothomalo.com/bangladesh/district/d90km88zyg"
+    },
+    {
+      "scope": "local",
+      "source": "ঢাকা পোস্ট",
+      "time": "২০ ডিসেম্বর",
+      "title": "গোপালগঞ্জসহ ১১ জেলায় ১৩২ প্লাটুন বিজিবি মোতায়েন",
+      "summary": "",
+      "url": "https://www.dhakapost.com/national/506593"
+    },
+    {
+      "scope": "local",
+      "source": "BBC বাংলা",
+      "time": "২০ ডিসেম্বর",
       "title": "আওয়ামী লীগের সঙ্গে পুলিশ-বিজিবির সংঘর্ষে অন্তত পাঁচ জন নিহত",
       "summary": "ঢাকা-বরিশাল মহাসড়কের টেকেরহাট ও বড়ইতলা এলাকায় কার্যক্রম নিষিদ্ধ আওয়ামী লীগের নেতাকর্মীদের সঙ্গে পুলিশ-বিজিবির ব্যাপক সংঘর্ষে অন্তত পাঁচ জন নিহত হয়েছে বলে জানা গ",
       "url": "https://www.bbc.com/bengali/articles/c8p3v3xl47xpo?at_medium=RSS&at_campaign=rss"
@@ -43,89 +91,41 @@ window.CATEGORY_NEWS = {
       "scope": "local",
       "source": "প্রথম আলো",
       "time": "২০ ডিসেম্বর",
-      "title": "গাজীপুরে কাগজের মিলে লুকিয়ে রাখা সরকারি পাঠ্যবই উদ্ধারের ঘটনায় গ্রেপ্তার ৬",
-      "summary": "গত বৃহস্পতিবার সন্ধ্যায় শ্রীপুরের তেলিহাটি ইউনিয়নের তালতলী এলাকার একটি কাগজের মিলে পরিবেশ অধিদপ্তরের ভ্রাম্যমাণ আদালত পরিচালনার সময় এসব সরকারি পাঠ্যবই মজুত থাকা",
-      "url": "https://www.prothomalo.com/bangladesh/crime/8iai72hrde"
+      "title": "অ্যান্টিম্যাটারকে রকেটের জ্বালানি হিসেবে ব্যবহার করা গেলে কেমন হতো",
+      "summary": "",
+      "url": "https://www.bigganchinta.com/physics/7jh1dgwct7"
     },
     {
       "scope": "local",
       "source": "ঢাকা পোস্ট",
       "time": "২০ ডিসেম্বর",
-      "title": "মানিকগঞ্জে চেকসংক্রান্ত মামলায় এনসিপি নেতা গ্রেপ্তার",
+      "title": "বেক্সিমকো গ্রিন সুকুকের মেয়াদ বাড়ছে ৬ বছর",
       "summary": "",
-      "url": "https://www.dhakapost.com/country/506543"
+      "url": "https://www.dhakapost.com/economy/506592"
     },
     {
       "scope": "local",
       "source": "BBC বাংলা",
       "time": "২০ ডিসেম্বর",
-      "title": "আবার আলোচনায় তারেক রহমানের ভারত সফর",
-      "summary": "এর আগে গত অগাস্টে প্রধানমন্ত্রীর ভারত সফরের জন্য অনুকূল পরিবেশের শর্ত হিসেবে ঢাকার দিক থেকে সাবেক প্রধানমন্ত্রী শেখ হাসিনা ও ভারতে আটক শরীফ ওসমান হাদি হত্যায় অভ",
-      "url": "https://www.bbc.com/bengali/articles/cm5y1yp5pyeeo?at_medium=RSS&at_campaign=rss"
+      "title": "'বলা হয়েছিল আমার সন্তান মারা গেছে, ৪২ বছর পর সে আমাকে ইমেইল করল'",
+      "summary": "১৯৭৬ সালে ডায়ান শিহানের প্রথম সন্তান হয়। তাকে বলা হয়েছিল যে প্রসবের সময় শিশুটি মারা গেছে। চার দশক পর, তিনি জানতে পারেন যে তার সন্তান তখনও জীবিত আছে। অস্ট্রে",
+      "url": "https://www.bbc.com/bengali/articles/c539g9wj3jx4o?at_medium=RSS&at_campaign=rss"
     },
     {
       "scope": "local",
       "source": "প্রথম আলো",
       "time": "২০ ডিসেম্বর",
-      "title": "শায়রুল কবির খানের বাবা আবদুর রহিম খান মারা গেছেন",
-      "summary": "ময়মনসিংহ মেডিকেল কলেজ হাসপাতালের আইসিইউতে চিকিৎসাধীন অবস্থায় নেত্রকোনার প্রবীণ রাজনীতিক আবদুর রহিম খানের মৃত্যু হয়।",
-      "url": "https://www.prothomalo.com/bangladesh/6iiyh6se0s"
+      "title": "ভুয়া চাকরির সাক্ষাৎকারের ফাঁদে ওয়ান পাসওয়ার্ডের কর্মী, চুরি হলো গ্রাহকদের তথ্য",
+      "summary": "",
+      "url": "https://www.prothomalo.com/technology/cyberworld/0jcxduhmcj"
     },
     {
       "scope": "local",
       "source": "ঢাকা পোস্ট",
       "time": "২০ ডিসেম্বর",
-      "title": "পদ্মা সেতু হয়ে খুলনা থেকে ঢাকায় ফের যাত্রীবাহী বাস চলাচল বন্ধ",
+      "title": "নারায়ণগঞ্জে গ্যাস লিকেজ থেকে আগুন, শিশুসহ একই পরিবারের ৩ জন দগ্ধ",
       "summary": "",
-      "url": "https://www.dhakapost.com/country/506542"
-    },
-    {
-      "scope": "local",
-      "source": "BBC বাংলা",
-      "time": "২০ ডিসেম্বর",
-      "title": "আওয়ামী লীগ নেতা ধরতে রাতে মব, মামলা ও গ্রেফতার নিয়ে উদ্বেগ",
-      "summary": "রাজনৈতিক দলের নেতাকর্মীরা কেন আইনশৃঙ্খলা রক্ষাকারী বাহিনীর ভূমিকা পালন করছেন, সেই প্রশ্ন উঠছে। যদিও বিএনপি নেতারা দাবি করছেন, কাউকে ধরতে গভীর রাতে বাড়িতে হানা দ",
-      "url": "https://www.bbc.com/bengali/articles/cq4gnnl45kjxo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "scope": "local",
-      "source": "প্রথম আলো",
-      "time": "২০ ডিসেম্বর",
-      "title": "আরও ২৩টি রুটে বাস চালু হচ্ছে ১ জানুয়ারি",
-      "summary": "এর আগে গত ১ নভেম্বর সাতটি রুটে চালু হয়েছিল। মোট রুট হতে যাচ্ছে ৩০টি।",
-      "url": "https://www.prothomalo.com/bangladesh/capital/0ssyw2a9mu"
-    },
-    {
-      "scope": "local",
-      "source": "ঢাকা পোস্ট",
-      "time": "২০ ডিসেম্বর",
-      "title": "গোপালগঞ্জে সংঘর্ষে নিহত ৬ জনের সুরতহাল-ময়নাতদন্ত ছাড়াই দাফন",
-      "summary": "",
-      "url": "https://www.dhakapost.com/country/506541"
-    },
-    {
-      "scope": "local",
-      "source": "BBC বাংলা",
-      "time": "২০ ডিসেম্বর",
-      "title": "তিস্তায় নতুন প্রকল্পের প্রস্তাব, বাংলাদেশে যাওয়ার আগে জল নিয়ন্ত্রণ করতে চাইছে ভারত?",
-      "summary": "তিস্তা ব্যারাজ প্রকল্পের কয়েকটি অংশে গতি আনতে নতুন পদক্ষেপ শুরু করতে চলেছে ভারত। পশ্চিমবঙ্গের নতুন সরকার আসার পরে এই প্রকল্পের সঙ্গে জড়িত কয়েকটি উপ-প্রকল্পের জন",
-      "url": "https://www.bbc.com/bengali/articles/cm20q2g62envo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "scope": "local",
-      "source": "প্রথম আলো",
-      "time": "২০ ডিসেম্বর",
-      "title": "সহিংসতা কঠোরভাবে মোকাবিলা করার সিদ্ধান্ত সরকারের",
-      "summary": "",
-      "url": "https://www.prothomalo.com/bangladesh/xsz6e345oy"
-    },
-    {
-      "scope": "local",
-      "source": "ঢাকা পোস্ট",
-      "time": "২০ ডিসেম্বর",
-      "title": "ডিসি জাহিদের প্রস্তাবে এক ভর্তি পরীক্ষায় পাঁচ বিদ্যালয় পছন্দের সুযোগ",
-      "summary": "",
-      "url": "https://www.dhakapost.com/education/506540"
+      "url": "https://www.dhakapost.com/country/506591"
     }
   ],
   "আন্তর্জাতিক": [
@@ -133,17 +133,33 @@ window.CATEGORY_NEWS = {
       "scope": "world",
       "source": "BBC World",
       "time": "২০ ডিসেম্বর",
-      "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
-      "summary": "Concern has been growing across Europe over Russian moves against countries backing Ukraine.",
-      "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss"
+      "title": "Police officers injured as Israel anti-government protests turn violent",
+      "summary": "Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu.",
+      "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss"
     },
     {
       "scope": "world",
       "source": "Al Jazeera",
       "time": "২০ ডিসেম্বর",
-      "title": "UN set for caretaker leader: Here’s what we know",
-      "summary": "Members of the UN Security Council will meet on Monday to formalise their choice for the interim leader.",
-      "url": "https://www.aljazeera.com/news/2026/12/19/un-set-for-caretaker-leader-heres-what-we-know?traffic_source=rss"
+      "title": "‘Operation Lame’: Muslims targeted as police in India shoot suspects in leg",
+      "summary": "Police across Uttar Pradesh shoot the accused in 'half encounters' as part of a pattern of extrajudicial punishment.",
+      "url": "https://www.aljazeera.com/features/2026/12/20/operation-lame-muslims-targeted-as-police-in-india-shoot-suspects-in-leg?traffic_source=rss"
+    },
+    {
+      "scope": "world",
+      "source": "BBC World",
+      "time": "২০ ডিসেম্বর",
+      "title": "Serbia seeks international help to investigate factory explosion",
+      "summary": "Serbia says it is not ruling out any cause for the explosion that killed 16 people, while it is alleged that US officials blame Russian spies.",
+      "url": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "scope": "world",
+      "source": "Al Jazeera",
+      "time": "২০ ডিসেম্বর",
+      "title": "US strike on alleged drug boat in Caribbean kills four",
+      "summary": "The US military has released footage it says is a strike on an alleged drug trafficking boat in the Caribbean.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/us-strike-on-alleged-drug-boat-in-caribbean-kills-four?traffic_source=rss"
     },
     {
       "scope": "world",
@@ -157,9 +173,25 @@ window.CATEGORY_NEWS = {
       "scope": "world",
       "source": "Al Jazeera",
       "time": "২০ ডিসেম্বর",
-      "title": "Arsenal vs Manchester United: Premier League – teams, prediction, lineups",
-      "summary": "Man United could spend Christmas at the bottom of the EPL table, but Arsenal manager says rivals will not be relegated.",
-      "url": "https://www.aljazeera.com/sports/2026/12/19/arsenal-vs-manchester-united-premier-league-teams-prediction-lineups?traffic_source=rss"
+      "title": "Australia’s Department of Home Affairs hit by cyberattack",
+      "summary": "Australia’s most powerful government department has come under cyber attack.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/australias-department-of-home-affairs-hit-by-cyberattack?traffic_source=rss"
+    },
+    {
+      "scope": "world",
+      "source": "BBC World",
+      "time": "২০ ডিসেম্বর",
+      "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
+      "summary": "Concern has been growing across Europe over Russian moves against countries backing Ukraine.",
+      "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "scope": "world",
+      "source": "Al Jazeera",
+      "time": "২০ ডিসেম্বর",
+      "title": "US Vice President JD Vance jeered at conservative convention",
+      "summary": "When Vance takes the stage at the Turning Point event, young men in the crowd chant 'Never Vance' and 'End the war'.",
+      "url": "https://www.aljazeera.com/news/2026/12/20/us-vice-president-jd-vance-jeered-at-conservative-convention?traffic_source=rss"
     },
     {
       "scope": "world",
@@ -173,9 +205,9 @@ window.CATEGORY_NEWS = {
       "scope": "world",
       "source": "Al Jazeera",
       "time": "২০ ডিসেম্বর",
-      "title": "Bangladeshi forces kill five and injure 61 at pro-Sheikh Hasina protests",
-      "summary": "Security forces in Bangladesh clashed with supporters of ousted leader Sheikh Hasina at a protest.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/bangladeshi-forces-kill-five-and-injure-61-at-pro-sheikh-hasina-protests?traffic_source=rss"
+      "title": "Thief robs Brazilian reporter live on air",
+      "summary": "A motorcyclist snatched Brazilian reporter Bruna Carvalho’s phone during a live broadcast in Rio de Janeiro.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/thief-robs-brazilian-reporter-live-on-air?traffic_source=rss"
     },
     {
       "scope": "world",
@@ -189,41 +221,9 @@ window.CATEGORY_NEWS = {
       "scope": "world",
       "source": "Al Jazeera",
       "time": "২০ ডিসেম্বর",
-      "title": "Police fire tear gas as anti-government protests sweep France",
-      "summary": "Police fired tear gas and arrested hundreds as anti-government protests swept across France.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/police-fire-tear-gas-as-anti-government-protests-sweep-france?traffic_source=rss"
-    },
-    {
-      "scope": "world",
-      "source": "BBC World",
-      "time": "২০ ডিসেম্বর",
-      "title": "US says thousands of Somali refugees could be deported",
-      "summary": "The State Department claims Somali refugees present a \"persistent terrorist threat\" to the US.",
-      "url": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "scope": "world",
-      "source": "Al Jazeera",
-      "time": "২০ ডিসেম্বর",
-      "title": "Three survivors rescued after US boat strike in Pacific",
-      "summary": "Three survivors rescued after US military strike on vessel allegedly linked to drug trafficking in Pacific waters.",
-      "url": "https://www.aljazeera.com/news/2026/12/19/three-survivors-rescued-after-us-boat-strike-in-pacific?traffic_source=rss"
-    },
-    {
-      "scope": "world",
-      "source": "BBC World",
-      "time": "২০ ডিসেম্বর",
-      "title": "Fiji extends state of disaster as El Niño fuels severe drought",
-      "summary": "Water supplies are also under threat, with more than 65% of the country's monitored sources at critical levels.",
-      "url": "https://www.bbc.co.uk/news/articles/cknv4v5pg1leo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "scope": "world",
-      "source": "Al Jazeera",
-      "time": "২০ ডিসেম্বর",
-      "title": "Cuba’s leader warns of ‘hell on earth’ if attacked as tensions with US rise",
-      "summary": "Miguel Diaz-Canel says Havana does not seek war with the US but will defend itself.",
-      "url": "https://www.aljazeera.com/news/2026/12/19/cubas-leader-warns-of-hell-on-earth-if-attacked-as-tensions-with-us-rise?traffic_source=rss"
+      "title": "5.7 magnitude earthquake hits eastern Turkiye",
+      "summary": "Surveillance footage captured the moment a 5.7 magnitude earthquake struck Turkiye's Van province Sunday morning.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/5-7-magnitude-earthquake-hits-eastern-turkiye?traffic_source=rss"
     }
   ],
   "অর্থনীতি": [
@@ -337,9 +337,9 @@ window.CATEGORY_NEWS = {
       "scope": "local",
       "source": "The Daily Star",
       "time": "২০ ডিসেম্বর",
-      "title": "Wawrinka bids farewell to tennis with one last backhand",
-      "summary": "Stan Wawrinka was joined by old sparring partners Roger Federer, Andy Murray and Gaël Monfils on Saturday as the Swiss three-time Grand Slam winner bade a final",
-      "url": "https://www.thedailystar.net/sports/more-sports/tennis/news/wawrinka-bids-farewell-tennis-one-last-backhand-4364821"
+      "title": "Building history on the water",
+      "summary": "For decades, Lake Como evoked tranquil waters, old-world glamour and celebrity retreats, not football.",
+      "url": "https://www.thedailystar.net/sports/year-ender-2026/news/building-history-the-water-4365161"
     },
     {
       "scope": "world",
@@ -353,9 +353,9 @@ window.CATEGORY_NEWS = {
       "scope": "local",
       "source": "The Daily Star",
       "time": "২০ ডিসেম্বর",
-      "title": "Haaland double fires Man City past Hull; Liverpool edge Spurs",
-      "summary": "Erling Haaland struck twice as Manchester City beat Hull 2-1 to close the gap on Premier League leaders Arsenal on Saturday.",
-      "url": "https://www.thedailystar.net/sports/football/news/haaland-double-fires-man-city-victory-over-hull-4364801"
+      "title": "Arsenal out to deepen United misery",
+      "summary": "Arsenal have spent most of the season looking down on the Premier League table. Manchester United, meanwhile, are running out of places to fall. When they meet ",
+      "url": "https://www.thedailystar.net/sports/football/news/arsenal-out-deepen-united-misery-4365151"
     },
     {
       "scope": "world",
@@ -369,9 +369,9 @@ window.CATEGORY_NEWS = {
       "scope": "local",
       "source": "The Daily Star",
       "time": "২০ ডিসেম্বর",
-      "title": "Gill, Kohli tons fire India to ODI series win over Sri Lanka",
-      "summary": "Skipper Shubman Gill and Virat Kohli hit unbeaten centuries to lead India to a crushing nine-wicket ODI win over Sri Lanka and clinch the series 2-1 in front of",
-      "url": "https://www.thedailystar.net/sports/cricket/news/gill-kohli-tons-fire-india-odi-series-win-over-sri-lanka-4364796"
+      "title": "‘Gigio plus 10’: Maresca refuses to drop Donnarumma despite latest howler",
+      "summary": "Enzo Maresca backed Gianluigi Donnarumma after the Manchester City goalkeeper's latest howler made his side sweat for their 2-1 win against Hull on Saturday.",
+      "url": "https://www.thedailystar.net/sports/football/news/gigio-plus-10-maresca-refuses-drop-donnarumma-despite-latest-howler-4365121"
     },
     {
       "scope": "world",
@@ -385,9 +385,9 @@ window.CATEGORY_NEWS = {
       "scope": "local",
       "source": "The Daily Star",
       "time": "২০ ডিসেম্বর",
-      "title": "The maestro and his campions: Argentina's '86 World Cup heroes reunite with 'El Doctor'",
-      "summary": "Ruggeri, the iconic former Argentina defender, shared a photograph from the meeting on Instagram, expressing his affection and admiration for his former coach.",
-      "url": "https://www.thedailystar.net/sports/football/news/the-maestro-and-his-campions-argentinas-86-world-cup-heroes-reunite-el-doctor-4364766"
+      "title": "Juve increase Roma misery as Como hold Milan",
+      "summary": "Serie A title hopefuls Roma ended the year with a third consecutive league defeat as Juventus cruised to a 3-0 win at the Stadio Olimpico on Saturday, while AC ",
+      "url": "https://www.thedailystar.net/sports/football/news/juve-increase-roma-misery-como-hold-milan-4365116"
     },
     {
       "scope": "world",
@@ -401,9 +401,9 @@ window.CATEGORY_NEWS = {
       "scope": "local",
       "source": "The Daily Star",
       "time": "২০ ডিসেম্বর",
-      "title": "Root hits 42nd Test century as England set South Africa record 551-run target",
-      "summary": "The world record successful run chase is 418 for seven by West Indies against Australia in 2003.",
-      "url": "https://www.thedailystar.net/sports/cricket/news/root-hits-42nd-test-century-england-set-south-africa-record-551-run-target-4364761"
+      "title": "What to watch on TV today (20 Dec, 2026)",
+      "summary": "Get a complete lowdown of live sporting action on TV from around the world.",
+      "url": "https://www.thedailystar.net/sports/more-sports/news/what-watch-tv-today-20-dec-2026-4365136"
     },
     {
       "scope": "world",
@@ -417,9 +417,9 @@ window.CATEGORY_NEWS = {
       "scope": "local",
       "source": "The Daily Star",
       "time": "২০ ডিসেম্বর",
-      "title": "D3 Trophy T20 opener shifted from Barishal to Dhaka due to ‘unavoidable circumstances’",
-      "summary": "The tournament was originally scheduled to get underway in Barishal on December 22. However, the competition will now be inaugurated at the Sher-e-Bangla Nation",
-      "url": "https://www.thedailystar.net/sports/cricket/news/d3-trophy-t20-opener-shifted-barishal-dhaka-due-unavoidable-circumstances-4364706"
+      "title": "‘Best striker in five years’: Haaland matches Shearer record",
+      "summary": "Erling Haaland continued his remarkable scoring run by equalling Alan Shearer's record for the fastest player to reach 150 Premier League goal involvements, as ",
+      "url": "https://www.thedailystar.net/sports/football/news/best-striker-five-years-haaland-matches-shearer-record-4365111"
     }
   ],
   "প্রযুক্তি ও এআই": [
@@ -526,7 +526,7 @@ window.FALLBACK_GITHUB_REPOS = [
   {
     "name": "mrnote-ai/MRNote",
     "lang": "TypeScript",
-    "stars": "3.7k",
+    "stars": "3.8k",
     "desc": "There can be more than Notion, Miro and Microsoft Office. MRNote is a next-gen AI workspace that brings writing, drawing, planning and real ",
     "url": "https://github.com/mrnote-ai/MRNote"
   },
@@ -554,21 +554,28 @@ window.FALLBACK_GITHUB_REPOS = [
   {
     "name": "aporiafox/AI-Xue",
     "lang": "Typst",
-    "stars": "963",
+    "stars": "966",
     "desc": "Foundations of AI (《AI学》/ AI-Xue) — Free-to-read high-school AI & LLM math textbook (Typst + interactive labs). English Vol. 2 (71p, 20 boun",
     "url": "https://github.com/aporiafox/AI-Xue"
   },
   {
     "name": "DominikScholz/walzer",
     "lang": "TypeScript",
-    "stars": "961",
+    "stars": "965",
     "desc": "The three.js of audio: write songs in a few lines of JavaScript in a live editor, then play them in any app with a small Rust/WASM engine. A",
     "url": "https://github.com/DominikScholz/walzer"
   },
   {
+    "name": "xuliang2024/lowb",
+    "lang": "TypeScript",
+    "stars": "753",
+    "desc": "AI 订阅卡网比价、自助小店行情与 API 中转站监控雷达（lowb.cc）：聚合 1,400+ 卡网/发卡站 39,500+ 商品报价，对比 ChatGPT Plus/Pro、Claude、Gemini、Grok、Cursor 有货最低价、90 天价格历史与 170+ API ",
+    "url": "https://github.com/xuliang2024/lowb"
+  },
+  {
     "name": "wzc520pyfm/open-intelligent-ui",
     "lang": "TypeScript",
-    "stars": "747",
+    "stars": "752",
     "desc": "Intelligent Generative UI without a component catalog — the model builds pages on UI SDK and DESIGN.md.",
     "url": "https://github.com/wzc520pyfm/open-intelligent-ui"
   },
@@ -578,13 +585,6 @@ window.FALLBACK_GITHUB_REPOS = [
     "stars": "717",
     "desc": "Free AI for Blender that edits only what you select: draw a region, pick faces or click an object to retexture, restyle, sculpt or swap it. ",
     "url": "https://github.com/onuncapca1973/patchmind-free-api-for-blender"
-  },
-  {
-    "name": "xuliang2024/lowb",
-    "lang": "TypeScript",
-    "stars": "710",
-    "desc": "AI 订阅卡网比价、自助小店行情与 API 中转站监控雷达（lowb.cc）：聚合 1,400+ 卡网/发卡站 39,500+ 商品报价，对比 ChatGPT Plus/Pro、Claude、Gemini、Grok、Cursor 有货最低价、90 天价格历史与 170+ API ",
-    "url": "https://github.com/xuliang2024/lowb"
   },
   {
     "name": "genalyu/office-cursor",
