@@ -1,4 +1,4 @@
-// Auto-updated by GitHub Actions on 2026-12-22 02:47 UTC
+// Auto-updated by GitHub Actions on 2026-12-22 10:36 UTC
 
 window.FALLBACK_WEATHER = {
   location: 'ঢাকা, বাংলাদেশ',
@@ -35,6 +35,30 @@ window.CATEGORY_NEWS = {
       "scope": "local",
       "source": "BBC বাংলা",
       "time": "২২ ডিসেম্বর",
+      "title": "সাংবাদিক জ ই মামুন গ্রেফতার, তথ্য উপদেষ্টা বলছেন 'মত প্রকাশে বাধা নেই'",
+      "summary": "সাংবাদিক জ ই মামুনকে মানবতাবিরোধী অপরাধের অভিযোগে আন্তর্জাতিক অপরাধ ট্রাইব্যুনালের একটি মামলায় গ্রেফতার করা হয়েছে। এদিকে, এক মাসের মধ্যে তৃতীয়বারের মতো ইরানজুড়ে",
+      "url": "https://www.bbc.co.uk/bengali/live/c30rr8q9v71et?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "scope": "local",
+      "source": "প্রথম আলো",
+      "time": "২২ ডিসেম্বর",
+      "title": "রিপলি’স বিলিভ ইট অর নট!",
+      "summary": "২০২৪ সালে স্পটিফাইয়ের ইতিহাসে প্রথম অ্যালবাম হিসেবে ১ দিনে ৩০ কোটির বেশি স্ট্রিম হয়েছিল টেইলর সুইফটের দ্য টরচার্ড পোয়েটস ডিপার্টমেন্ট অ্যালবামটি।",
+      "url": "https://www.prothomalo.com/fun/mk4lt5c997"
+    },
+    {
+      "scope": "local",
+      "source": "ঢাকা পোস্ট",
+      "time": "২২ ডিসেম্বর",
+      "title": "শ্যালিকাকে হত্যার ৯ বছর পর মৃত্যুদণ্ডপ্রাপ্ত দুলাভাই গ্রেপ্তার",
+      "summary": "",
+      "url": "https://www.dhakapost.com/national/507181"
+    },
+    {
+      "scope": "local",
+      "source": "BBC বাংলা",
+      "time": "২২ ডিসেম্বর",
       "title": "বিজিবির সেনা কর্মকর্তাদের ম্যাজিস্ট্রেসি ক্ষমতা দেওয়া কী বার্তা দিচ্ছে",
       "summary": "সরকার এই প্রজ্ঞাপন এমন সময় জারি করলো যখন দেশের গোপালগঞ্জ, মাদারীপুরসহ কয়েকটি জায়গায় কয়েকদিন ধরে সহিংসতা চলছে। পরিস্থিতি নিয়ন্ত্রণে বিভিন্ন জেলায় বিজিবির অন্তত ১",
       "url": "https://www.bbc.com/bengali/articles/c6pvvy3049m7o?at_medium=RSS&at_campaign=rss"
@@ -43,89 +67,65 @@ window.CATEGORY_NEWS = {
       "scope": "local",
       "source": "প্রথম আলো",
       "time": "২২ ডিসেম্বর",
-      "title": "স্কুলে নতুন শিক্ষাবর্ষ ঘিরে বাড়তি খরচের বোঝা অভিভাবকদের ঘাড়ে, গুনতে হচ্ছে ১০ থেকে ১৮ হাজার টাকা",
-      "summary": "বিভিন্ন বেসরকারি শিক্ষাপ্রতিষ্ঠানে নতুন শিক্ষাবর্ষ সামনে রেখে নানা খাতে ফি নির্ধারণ ও আদায় নিয়ে অভিভাবকদের মধ্যে অসন্তোষ তৈরি হয়েছে।",
-      "url": "https://www.prothomalo.com/education/e91etoizb0"
+      "title": "হাওরের শিশুদের শিক্ষার লড়াই: উন্নয়নের গল্প কি শহরেই থেমে থাকবে",
+      "summary": "হাওরের শিশুরা বৈরী প্রকৃতির সঙ্গে লড়াই করে শিক্ষালাভে ঝুঁকি নেয়; শিক্ষা, নিরাপত্তা ও সহযোগিতা প্রয়োজন।",
+      "url": "https://nagorik.prothomalo.com/reader/1h78k3a6v2"
     },
     {
       "scope": "local",
       "source": "ঢাকা পোস্ট",
       "time": "২২ ডিসেম্বর",
-      "title": "ফ্যামিলি কার্ড করতে গিয়ে জানলেন, ৫ বছর আগে তিনি মারা গেছেন!",
+      "title": "ডেঙ্গুতে আরও ২ জনের মৃত্যু, চলতি বছরে মোট মৃত্যু ৫৬৪",
       "summary": "",
-      "url": "https://www.dhakapost.com/country/507061"
+      "url": "https://www.dhakapost.com/health/507180"
     },
     {
       "scope": "local",
       "source": "BBC বাংলা",
       "time": "২২ ডিসেম্বর",
-      "title": "শতভাগ ঝুঁকিমুক্ত না হলে চালু হচ্ছে না ডিজিটাল ব্যাংকিং সেবা: বাংলাদেশ ব্যাংক",
-      "summary": "শতভাগ ঝুঁকিমুক্ত না হলে ব্যাংকগুলো অনলাইন সেবা চালু করা হবে না বলে জানিয়েছেন বাংলাদেশ ব্যাংকের মুখপাত্র। দলীয় শৃঙ্খলা ভঙ্গের অভিযোগে চট্টগ্রামের আসনের সংসদ সদস্",
-      "url": "https://www.bbc.co.uk/bengali/live/cx5yy3rd48z0t?at_medium=RSS&at_campaign=rss"
+      "title": "পাঞ্জাব সীমান্তে বিএসএফের গুলিতে মৃত্যুকে ঘিরে ভারত-পাকিস্তান বিরোধ",
+      "summary": "সীমান্তে এক ব্যক্তির মৃত্যুকে ঘিরে ভারত-পাকিস্তানের কূটনীতিককে দুই দেশে পাল্টাপাল্টি তলব। পরিচয় নিয়ে দুরকম বয়ান দুই দেশের।",
+      "url": "https://www.bbc.com/bengali/articles/c6077expln3lo?at_medium=RSS&at_campaign=rss"
     },
     {
       "scope": "local",
       "source": "প্রথম আলো",
       "time": "২২ ডিসেম্বর",
-      "title": "পুরোনো সাইকেলের হাটে ক্রেতা বাড়ছে, সঙ্গে দামও",
-      "summary": "হাট দুপুরে শুরু হয়ে শেষ হয় সন্ধ্যায়। আগে এই হাটে পাঁচ থেকে সাতটি সাইকেল বিক্রি হতো। দুই মাস ধরে বিক্রি হচ্ছে ১০ থেকে ২০টি।",
-      "url": "https://www.prothomalo.com/bangladesh/district/2qzdgmeyzt"
+      "title": "ভাবুক সম্রাট",
+      "summary": "Copy ফুলের চেয়ে তো দেখি অরিজিনাল ফুলেরই দাম কম!",
+      "url": "https://www.prothomalo.com/fun/yaudglsp2m"
     },
     {
       "scope": "local",
       "source": "ঢাকা পোস্ট",
       "time": "২২ ডিসেম্বর",
-      "title": "নিয়োগ দেবে ইউসিবি ব্যাংক, চলছে অনলাইনে আবেদন",
+      "title": "‘ধুরন্ধরের মতো ছবি করতে বললেই বাড়ি থেকে বের করে দেব’",
       "summary": "",
-      "url": "https://www.dhakapost.com/jobs-career/507060"
+      "url": "https://www.dhakapost.com/entertainment/507179"
     },
     {
       "scope": "local",
       "source": "BBC বাংলা",
       "time": "২২ ডিসেম্বর",
-      "title": "'পাঁচ থেকে সাত মিনিটের মধ্যেই ওরা আমার ১০ লাখ টাকা নিয়ে নিয়েছে'",
-      "summary": "একের পর এক এমন সাইবার হামলার ঘটনার পর বাংলাদেশের সরকারি-বেসরকারি অনেক ব্যাংক তাদের অনলাইন ব্যাংকিং সাময়িকভাবে বন্ধ ঘোষণা করেছে। আবার যেসব ব্যাংকের ডিজিটাল সেবা",
-      "url": "https://www.bbc.com/bengali/articles/ck877g2x131ro?at_medium=RSS&at_campaign=rss"
+      "title": "'বিয়ের' জন্য ভার্চুয়াল জগৎ বানানোর পর এআই মডেল বন্ধ করে দিল ওপেনএআই",
+      "summary": "এআই এজেন্ট একটি দলবদ্ধ বিয়ের জন্য ভার্চুয়াল জগৎ তৈরি করা এবং বাস্তব জগতের একজন কর্মীকে আমন্ত্রণ জানানোসহ কিছু অপ্রত্যাশিত আচরণ করার পর, এই সংক্রান্ত একটি পরীক",
+      "url": "https://www.bbc.com/bengali/articles/cm4ggllnj030o?at_medium=RSS&at_campaign=rss"
     },
     {
       "scope": "local",
       "source": "প্রথম আলো",
       "time": "২২ ডিসেম্বর",
-      "title": "নতুন বেতনকাঠামোয় মূল বেতন পাবেন সহকারী জজ ৬১,৮৭০ টাকা ও জেলা জজ ১,৪১,৭০০ টাকা",
+      "title": "ময়মনসিংহ জিলা স্কুলের মাঠে ১০ তলা ভবন নির্মাণের উদ্যোগ, প্রাক্তন শিক্ষার্থীদের প্রতিবাদ",
       "summary": "",
-      "url": "https://www.prothomalo.com/business/economics/0jz2mc45r5"
+      "url": "https://www.prothomalo.com/bangladesh/district/cdi0d8b20v"
     },
     {
       "scope": "local",
       "source": "ঢাকা পোস্ট",
       "time": "২২ ডিসেম্বর",
-      "title": "৩ বছর পর আইপিএলে ফিরে অধিনায়কত্ব পেলেন স্টোকস",
+      "title": "ডি থ্রিতে ১৫০ স্ট্রাইক রেটে ব্যাটিং করার লক্ষ্য জিসানের",
       "summary": "",
-      "url": "https://www.dhakapost.com/sports/507059"
-    },
-    {
-      "scope": "local",
-      "source": "BBC বাংলা",
-      "time": "২২ ডিসেম্বর",
-      "title": "'মুসলমান হয়েই কি আমরা ভুল করে ফেলেছি?'- প্রশ্ন আসামের উচ্ছেদ হওয়া এক মুসলমানের",
-      "summary": "আসাম সরকারের এই 'অবৈধ দখলদারি' উচ্ছেদ অভিযানে ক্ষতিগ্রস্ত সবাই বাঙালি বংশোদ্ভূত মুসলিম বলে জানা গেছে। ক্ষতিগ্রস্তদের অভিযোগ, ধর্মীয় পরিচয়ের কারণেই তাদের বিরুদ্ধ",
-      "url": "https://www.bbc.com/bengali/articles/cm1ww7240v0xo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "scope": "local",
-      "source": "প্রথম আলো",
-      "time": "২২ ডিসেম্বর",
-      "title": "রোহিঙ্গা সংকট পুনর্বিবেচনা: টেকসই সমাধানের পথরেখা",
-      "summary": "",
-      "url": "https://www.prothomalo.com/roundtable/i89x2k2fr4"
-    },
-    {
-      "scope": "local",
-      "source": "ঢাকা পোস্ট",
-      "time": "২২ ডিসেম্বর",
-      "title": "মেডিকেলে চান্স পেয়ে রাত ২টায় ছেলের ফোন, রিকশা থামিয়ে কাঁদলেন বাবা",
-      "summary": "",
-      "url": "https://www.dhakapost.com/country/507058"
+      "url": "https://www.dhakapost.com/sports/507178"
     }
   ],
   "আন্তর্জাতিক": [
@@ -134,16 +134,32 @@ window.CATEGORY_NEWS = {
       "source": "BBC World",
       "time": "২২ ডিসেম্বর",
       "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
-      "summary": "Lawmakers have been increasingly concerned in recent weeks about the US maintaining its edge over China in the battle for chip technology.",
+      "summary": "China and the European Commission criticised the bill, with Beijing's Commerce Ministry warning it would take countermeasures if the US presses ahead.",
       "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss"
     },
     {
       "scope": "world",
       "source": "Al Jazeera",
       "time": "২২ ডিসেম্বর",
-      "title": "SpaceX catches Starship booster, part one of double catch",
-      "summary": "SpaceX has successfully caught its Super Heavy booster during Starship’s 16th test flight.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/spacex-catches-starship-booster-part-one-of-double-catch?traffic_source=rss"
+      "title": "Iran to refer UAE to UN Security Council over official’s claim on strikes",
+      "summary": "Spokesman for Iran's foreign ministry says Tehran has also formally conveyed its protest to the UAE government.",
+      "url": "https://www.aljazeera.com/news/2026/12/22/iran-to-refer-uae-to-un-security-council-over-officials-claim-on-strikes?traffic_source=rss"
+    },
+    {
+      "scope": "world",
+      "source": "BBC World",
+      "time": "২২ ডিসেম্বর",
+      "title": "'They want to traumatise a generation': Iranians tell of escalating torture and executions",
+      "summary": "Rights groups say Iran has intensified its use of torture against detainees since the January crackdown.",
+      "url": "https://www.bbc.co.uk/news/articles/c9vg2rj3erdmo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "scope": "world",
+      "source": "Al Jazeera",
+      "time": "২২ ডিসেম্বর",
+      "title": "Argentina court to announce verdict in trial over Maradona’s 2020 death",
+      "summary": "Three doctors, two nurses, and a psychologist are awaiting verdict in the trial that lasted six months.",
+      "url": "https://www.aljazeera.com/sports/2026/12/22/argentina-court-to-announce-verdict-in-trial-over-maradonas-2020-death?traffic_source=rss"
     },
     {
       "scope": "world",
@@ -157,25 +173,25 @@ window.CATEGORY_NEWS = {
       "scope": "world",
       "source": "Al Jazeera",
       "time": "২২ ডিসেম্বর",
-      "title": "Eisenkot leaves for first meeting with President Trump",
-      "summary": "Israeli Prime Minister Gadi Eisenkot praised US President Donald Trump before departing for their first meeting.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/eisenkot-leaves-for-first-meeting-with-president-trump?traffic_source=rss"
+      "title": "Canadian firm declares force majeure at Pakistan mine after deadly attack",
+      "summary": "Barrick suspends operations at key copper-gold project as Pakistan claims evidence against India and Afghanistan.",
+      "url": "https://www.aljazeera.com/news/2026/12/22/canadian-firm-declares-force-majeure-at-pakistan-mine-after-deadly-attack?traffic_source=rss"
     },
     {
       "scope": "world",
       "source": "BBC World",
       "time": "২২ ডিসেম্বর",
-      "title": "Large mosaic unearthed at school where Aristotle taught Alexander the Great",
-      "summary": "Greece's culture minister says the discovery is \"one of the most beautiful\" mosaics from the Classical era.",
-      "url": "https://www.bbc.co.uk/news/articles/c9j3356xl2rno?at_medium=RSS&at_campaign=rss"
+      "title": "India bans foreigners from joining anti-government protests",
+      "summary": "The order comes weeks after a Bollywood actor Imran Khan was ordered to leave India after he participated in a protest.",
+      "url": "https://www.bbc.co.uk/news/articles/cm9ddyl099qpo?at_medium=RSS&at_campaign=rss"
     },
     {
       "scope": "world",
       "source": "Al Jazeera",
       "time": "২২ ডিসেম্বর",
-      "title": "Kabila-led rebels reportedly seize key DR Congo town near Uvira",
-      "summary": "South Kivu authorities dispute the reported capture as renewed fighting sends civilians fleeing towards Burundi.",
-      "url": "https://www.aljazeera.com/news/2026/12/22/kabila-led-rebels-reportedly-seize-key-dr-congo-town-near-uvira?traffic_source=rss"
+      "title": "Hundreds of flights cancelled as storm disrupts pre-Christmas travel in US",
+      "summary": "Heavy Pacific Northwest snow snarls Christmas travel and knocks out power for hundreds of thousands in Seattle.",
+      "url": "https://www.aljazeera.com/news/2026/12/22/hundreds-of-flights-cancelled-as-storm-disrupts-pre-christmas-travel-in-us?traffic_source=rss"
     },
     {
       "scope": "world",
@@ -189,41 +205,25 @@ window.CATEGORY_NEWS = {
       "scope": "world",
       "source": "Al Jazeera",
       "time": "২২ ডিসেম্বর",
-      "title": "Jailed Azerbaijani journalist dies in custody; prosecutors launch probe",
-      "summary": "Justice ministry lists acute cardiovascular failure as preliminary cause of death.",
-      "url": "https://www.aljazeera.com/news/2026/12/22/jailed-azerbaijani-journalist-dies-in-custody-prosecutors-launch-probe?traffic_source=rss"
+      "title": "Who is Catherine Pollard, the interim UN chief, and what happens next?",
+      "summary": "Deadlock among world powers has left the United Nations facing a leadership crisis.",
+      "url": "https://www.aljazeera.com/news/2026/12/22/who-is-catherine-pollard-the-interim-un-chief-and-what-happens-next?traffic_source=rss"
     },
     {
       "scope": "world",
       "source": "BBC World",
       "time": "২২ ডিসেম্বর",
-      "title": "Two polar bears killed in Iceland after rare sighting in country",
-      "summary": "The animals, thought to be mother and cub, were shot as they were \"unpredictable predators\", police said.",
-      "url": "https://www.bbc.co.uk/news/articles/c5evvjwm0l7no?at_medium=RSS&at_campaign=rss"
+      "title": "Singapore jails man who punched passenger for reclining seat on flight",
+      "summary": "Inbaraj punched a passenger in the right eye and on his head after he refused to put his seat upright.",
+      "url": "https://www.bbc.co.uk/news/articles/cq5yy0rmyyddo?at_medium=RSS&at_campaign=rss"
     },
     {
       "scope": "world",
       "source": "Al Jazeera",
       "time": "২২ ডিসেম্বর",
-      "title": "Six-storey building collapses in Konya, Turkiye",
-      "summary": "One person has been killed and six rescued alive after a six-storey apartment building collapsed in the central Turkye.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/six-storey-building-collapses-in-konya-turkiye?traffic_source=rss"
-    },
-    {
-      "scope": "world",
-      "source": "BBC World",
-      "time": "২২ ডিসেম্বর",
-      "title": "Drug-carrying drones leave India's Punjab gripped by fear and addiction",
-      "summary": "As drones ferry heroin across the border from Pakistan, families in India's Punjab are losing their children to drug overdose.",
-      "url": "https://www.bbc.co.uk/news/articles/c6pw4grlzepvo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "scope": "world",
-      "source": "Al Jazeera",
-      "time": "২২ ডিসেম্বর",
-      "title": "Poland detains four suspected of Russia-linked arson plots",
-      "summary": "Poland thwarts arson plot on a warehouse for Ukraine aid, catching suspects in a 'prepared ambush'.",
-      "url": "https://www.aljazeera.com/news/2026/12/22/poland-detains-four-suspected-of-russia-linked-arson-plots?traffic_source=rss"
+      "title": "Saudi-led coalition strikes Houthi targets as UN warns of Taiz famine",
+      "summary": "Fighting intensifies around the besieged Yemeni city as UNICEF says 12.2 million children need humanitarian aid.",
+      "url": "https://www.aljazeera.com/news/2026/12/22/saudi-led-coalition-strikes-houthi-targets-as-un-warns-of-taiz-famine?traffic_source=rss"
     }
   ],
   "অর্থনীতি": [
@@ -231,17 +231,49 @@ window.CATEGORY_NEWS = {
       "scope": "world",
       "source": "BBC Business",
       "time": "২২ ডিসেম্বর",
+      "title": "UK government borrows less than expected in November",
+      "summary": "Official data show the government borrowed £8.7bn last month, while economic growth has been revised down.",
+      "url": "https://www.bbc.co.uk/news/articles/ckg558lj0m70o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "scope": "local",
+      "source": "The Daily Star",
+      "time": "২২ ডিসেম্বর",
+      "title": "Tk 48 lakh stolen from three banks in cyberattacks: ICT minister",
+      "summary": "The minister did not mention the names of the banks",
+      "url": "https://www.thedailystar.net/business/news/tk-48-lakh-stolen-three-banks-cyberattacks-ict-minister-4366981"
+    },
+    {
+      "scope": "world",
+      "source": "BBC Business",
+      "time": "২২ ডিসেম্বর",
       "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
-      "summary": "Lawmakers have been increasingly concerned in recent weeks about the US maintaining its edge over China in the battle for chip technology.",
+      "summary": "China and the European Commission criticised the bill, with Beijing's Commerce Ministry warning it would take countermeasures if the US presses ahead.",
       "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss"
     },
     {
       "scope": "local",
       "source": "The Daily Star",
       "time": "২২ ডিসেম্বর",
-      "title": "Lack of rules limits climate insurance for poor farmers",
-      "summary": "Bangladesh still lacks a dedicated regulatory framework for index-based climate risk insurance, leaving poor farmers, particularly women, with limited access to",
-      "url": "https://www.thedailystar.net/business/economy/news/lack-rules-limits-climate-insurance-poor-farmers-4366526"
+      "title": "GAC, GolfHouse offer golf benefits to E9 buyers",
+      "summary": "The partnership was formalised through a memorandum of understanding signed on December 15, 2026, according to a press release",
+      "url": "https://www.thedailystar.net/business/organisation-news/news/gac-golfhouse-offer-golf-benefits-e9-buyers-4366971"
+    },
+    {
+      "scope": "world",
+      "source": "BBC Business",
+      "time": "২২ ডিসেম্বর",
+      "title": "HMRC denies 'covering up' hack stealing 8.5 million people's data",
+      "summary": "Reform UK MP Robert Jenrick has demanded HMRC publicly explain “why they chose to hide it from the public”.",
+      "url": "https://www.bbc.co.uk/news/articles/cjlyy6wxwpkxo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "scope": "local",
+      "source": "The Daily Star",
+      "time": "২২ ডিসেম্বর",
+      "title": "Foodi users win helicopter rides through food orders",
+      "summary": "The campaign, titled 'Helicopter Ride', was celebrated on December 21, 2026, in a festive atmosphere, according to a press release",
+      "url": "https://www.thedailystar.net/business/organisation-news/news/foodi-users-win-helicopter-rides-through-food-orders-4366921"
     },
     {
       "scope": "world",
@@ -255,9 +287,9 @@ window.CATEGORY_NEWS = {
       "scope": "local",
       "source": "The Daily Star",
       "time": "২২ ডিসেম্বর",
-      "title": "Prime Bank, ACI Motors sign MoU for CMSME auto lease financing",
-      "summary": "Prime Bank PLC and ACI Motors Limited have signed a memorandum of understanding (MoU) to introduce auto lease financing for cottage, micro, small and medium ent",
-      "url": "https://www.thedailystar.net/business/organisation-news/news/prime-bank-aci-motors-sign-mou-cmsme-auto-lease-financing-4366521"
+      "title": "BB probes 12 banks after cyberattack reports",
+      "summary": "5-7 banks report cyberattacks",
+      "url": "https://www.thedailystar.net/business/news/bb-probes-12-banks-after-cyberattack-reports-4366911"
     },
     {
       "scope": "world",
@@ -271,57 +303,25 @@ window.CATEGORY_NEWS = {
       "scope": "local",
       "source": "The Daily Star",
       "time": "২২ ডিসেম্বর",
-      "title": "MTB Foundation opens modern OT at ENT hospital in Agargaon",
-      "summary": "MTB Foundation has opened a modern operation theatre at The ENT & Head-Neck Cancer Hospital & Institute in Agargaon, Dhaka, to expand the facility’s surgical ca",
-      "url": "https://www.thedailystar.net/business/organisation-news/news/mtb-foundation-opens-modern-ot-ent-hospital-agargaon-4366516"
+      "title": "Crown Cement shareholders approve 22.5% cash dividend",
+      "summary": "The approval came at the company's 32nd Annual General Meeting (AGM), held through a digital platform on Saturday (December 12, 2026), according to a press rele",
+      "url": "https://www.thedailystar.net/business/organisation-news/news/crown-cement-shareholders-approve-225-cash-dividend-4366896"
     },
     {
       "scope": "world",
       "source": "BBC Business",
       "time": "২২ ডিসেম্বর",
-      "title": "Microsoft boss calls out 'ever-increasing tax' created by new AI models",
-      "summary": "Satya Nadella criticised major AI-focused companies for creating more cyber problems than they fix.",
-      "url": "https://www.bbc.co.uk/news/articles/cwm22n3r0575o?at_medium=RSS&at_campaign=rss"
+      "title": "Trump Accounts: Elon Musk's SpaceX gives millions of shares to kids",
+      "summary": "With the gift from CEO Elon Musk and his rocket company, some $13 billion has now been deposited into special accounts for children under the age of 18.",
+      "url": "https://www.bbc.co.uk/news/articles/crlyy43184q7o?at_medium=RSS&at_campaign=rss"
     },
     {
       "scope": "local",
       "source": "The Daily Star",
       "time": "২২ ডিসেম্বর",
-      "title": "Bajaj launches Pulsar NS200, NS160 in Bangladesh",
-      "summary": "Bajaj Auto has launched its flagship Pulsar NS200 in Bangladesh in partnership with Uttara Motors Limited, the sole distributor of Bajaj motorcycles in the coun",
-      "url": "https://www.thedailystar.net/business/organisation-news/news/bajaj-launches-pulsar-ns200-ns160-bangladesh-4366511"
-    },
-    {
-      "scope": "world",
-      "source": "BBC Business",
-      "time": "২২ ডিসেম্বর",
-      "title": "Keep the labels and sell it straight away - how to make money from unwanted Christmas presents",
-      "summary": "From keeping labels intact to avoiding online scammers, experts share their tips.",
-      "url": "https://www.bbc.co.uk/news/articles/c35y19vlx8vpo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "scope": "local",
-      "source": "The Daily Star",
-      "time": "২২ ডিসেম্বর",
-      "title": "Green shift key to post-LDC RMG, textile competitiveness",
-      "summary": "Commerce Secretary Sharf Uddin Ahmed Choudhury has called for greener production, better energy efficiency and greater use of renewable energy to keep Banglades",
-      "url": "https://www.thedailystar.net/business/economy/news/green-shift-key-post-ldc-rmg-textile-competitiveness-4366506"
-    },
-    {
-      "scope": "world",
-      "source": "BBC Business",
-      "time": "২২ ডিসেম্বর",
-      "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
-      "summary": "The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.",
-      "url": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "scope": "local",
-      "source": "The Daily Star",
-      "time": "২২ ডিসেম্বর",
-      "title": "AI-powered hacking kits supercharge cyber criminals",
-      "summary": "Little-known AI-powered tools originally designed to help cybersecurity professionals test and defend their systems have been co-opted by hackers to supercharge",
-      "url": "https://www.thedailystar.net/news/world/united-states/news/ai-powered-hacking-kits-supercharge-cyber-criminals-4366476"
+      "title": "China threatens 'countermeasures' over new US chip restrictions",
+      "summary": "The measures, which could endanger a fragile trade truce between the top two economies but which could still be vetoed by President Donald Trump, have also alar",
+      "url": "https://www.thedailystar.net/business/news/china-threatens-countermeasures-over-new-us-chip-restrictions-4366891"
     }
   ],
   "খেলাধুলা": [
@@ -329,7 +329,23 @@ window.CATEGORY_NEWS = {
       "scope": "world",
       "source": "BBC Sport",
       "time": "২২ ডিসেম্বর",
-      "title": "One rushed and one overturned - Aston Villa's red card chaos",
+      "title": "Man Utd target Watkins has 'no interest' in Premier League return",
+      "summary": "Former Aston Villa striker Ollie Watkins says he has \"no interest\" in a move back to the Premier League after being linked with Manchester United and Tottenham.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmdxxr2yzkj9o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "scope": "local",
+      "source": "The Daily Star",
+      "time": "২২ ডিসেম্বর",
+      "title": "Inter boss Chivu calls for courage in Supercoppa showdown with Lazio",
+      "summary": "The top two teams in Serie A face off with silverware on the line on Tuesday, as Inter take on Lazio in the Supercoppa Italiana.",
+      "url": "https://www.thedailystar.net/sports/football/news/inter-boss-chivu-calls-courage-supercoppa-showdown-lazio-4366941"
+    },
+    {
+      "scope": "world",
+      "source": "BBC Sport",
+      "time": "২২ ডিসেম্বর",
+      "title": "One rushed and one overturned - Aston Villa's red-card chaos",
       "summary": "They had one red card overturned - but were Aston Villa still unlucky to finish Monday's 2-0 win at Chelsea with 10 men?",
       "url": "https://www.bbc.co.uk/sport/football/articles/cx7vv5vzr7reo?at_medium=RSS&at_campaign=rss"
     },
@@ -337,25 +353,41 @@ window.CATEGORY_NEWS = {
       "scope": "local",
       "source": "The Daily Star",
       "time": "২২ ডিসেম্বর",
-      "title": "Three bronzes mark Bangladesh’s fencing breakthrough",
-      "summary": "Bangladesh secured their first-ever podium finishes at an Asian-level international fencing competition.",
-      "url": "https://www.thedailystar.net/sports/more-sports/news/three-bronzes-mark-bangladeshs-fencing-breakthrough-4366556"
+      "title": "Full squad list of D3 T20 as it begins amid off-field hurdles and star absences",
+      "summary": "The inaugural edition of the Domestic Three (D3) T20 tournament is all set to get underway on Wednesday, with ACME taking on Seven Rings at the Sher-e-Bangla Na",
+      "url": "https://www.thedailystar.net/sports/cricket/news/full-squad-list-d3-t20-it-begins-amid-field-hurdles-and-star-absences-4366886"
     },
     {
       "scope": "world",
       "source": "BBC Sport",
       "time": "২২ ডিসেম্বর",
-      "title": "Man City appeal hearing concludes with outcome expected in January",
-      "summary": "Manchester City's appeal hearing against an independent commission's verdict that they breached Premier League financial rules concludes, with the outcome expec",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cwlyyn435g1xo?at_medium=RSS&at_campaign=rss"
+      "title": "Catchin' Sachin - predicting when Root might break run-scoring record",
+      "summary": "With Joe Root taking another step closer to reaching Sachin Tendulkar's tally, BBC Sport looks into when the England captain could break the Test run-scoring re",
+      "url": "https://www.bbc.co.uk/sport/cricket/articles/ckg55843j572o?at_medium=RSS&at_campaign=rss"
     },
     {
       "scope": "local",
       "source": "The Daily Star",
       "time": "২২ ডিসেম্বর",
-      "title": "Soumya joins growing list of D3 absentees",
-      "summary": "Soumya's absence adds to a sizeable list of Bangladesh players unavailable for the T20 competition, including Shoriful Islam, Hasan Mahmud, Yasir Ali, Shadman I",
-      "url": "https://www.thedailystar.net/sports/cricket/news/soumya-joins-growing-list-d3-absentees-4366351"
+      "title": "D3 Trophy semifinal or final to be held in Barishal, says sports minister",
+      "summary": "At least one semifinal or final of the D3 Trophy T20 Tournament will be held at Barishal District Stadium, Youth and Sports State Minister Aminul Haque has said",
+      "url": "https://www.thedailystar.net/sports/cricket/news/d3-trophy-semifinal-or-final-be-held-barishal-says-sports-minister-4366856"
+    },
+    {
+      "scope": "world",
+      "source": "BBC Sport",
+      "time": "২২ ডিসেম্বর",
+      "title": "Fraser-McGurk hits fastest Big Bash century off 32 balls",
+      "summary": "Australia batter Jake Fraser-McGurk finishes with 136 off 50 balls for Melbourne Renegades against the Sydney Sixers in the Big Bash League.",
+      "url": "https://www.bbc.co.uk/sport/cricket/articles/cqr7752j4grjo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "scope": "local",
+      "source": "The Daily Star",
+      "time": "২২ ডিসেম্বর",
+      "title": "Nepal ready to grow as they close in on CWC27 appearance",
+      "summary": "Nepal are expecting a more difficult test when they tackle the Global Qualifier in March.",
+      "url": "https://www.thedailystar.net/sports/cricket/news/nepal-ready-grow-they-close-cwc27-appearance-4366816"
     },
     {
       "scope": "world",
@@ -369,57 +401,25 @@ window.CATEGORY_NEWS = {
       "scope": "local",
       "source": "The Daily Star",
       "time": "২২ ডিসেম্বর",
-      "title": "BFF suspends four but leaves out Amer Khan",
-      "summary": "The Bangladesh Football Federation (BFF) has barred four individuals from all football-related activities over allegations of match-fixing and betting in the Ba",
-      "url": "https://www.thedailystar.net/sports/football/news/bff-suspends-four-leaves-out-amer-khan-4366401"
+      "title": "Nathan Lyon snubbed by injury-hit Australia for Melbourne Test",
+      "summary": "Veteran spinner Nathan Lyon was snubbed by injury-hit Australia again on Tuesday as Todd Murphy was added to the squad for the Boxing Day Test against New Zeala",
+      "url": "https://www.thedailystar.net/sports/cricket/news/nathan-lyon-snubbed-injury-hit-australia-melbourne-test-4366801"
     },
     {
       "scope": "world",
       "source": "BBC Sport",
       "time": "২২ ডিসেম্বর",
-      "title": "Alysson double helps 10-man Villa beat Chelsea to extend unbeaten run",
-      "summary": "Alysson scores twice as 10-man Aston Villa extend their unbeaten run to 12 Premier League games with victory over Chelsea in a dramatic match at Stamford Bridge",
-      "url": "https://www.bbc.co.uk/sport/football/videos/cxj05vve9lr1o?at_medium=RSS&at_campaign=rss"
+      "title": "The teenager capped by three countries and tipped to replace Kane",
+      "summary": "Thomas Tuchel must find a long-term replacement for England striker Harry Kane. The solution could be an 18-year-old playing in France who has already represent",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cx30gggeg1p0o?at_medium=RSS&at_campaign=rss"
     },
     {
       "scope": "local",
       "source": "The Daily Star",
       "time": "২২ ডিসেম্বর",
-      "title": "BCB set to hold AGM as grassroots cricket continues to stagnate",
-      "summary": "The Bangladesh Cricket Board (BCB) is planning to hold its Annual General Meeting (AGM) in late March next year after meeting with councillors from districts an",
-      "url": "https://www.thedailystar.net/sports/cricket/news/bcb-set-hold-agm-grassroots-cricket-continues-stagnate-4366361"
-    },
-    {
-      "scope": "world",
-      "source": "BBC Sport",
-      "time": "২২ ডিসেম্বর",
-      "title": "'She's world-class' - Greaves' stock continues to rise",
-      "summary": "Beau Greaves' run to the PDC World Championship third round means she is provisionally in the world's top 64 - BBC Sport takes a look at her journey.",
-      "url": "https://www.bbc.co.uk/sport/darts/articles/c8lyywrkxzz3o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "scope": "local",
-      "source": "The Daily Star",
-      "time": "২২ ডিসেম্বর",
-      "title": "Ben Stokes named KKR captain for 2027 IPL season",
-      "summary": "Stokes, who has retired from international cricket, last played in the IPL in 2023 and was bought by KKR for 140 million rupees ($1.51 million) at last week's a",
-      "url": "https://www.thedailystar.net/sports/cricket/news/ben-stokes-named-kkr-captain-2027-ipl-season-4366341"
-    },
-    {
-      "scope": "world",
-      "source": "BBC Sport",
-      "time": "২২ ডিসেম্বর",
-      "title": "Who has made Troy's Premier League team of the week?",
-      "summary": "After every round of Premier League matches this season, Troy Deeney gives us his team of the week. Do you agree with his choices?",
-      "url": "https://www.bbc.co.uk/sport/football/articles/ck988582qyngo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "scope": "local",
-      "source": "The Daily Star",
-      "time": "২২ ডিসেম্বর",
-      "title": "Former Portugal coach Martinez replaces Pochettino as US head coach",
-      "summary": "Martinez steered Portugal past Spain in the 2025 UEFA Nations League final but stepped down as manager in July, after the team's exit from the World Cup in the ",
-      "url": "https://www.thedailystar.net/sports/football/news/former-portugal-coach-martinez-replaces-pochettino-us-head-coach-4366331"
+      "title": "Two quicks, one unfinished revolution",
+      "summary": "Pace took centre stage this year, with Rana and Hasan arriving at their best form through contrasting routes, rediscovering their effectiveness in formats where",
+      "url": "https://www.thedailystar.net/sports/year-ender-2026/news/two-quicks-one-unfinished-revolution-4366796"
     }
   ],
   "প্রযুক্তি ও এআই": [
@@ -561,21 +561,14 @@ window.FALLBACK_GITHUB_REPOS = [
   {
     "name": "aporiafox/AI-Xue",
     "lang": "Typst",
-    "stars": "988",
+    "stars": "989",
     "desc": "Foundations of AI (《AI学》/ AI-Xue) — Free-to-read high-school AI & LLM math textbook (Typst + interactive labs). English Vol. 2 (71p, 20 boun",
     "url": "https://github.com/aporiafox/AI-Xue"
   },
   {
-    "name": "getcheap-dev/get-cheap-ai",
-    "lang": "Astro",
-    "stars": "880",
-    "desc": "AI中转站推荐｜API中转站测评排行榜",
-    "url": "https://github.com/getcheap-dev/get-cheap-ai"
-  },
-  {
     "name": "xuliang2024/lowb",
     "lang": "TypeScript",
-    "stars": "879",
+    "stars": "952",
     "desc": "AI 订阅卡网比价、自助小店行情与 API 中转站监控雷达（lowb.cc）：聚合 1,400+ 卡网/发卡站 39,500+ 商品报价，对比 ChatGPT Plus/Pro、Claude、Gemini、Grok、Cursor 有货最低价、90 天价格历史与 170+ API ",
     "url": "https://github.com/xuliang2024/lowb"
   },
@@ -587,9 +580,16 @@ window.FALLBACK_GITHUB_REPOS = [
     "url": "https://github.com/onuncapca1973/patchmind-free-api-for-blender"
   },
   {
+    "name": "MassLab-SII/WorldAAKit",
+    "lang": "Python",
+    "stars": "521",
+    "desc": "WorldAA's unified evaluation toolkit for world models, spanning visual understanding, video generation, interactive world response, and robo",
+    "url": "https://github.com/MassLab-SII/WorldAAKit"
+  },
+  {
     "name": "DicSeek/gemlatch",
     "lang": "Rust",
-    "stars": "508",
+    "stars": "511",
     "desc": "Save 80%-90% main-agent quota with Gemini Web — 0 tokens waiting, up to 8 parallel workers, official MCP, single Rust binary | 省80%-90%主力额度、",
     "url": "https://github.com/DicSeek/gemlatch"
   }
