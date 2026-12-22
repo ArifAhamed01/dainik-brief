@@ -1,4 +1,4 @@
-// Auto-updated by GitHub Actions on 2026-12-21 21:12 UTC
+// Auto-updated by GitHub Actions on 2026-12-22 02:47 UTC
 
 window.FALLBACK_WEATHER = {
   location: 'ঢাকা, বাংলাদেশ',
@@ -35,6 +35,30 @@ window.CATEGORY_NEWS = {
       "scope": "local",
       "source": "BBC বাংলা",
       "time": "২২ ডিসেম্বর",
+      "title": "বিজিবির সেনা কর্মকর্তাদের ম্যাজিস্ট্রেসি ক্ষমতা দেওয়া কী বার্তা দিচ্ছে",
+      "summary": "সরকার এই প্রজ্ঞাপন এমন সময় জারি করলো যখন দেশের গোপালগঞ্জ, মাদারীপুরসহ কয়েকটি জায়গায় কয়েকদিন ধরে সহিংসতা চলছে। পরিস্থিতি নিয়ন্ত্রণে বিভিন্ন জেলায় বিজিবির অন্তত ১",
+      "url": "https://www.bbc.com/bengali/articles/c6pvvy3049m7o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "scope": "local",
+      "source": "প্রথম আলো",
+      "time": "২২ ডিসেম্বর",
+      "title": "স্কুলে নতুন শিক্ষাবর্ষ ঘিরে বাড়তি খরচের বোঝা অভিভাবকদের ঘাড়ে, গুনতে হচ্ছে ১০ থেকে ১৮ হাজার টাকা",
+      "summary": "বিভিন্ন বেসরকারি শিক্ষাপ্রতিষ্ঠানে নতুন শিক্ষাবর্ষ সামনে রেখে নানা খাতে ফি নির্ধারণ ও আদায় নিয়ে অভিভাবকদের মধ্যে অসন্তোষ তৈরি হয়েছে।",
+      "url": "https://www.prothomalo.com/education/e91etoizb0"
+    },
+    {
+      "scope": "local",
+      "source": "ঢাকা পোস্ট",
+      "time": "২২ ডিসেম্বর",
+      "title": "ফ্যামিলি কার্ড করতে গিয়ে জানলেন, ৫ বছর আগে তিনি মারা গেছেন!",
+      "summary": "",
+      "url": "https://www.dhakapost.com/country/507061"
+    },
+    {
+      "scope": "local",
+      "source": "BBC বাংলা",
+      "time": "২২ ডিসেম্বর",
       "title": "শতভাগ ঝুঁকিমুক্ত না হলে চালু হচ্ছে না ডিজিটাল ব্যাংকিং সেবা: বাংলাদেশ ব্যাংক",
       "summary": "শতভাগ ঝুঁকিমুক্ত না হলে ব্যাংকগুলো অনলাইন সেবা চালু করা হবে না বলে জানিয়েছেন বাংলাদেশ ব্যাংকের মুখপাত্র। দলীয় শৃঙ্খলা ভঙ্গের অভিযোগে চট্টগ্রামের আসনের সংসদ সদস্",
       "url": "https://www.bbc.co.uk/bengali/live/cx5yy3rd48z0t?at_medium=RSS&at_campaign=rss"
@@ -43,17 +67,17 @@ window.CATEGORY_NEWS = {
       "scope": "local",
       "source": "প্রথম আলো",
       "time": "২২ ডিসেম্বর",
-      "title": "ডিজিটাল লেনদেনে বড় ধাক্কা",
-      "summary": "সোনালী ও কৃষি ব্যাংক থেকেও অর্থ চুরির ঘটনা ঘটেছে। বাংলাদেশ ব্যাংকে দফায় দফায় বৈঠক।",
-      "url": "https://www.prothomalo.com/business/economics/pkhwz0ol5b"
+      "title": "পুরোনো সাইকেলের হাটে ক্রেতা বাড়ছে, সঙ্গে দামও",
+      "summary": "হাট দুপুরে শুরু হয়ে শেষ হয় সন্ধ্যায়। আগে এই হাটে পাঁচ থেকে সাতটি সাইকেল বিক্রি হতো। দুই মাস ধরে বিক্রি হচ্ছে ১০ থেকে ২০টি।",
+      "url": "https://www.prothomalo.com/bangladesh/district/2qzdgmeyzt"
     },
     {
       "scope": "local",
       "source": "ঢাকা পোস্ট",
       "time": "২২ ডিসেম্বর",
-      "title": "কেন্দ্রীয় কারাগারে অসুস্থ হাজতির ঢামেকে মৃত্যু",
+      "title": "নিয়োগ দেবে ইউসিবি ব্যাংক, চলছে অনলাইনে আবেদন",
       "summary": "",
-      "url": "https://www.dhakapost.com/national/507039"
+      "url": "https://www.dhakapost.com/jobs-career/507060"
     },
     {
       "scope": "local",
@@ -67,23 +91,23 @@ window.CATEGORY_NEWS = {
       "scope": "local",
       "source": "প্রথম আলো",
       "time": "২২ ডিসেম্বর",
-      "title": "বসুন্ধরার বাসায় ছিল সাত কোটি টাকার ইয়াবা-হেরোইন উদ্ধার: এসআরবি",
-      "summary": "এসআরবি জানিয়েছে, রোববার রাত আটটার দিকে বসুন্ধরা আবাসিক এলাকায় একটি ফ্ল্যাটে অভিযান চালিয়ে তাঁদের গ্রেপ্তার করা হয়।",
-      "url": "https://www.prothomalo.com/bangladesh/crime/9bgkulnqrg"
+      "title": "নতুন বেতনকাঠামোয় মূল বেতন পাবেন সহকারী জজ ৬১,৮৭০ টাকা ও জেলা জজ ১,৪১,৭০০ টাকা",
+      "summary": "",
+      "url": "https://www.prothomalo.com/business/economics/0jz2mc45r5"
     },
     {
       "scope": "local",
       "source": "ঢাকা পোস্ট",
       "time": "২২ ডিসেম্বর",
-      "title": "সাবেক উপদেষ্টা রিজওয়ানার বাসার গেটে পেট্রল বোমা নিক্ষেপ",
+      "title": "৩ বছর পর আইপিএলে ফিরে অধিনায়কত্ব পেলেন স্টোকস",
       "summary": "",
-      "url": "https://www.dhakapost.com/national/507038"
+      "url": "https://www.dhakapost.com/sports/507059"
     },
     {
       "scope": "local",
       "source": "BBC বাংলা",
       "time": "২২ ডিসেম্বর",
-      "title": "'মুসলমান হয়েই কী আমরা ভুল করে ফেলেছি?' প্রশ্ন, আসামের উচ্ছেদ হওয়া এক মুসলমানের",
+      "title": "'মুসলমান হয়েই কি আমরা ভুল করে ফেলেছি?'- প্রশ্ন আসামের উচ্ছেদ হওয়া এক মুসলমানের",
       "summary": "আসাম সরকারের এই 'অবৈধ দখলদারি' উচ্ছেদ অভিযানে ক্ষতিগ্রস্ত সবাই বাঙালি বংশোদ্ভূত মুসলিম বলে জানা গেছে। ক্ষতিগ্রস্তদের অভিযোগ, ধর্মীয় পরিচয়ের কারণেই তাদের বিরুদ্ধ",
       "url": "https://www.bbc.com/bengali/articles/cm1ww7240v0xo?at_medium=RSS&at_campaign=rss"
     },
@@ -91,44 +115,36 @@ window.CATEGORY_NEWS = {
       "scope": "local",
       "source": "প্রথম আলো",
       "time": "২২ ডিসেম্বর",
-      "title": "ছাত্রদলের প্রতিষ্ঠাবার্ষিকী উপলক্ষে কনটেন্ট আহ্বান, সেরা ১০ জন পাবেন প্রধানমন্ত্রীর উপহার",
-      "summary": "সংগঠনটির পক্ষ থেকে জানানো হয়েছে, নির্বাচিত সেরা ১০ জন ২০২৭ সালের ১ জানুয়ারি প্রতিষ্ঠাবার্ষিকীর অনুষ্ঠানে ছাত্রদলের সাংগঠনিক অভিভাবক ও প্রধানমন্ত্রী তারেক রহমানে",
-      "url": "https://www.prothomalo.com/politics/mlocewlfy2"
+      "title": "রোহিঙ্গা সংকট পুনর্বিবেচনা: টেকসই সমাধানের পথরেখা",
+      "summary": "",
+      "url": "https://www.prothomalo.com/roundtable/i89x2k2fr4"
     },
     {
       "scope": "local",
       "source": "ঢাকা পোস্ট",
       "time": "২২ ডিসেম্বর",
-      "title": "রূপনগরে বাসার ভেতর বৃদ্ধাকে বঁটি দিয়ে কুপিয়ে হত্যা",
+      "title": "মেডিকেলে চান্স পেয়ে রাত ২টায় ছেলের ফোন, রিকশা থামিয়ে কাঁদলেন বাবা",
       "summary": "",
-      "url": "https://www.dhakapost.com/national/507037"
-    },
-    {
-      "scope": "local",
-      "source": "BBC বাংলা",
-      "time": "২২ ডিসেম্বর",
-      "title": "ধর্ষণে অভিযুক্ত দুই কূটনীতিক গোপনে দেশছাড়ার পর সৌদি আরবকে সতর্ক করেছে যুক্তরাজ্য",
-      "summary": "যুক্তরাজ্যে অবস্থিত সৌদি দূতাবাসের দু'জন কূটনীতিকের বিরুদ্ধে ধর্ষণের অভিযোগ ওঠার পর সম্প্রতি তারা গোপনে দেশত্যাগ করেছেন। এই ঘটনায় সৌদি আরবকে সতর্ক করে যুক্তর",
-      "url": "https://www.bbc.com/bengali/articles/ckm22ned7em0o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "scope": "local",
-      "source": "প্রথম আলো",
-      "time": "২২ ডিসেম্বর",
-      "title": "জলবায়ুজনিত বাস্তুচ্যুতি মোকাবিলায় সমন্বিত ও দুর্নীতিমুক্ত উদ্যোগের সুপারিশ",
-      "summary": "সভাপতির বক্তব্যে গিয়াস উদ্দিন কাদের চৌধুরী দুর্যোগপ্রবণ এলাকায় দুর্যোগের ঝুঁকি চিহ্নিত করা এবং কার্যক্রমের অগ্রগতি বাড়াতে আন্তমন্ত্রণালয় সমন্বয়ের ওপর গুরুত্বারো",
-      "url": "https://www.prothomalo.com/bangladesh/environment/ox49pxbe9k"
-    },
-    {
-      "scope": "local",
-      "source": "ঢাকা পোস্ট",
-      "time": "২২ ডিসেম্বর",
-      "title": "শরীয়তপুরে থানা ঘেরাও ও সংঘর্ষের ঘটনায় মামলা, আসামি সাড়ে ৩ হাজার",
-      "summary": "",
-      "url": "https://www.dhakapost.com/country/507036"
+      "url": "https://www.dhakapost.com/country/507058"
     }
   ],
   "আন্তর্জাতিক": [
+    {
+      "scope": "world",
+      "source": "BBC World",
+      "time": "২২ ডিসেম্বর",
+      "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+      "summary": "Lawmakers have been increasingly concerned in recent weeks about the US maintaining its edge over China in the battle for chip technology.",
+      "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "scope": "world",
+      "source": "Al Jazeera",
+      "time": "২২ ডিসেম্বর",
+      "title": "SpaceX catches Starship booster, part one of double catch",
+      "summary": "SpaceX has successfully caught its Super Heavy booster during Starship’s 16th test flight.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/spacex-catches-starship-booster-part-one-of-double-catch?traffic_source=rss"
+    },
     {
       "scope": "world",
       "source": "BBC World",
@@ -141,25 +157,9 @@ window.CATEGORY_NEWS = {
       "scope": "world",
       "source": "Al Jazeera",
       "time": "২২ ডিসেম্বর",
-      "title": "Spain’s traffic authority hit by cyberattack, services disrupted",
-      "summary": "Authority says citizens' information was protected, just days after a cyberattack on Spain's rail operator.",
-      "url": "https://www.aljazeera.com/news/2026/12/21/spains-traffic-authority-hit-by-cyberattack-services-disrupted?traffic_source=rss"
-    },
-    {
-      "scope": "world",
-      "source": "BBC World",
-      "time": "২২ ডিসেম্বর",
-      "title": "China vows measures against US laws to restrict AI chip exports",
-      "summary": "It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China.",
-      "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "scope": "world",
-      "source": "Al Jazeera",
-      "time": "২২ ডিসেম্বর",
-      "title": "US issues travel restrictions on four members of UK-based Palestine Action",
-      "summary": "Cofounder accuses US government of seeking to influence UK appeal of members of pro-Palestine group.",
-      "url": "https://www.aljazeera.com/news/2026/12/21/us-issues-travel-restrictions-on-four-members-of-uk-based-palestine-action?traffic_source=rss"
+      "title": "Eisenkot leaves for first meeting with President Trump",
+      "summary": "Israeli Prime Minister Gadi Eisenkot praised US President Donald Trump before departing for their first meeting.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/eisenkot-leaves-for-first-meeting-with-president-trump?traffic_source=rss"
     },
     {
       "scope": "world",
@@ -173,9 +173,25 @@ window.CATEGORY_NEWS = {
       "scope": "world",
       "source": "Al Jazeera",
       "time": "২২ ডিসেম্বর",
-      "title": "Survivors return to Sudan town amid allegations of RSF water poisoning",
-      "summary": "Investigations uncover evidence of deliberate water poisoning linked to deaths in Sudan’s al-Hilaliya.",
-      "url": "https://www.aljazeera.com/features/2026/12/21/survivors-return-to-sudan-town-amid-allegations-of-rsf-water-poisoning?traffic_source=rss"
+      "title": "Kabila-led rebels reportedly seize key DR Congo town near Uvira",
+      "summary": "South Kivu authorities dispute the reported capture as renewed fighting sends civilians fleeing towards Burundi.",
+      "url": "https://www.aljazeera.com/news/2026/12/22/kabila-led-rebels-reportedly-seize-key-dr-congo-town-near-uvira?traffic_source=rss"
+    },
+    {
+      "scope": "world",
+      "source": "BBC World",
+      "time": "২২ ডিসেম্বর",
+      "title": "Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace",
+      "summary": "Israel's military says it was targeting Hamas fighters in the strikes, one of which killed a child sheltering in a closed UN office building.",
+      "url": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "scope": "world",
+      "source": "Al Jazeera",
+      "time": "২২ ডিসেম্বর",
+      "title": "Jailed Azerbaijani journalist dies in custody; prosecutors launch probe",
+      "summary": "Justice ministry lists acute cardiovascular failure as preliminary cause of death.",
+      "url": "https://www.aljazeera.com/news/2026/12/22/jailed-azerbaijani-journalist-dies-in-custody-prosecutors-launch-probe?traffic_source=rss"
     },
     {
       "scope": "world",
@@ -189,25 +205,9 @@ window.CATEGORY_NEWS = {
       "scope": "world",
       "source": "Al Jazeera",
       "time": "২২ ডিসেম্বর",
-      "title": "Will Benjamin Netanyahu be able to make a comeback?",
-      "summary": "Israel’s former prime minister calls on supporters to demonstrate.",
-      "url": "https://www.aljazeera.com/video/inside-story/2026/12/21/will-benjamin-netanyahu-be-able-to-make-a-comeback?traffic_source=rss"
-    },
-    {
-      "scope": "world",
-      "source": "BBC World",
-      "time": "২২ ডিসেম্বর",
-      "title": "Four Seasons singer Frankie Valli dies aged 92",
-      "summary": "The American singer rose to fame in the 60s and 70s and was known for hits such as Oh What a Night and Can't Take My Eyes Off You.",
-      "url": "https://www.bbc.co.uk/news/articles/c3y00rpvzy8yo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "scope": "world",
-      "source": "Al Jazeera",
-      "time": "২২ ডিসেম্বর",
-      "title": "Trump says Iran given ‘hope certificate’ after Pentagon funding bill fails",
-      "summary": "US president condemns Democrats for opposing $1.1tn annual Pentagon budget in push for limits on war with Iran.",
-      "url": "https://www.aljazeera.com/news/2026/12/21/trump-says-iran-given-hope-certificate-after-pentagon-funding-bill-fails?traffic_source=rss"
+      "title": "Six-storey building collapses in Konya, Turkiye",
+      "summary": "One person has been killed and six rescued alive after a six-storey apartment building collapsed in the central Turkye.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/six-storey-building-collapses-in-konya-turkiye?traffic_source=rss"
     },
     {
       "scope": "world",
@@ -221,9 +221,9 @@ window.CATEGORY_NEWS = {
       "scope": "world",
       "source": "Al Jazeera",
       "time": "২২ ডিসেম্বর",
-      "title": "Sudan gold mine collapse kills at least 30 people",
-      "summary": "The Sudanese ⁠Mineral Resources Company says deadly incident occurred after a ladder inside the shaft broke.",
-      "url": "https://www.aljazeera.com/news/2026/12/21/sudan-gold-mine-collapse-kills-at-least-30-people?traffic_source=rss"
+      "title": "Poland detains four suspected of Russia-linked arson plots",
+      "summary": "Poland thwarts arson plot on a warehouse for Ukraine aid, catching suspects in a 'prepared ambush'.",
+      "url": "https://www.aljazeera.com/news/2026/12/22/poland-detains-four-suspected-of-russia-linked-arson-plots?traffic_source=rss"
     }
   ],
   "অর্থনীতি": [
@@ -231,9 +231,9 @@ window.CATEGORY_NEWS = {
       "scope": "world",
       "source": "BBC Business",
       "time": "২২ ডিসেম্বর",
-      "title": "China vows measures against US laws to restrict AI chip exports",
-      "summary": "It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China.",
-      "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss"
+      "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+      "summary": "Lawmakers have been increasingly concerned in recent weeks about the US maintaining its edge over China in the battle for chip technology.",
+      "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss"
     },
     {
       "scope": "local",
@@ -247,9 +247,9 @@ window.CATEGORY_NEWS = {
       "scope": "world",
       "source": "BBC Business",
       "time": "২২ ডিসেম্বর",
-      "title": "Microsoft boss calls out 'ever-increasing tax' created by new AI models",
-      "summary": "Satya Nadella criticised major AI-focused companies for creating more cyber problems than the they fix.",
-      "url": "https://www.bbc.co.uk/news/articles/cwm22n3r0575o?at_medium=RSS&at_campaign=rss"
+      "title": "US passes bill to ban prediction market bets on death and war",
+      "summary": "Prediction platforms are facing growing scrutiny after users appeared to cash in on controversial bets.",
+      "url": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo?at_medium=RSS&at_campaign=rss"
     },
     {
       "scope": "local",
@@ -263,9 +263,9 @@ window.CATEGORY_NEWS = {
       "scope": "world",
       "source": "BBC Business",
       "time": "২২ ডিসেম্বর",
-      "title": "Keep the labels and sell it straight away - how to make money from unwanted Christmas presents",
-      "summary": "From keeping labels intact to avoiding online scammers, experts share their tips.",
-      "url": "https://www.bbc.co.uk/news/articles/c35y19vlx8vpo?at_medium=RSS&at_campaign=rss"
+      "title": "'They could end up being your boss': The risks and rewards of workplace romances",
+      "summary": "Many relationships start at work, despite there being a host of emotional and professional risks.",
+      "url": "https://www.bbc.co.uk/news/articles/cqlymmdy7djko?at_medium=RSS&at_campaign=rss"
     },
     {
       "scope": "local",
@@ -279,9 +279,9 @@ window.CATEGORY_NEWS = {
       "scope": "world",
       "source": "BBC Business",
       "time": "২২ ডিসেম্বর",
-      "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
-      "summary": "The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.",
-      "url": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss"
+      "title": "Microsoft boss calls out 'ever-increasing tax' created by new AI models",
+      "summary": "Satya Nadella criticised major AI-focused companies for creating more cyber problems than they fix.",
+      "url": "https://www.bbc.co.uk/news/articles/cwm22n3r0575o?at_medium=RSS&at_campaign=rss"
     },
     {
       "scope": "local",
@@ -295,9 +295,9 @@ window.CATEGORY_NEWS = {
       "scope": "world",
       "source": "BBC Business",
       "time": "২২ ডিসেম্বর",
-      "title": "'Dunesday' helps smash US box office record with $465m weekend",
-      "summary": "Avengers: Doomsday and Dune: Part Three joins forces to drive a massive weekend in the US and Canada cinema ticket sales, despite the Disney movie's poor review",
-      "url": "https://www.bbc.co.uk/news/articles/cr3eejvq1z2jo?at_medium=RSS&at_campaign=rss"
+      "title": "Keep the labels and sell it straight away - how to make money from unwanted Christmas presents",
+      "summary": "From keeping labels intact to avoiding online scammers, experts share their tips.",
+      "url": "https://www.bbc.co.uk/news/articles/c35y19vlx8vpo?at_medium=RSS&at_campaign=rss"
     },
     {
       "scope": "local",
@@ -311,9 +311,9 @@ window.CATEGORY_NEWS = {
       "scope": "world",
       "source": "BBC Business",
       "time": "২২ ডিসেম্বর",
-      "title": "We're optimistic about the new Spanish government",
-      "summary": "Some think the new administration will be good for the economy, but others say it is too right wing.",
-      "url": "https://www.bbc.co.uk/news/articles/c607441zejvjo?at_medium=RSS&at_campaign=rss"
+      "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
+      "summary": "The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.",
+      "url": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss"
     },
     {
       "scope": "local",
@@ -329,9 +329,9 @@ window.CATEGORY_NEWS = {
       "scope": "world",
       "source": "BBC Sport",
       "time": "২২ ডিসেম্বর",
-      "title": "Man City appeal hearing concludes with outcome expected in January",
-      "summary": "Manchester City's appeal hearing against an independent commission's verdict that they breached Premier League financial rules concludes, with the outcome expec",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cwlyyn435g1xo?at_medium=RSS&at_campaign=rss"
+      "title": "One rushed and one overturned - Aston Villa's red card chaos",
+      "summary": "They had one red card overturned - but were Aston Villa still unlucky to finish Monday's 2-0 win at Chelsea with 10 men?",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cx7vv5vzr7reo?at_medium=RSS&at_campaign=rss"
     },
     {
       "scope": "local",
@@ -345,9 +345,9 @@ window.CATEGORY_NEWS = {
       "scope": "world",
       "source": "BBC Sport",
       "time": "২২ ডিসেম্বর",
-      "title": "Striker, centre-back, left-back - rock bottom Man Utd's January transfer plan",
-      "summary": "Manchester United need to buy their way out of trouble at the bottom of the Premier League. It might not be easy",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cmvggxz6ve3wo?at_medium=RSS&at_campaign=rss"
+      "title": "Man City appeal hearing concludes with outcome expected in January",
+      "summary": "Manchester City's appeal hearing against an independent commission's verdict that they breached Premier League financial rules concludes, with the outcome expec",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cwlyyn435g1xo?at_medium=RSS&at_campaign=rss"
     },
     {
       "scope": "local",
@@ -361,9 +361,9 @@ window.CATEGORY_NEWS = {
       "scope": "world",
       "source": "BBC Sport",
       "time": "২২ ডিসেম্বর",
-      "title": "'She's world-class' - Greaves' stock continues to rise",
-      "summary": "Beau Greaves' run to the PDC World Championship third round means she is provisionally in the world's top 64 - BBC Sport takes a look at her journey.",
-      "url": "https://www.bbc.co.uk/sport/darts/articles/c8lyywrkxzz3o?at_medium=RSS&at_campaign=rss"
+      "title": "Self, 17, wins thriller but Aspinall out of Worlds",
+      "summary": "Archie Self got the better of Joe Hunt as the 17-year-old marched on to round three of the PDC World Championship, but there was disappointment for Nathan Aspin",
+      "url": "https://www.bbc.co.uk/sport/darts/articles/ck4ggl3r5209o?at_medium=RSS&at_campaign=rss"
     },
     {
       "scope": "local",
@@ -377,9 +377,9 @@ window.CATEGORY_NEWS = {
       "scope": "world",
       "source": "BBC Sport",
       "time": "২২ ডিসেম্বর",
-      "title": "'People expected us to get smashed' - Atkinson on 'huge' win",
-      "summary": "Gus Atkinson says England's win in the first Test against South Africa is \"huge\" after some had expected the tourists to get \"smashed\" in Johannesburg.",
-      "url": "https://www.bbc.co.uk/sport/cricket/articles/c39wwjej42jjo?at_medium=RSS&at_campaign=rss"
+      "title": "Alysson double helps 10-man Villa beat Chelsea to extend unbeaten run",
+      "summary": "Alysson scores twice as 10-man Aston Villa extend their unbeaten run to 12 Premier League games with victory over Chelsea in a dramatic match at Stamford Bridge",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cxj05vve9lr1o?at_medium=RSS&at_campaign=rss"
     },
     {
       "scope": "local",
@@ -393,9 +393,9 @@ window.CATEGORY_NEWS = {
       "scope": "world",
       "source": "BBC Sport",
       "time": "২২ ডিসেম্বর",
-      "title": "England assistant Barry on Ipswich job shortlist",
-      "summary": "England assistant manager Anthony Barry is among the names shortlisted by Ipswich Town as they seek a successor to Gary O'Neil, the BBC understands.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cwp99rp8emgzo?at_medium=RSS&at_campaign=rss"
+      "title": "'She's world-class' - Greaves' stock continues to rise",
+      "summary": "Beau Greaves' run to the PDC World Championship third round means she is provisionally in the world's top 64 - BBC Sport takes a look at her journey.",
+      "url": "https://www.bbc.co.uk/sport/darts/articles/c8lyywrkxzz3o?at_medium=RSS&at_campaign=rss"
     },
     {
       "scope": "local",
@@ -409,9 +409,9 @@ window.CATEGORY_NEWS = {
       "scope": "world",
       "source": "BBC Sport",
       "time": "২২ ডিসেম্বর",
-      "title": "Pizza delivery driver Gawlas makes slice of darts history",
-      "summary": "Part-time pizza delivery driver Adam Gawlas makes history as he becomes the first player from the Czech Republic to reach the third round of the PDC World Champ",
-      "url": "https://www.bbc.co.uk/sport/darts/articles/ck4ggl3r5209o?at_medium=RSS&at_campaign=rss"
+      "title": "Who has made Troy's Premier League team of the week?",
+      "summary": "After every round of Premier League matches this season, Troy Deeney gives us his team of the week. Do you agree with his choices?",
+      "url": "https://www.bbc.co.uk/sport/football/articles/ck988582qyngo?at_medium=RSS&at_campaign=rss"
     },
     {
       "scope": "local",
@@ -427,6 +427,38 @@ window.CATEGORY_NEWS = {
       "scope": "world",
       "source": "TechCrunch AI",
       "time": "২২ ডিসেম্বর",
+      "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
+      "summary": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of thei",
+      "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/"
+    },
+    {
+      "scope": "world",
+      "source": "The Verge",
+      "time": "২২ ডিসেম্বর",
+      "title": "Nvidia scandal propels Congress to crack down on chip exports",
+      "summary": "Congress has sent three chip export control bills to President Donald Trump's desk in the wake of a massive security scandal at Nvidia that united lawmakers in ",
+      "url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia"
+    },
+    {
+      "scope": "world",
+      "source": "TechCrunch AI",
+      "time": "২২ ডিসেম্বর",
+      "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+      "summary": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.",
+      "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/"
+    },
+    {
+      "scope": "world",
+      "source": "The Verge",
+      "time": "২২ ডিসেম্বর",
+      "title": "Congress approves warrantless surveillance — but swears change is coming",
+      "summary": "After a long, drawn-out battle and a late-night vote, Congress finally succeeded in reauthorizing Section 702 of the Foreign Intelligence Surveillance Act, a co",
+      "url": "https://www.theverge.com/tech/1060653/fisa-section-702-extension-passed"
+    },
+    {
+      "scope": "world",
+      "source": "TechCrunch AI",
+      "time": "২২ ডিসেম্বর",
       "title": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
       "summary": "The company says the since-deleted Google Cloud post was framed too broadly and didn't reflect its Search team's official guidance.",
       "url": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/"
@@ -435,9 +467,9 @@ window.CATEGORY_NEWS = {
       "scope": "world",
       "source": "The Verge",
       "time": "২২ ডিসেম্বর",
-      "title": "The final images from NASA’s Mars Odyssey orbiter include the crater Curiosity explored",
-      "summary": "After spending 25 years circling the red planet and capturing over 1.5 million images of its surface and atmosphere, NASA has shared the final images received f",
-      "url": "https://www.theverge.com/tech/1060449/nasa-mars-odyssey-orbiter-final-images-mission-ended"
+      "title": "Linux 7.4 launches with HDMI 2.1 support for AMD graphics cards",
+      "summary": "With the new Linux 7.4 kernel update this week, some AMD GPUs will be able to offer higher resolutions and refresh rates over HDMI 2.1. As Phoronix reports, now",
+      "url": "https://www.theverge.com/tech/1060564/linux-7-4-amd-hdmi-2-1"
     },
     {
       "scope": "world",
@@ -451,9 +483,9 @@ window.CATEGORY_NEWS = {
       "scope": "world",
       "source": "The Verge",
       "time": "২২ ডিসেম্বর",
-      "title": "Anthropic debuts new models with controversial restrictions on AI research",
-      "summary": "On Monday, Anthropic introduced two new models - Claude Opus 5.6 and Claude Sonnet 5.6 - and described them as \"smarter models for everyday coding and professio",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions"
+      "title": "The final images from NASA’s Mars Odyssey orbiter include the crater Curiosity explored",
+      "summary": "After spending 25 years circling the red planet and capturing over 1.5 million images of its surface and atmosphere, NASA has shared the final images received f",
+      "url": "https://www.theverge.com/tech/1060449/nasa-mars-odyssey-orbiter-final-images-mission-ended"
     },
     {
       "scope": "world",
@@ -467,9 +499,9 @@ window.CATEGORY_NEWS = {
       "scope": "world",
       "source": "The Verge",
       "time": "২২ ডিসেম্বর",
-      "title": "The Kindle Paperwhite is still on sale for an all-time low ahead of Christmas",
-      "summary": "With Christmas just days away, it’s getting harder to find gifts on sale that’ll actually arrive by Friday, December 25th. Thankfully, some of our favorite gadg",
-      "url": "https://www.theverge.com/gadgets/1060237/amazon-kindle-paperwhite-13th-gen-holiday-2026-deal-sale"
+      "title": "Anthropic debuts new models with controversial restrictions on AI research",
+      "summary": "On Monday, Anthropic introduced two new models - Claude Opus 5.6 and Claude Sonnet 5.6 - and described them as \"smarter models for everyday coding and professio",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions"
     },
     {
       "scope": "world",
@@ -483,41 +515,9 @@ window.CATEGORY_NEWS = {
       "scope": "world",
       "source": "The Verge",
       "time": "২২ ডিসেম্বর",
-      "title": "Coinbase customers’ identity verification data was exposed in a data breach",
-      "summary": "Hackers accessed Coinbase customers' personal data stored by a third-party identity verification provider, including names, birth dates, and government ID numbe",
-      "url": "https://www.theverge.com/tech/1060239/coinbase-data-breach-au10tix"
-    },
-    {
-      "scope": "world",
-      "source": "TechCrunch AI",
-      "time": "২২ ডিসেম্বর",
-      "title": "Proton takes on Google Translate with a privacy-focused translation service",
-      "summary": "The AI-powered service translates text, images, and documents across 75 languages without retaining users' content or using it to train AI models.",
-      "url": "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/"
-    },
-    {
-      "scope": "world",
-      "source": "The Verge",
-      "time": "২২ ডিসেম্বর",
-      "title": "More Xbox Elite 3 controller leaks reveal customizable faceplates",
-      "summary": "New leaks of Microsoft's upcoming Xbox Elite 3 controller reveal an easy way to customize the gamepad. Three renders of the Elite 3 shared to Windows Central by",
-      "url": "https://www.theverge.com/tech/1060167/microsoft-xbox-elite-3-controller-gamepad-leak-customizable-faceplate"
-    },
-    {
-      "scope": "world",
-      "source": "TechCrunch AI",
-      "time": "২২ ডিসেম্বর",
-      "title": "Earendil releases Pi Roam, an open source agentic operating system",
-      "summary": "Earendil, the makers of the coding harness Pi, have raised $25 million in seed funding and launched Pi Roam, an open source agentic operating system.",
-      "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/"
-    },
-    {
-      "scope": "world",
-      "source": "The Verge",
-      "time": "২২ ডিসেম্বর",
-      "title": "The AirPods Max 2 are still down to their lowest price",
-      "summary": "It’s time to finish up your holiday shopping, whether you’re pulling together some loose ends to buy for others, or you’re looking to get in on deals for yourse",
-      "url": "https://www.theverge.com/gadgets/1060151/airpods-max-2-apple-pixel-watch-pc-amd-cpu-ram-deal-sale"
+      "title": "The Kindle Paperwhite is still on sale for an all-time low ahead of Christmas",
+      "summary": "With Christmas just days away, it’s getting harder to find gifts on sale that’ll actually arrive by Friday, December 25th. Thankfully, some of our favorite gadg",
+      "url": "https://www.theverge.com/gadgets/1060237/amazon-kindle-paperwhite-13th-gen-holiday-2026-deal-sale"
     }
   ]
 };
@@ -533,7 +533,7 @@ window.FALLBACK_GITHUB_REPOS = [
   {
     "name": "erkamyaman/sleepytoken",
     "lang": "Rust",
-    "stars": "2.4k",
+    "stars": "2.5k",
     "desc": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.",
     "url": "https://github.com/erkamyaman/sleepytoken"
   },
@@ -554,7 +554,7 @@ window.FALLBACK_GITHUB_REPOS = [
   {
     "name": "DominikScholz/walzer",
     "lang": "TypeScript",
-    "stars": "996",
+    "stars": "998",
     "desc": "The three.js of audio: write songs in a few lines of JavaScript in a live editor, then play them in any app with a small Rust/WASM engine. A",
     "url": "https://github.com/DominikScholz/walzer"
   },
@@ -566,18 +566,18 @@ window.FALLBACK_GITHUB_REPOS = [
     "url": "https://github.com/aporiafox/AI-Xue"
   },
   {
-    "name": "xuliang2024/lowb",
-    "lang": "TypeScript",
-    "stars": "877",
-    "desc": "AI 订阅卡网比价、自助小店行情与 API 中转站监控雷达（lowb.cc）：聚合 1,400+ 卡网/发卡站 39,500+ 商品报价，对比 ChatGPT Plus/Pro、Claude、Gemini、Grok、Cursor 有货最低价、90 天价格历史与 170+ API ",
-    "url": "https://github.com/xuliang2024/lowb"
+    "name": "getcheap-dev/get-cheap-ai",
+    "lang": "Astro",
+    "stars": "880",
+    "desc": "AI中转站推荐｜API中转站测评排行榜",
+    "url": "https://github.com/getcheap-dev/get-cheap-ai"
   },
   {
-    "name": "wzc520pyfm/open-intelligent-ui",
+    "name": "xuliang2024/lowb",
     "lang": "TypeScript",
-    "stars": "778",
-    "desc": "Intelligent Generative UI without a component catalog — the model builds pages on UI SDK and DESIGN.md.",
-    "url": "https://github.com/wzc520pyfm/open-intelligent-ui"
+    "stars": "879",
+    "desc": "AI 订阅卡网比价、自助小店行情与 API 中转站监控雷达（lowb.cc）：聚合 1,400+ 卡网/发卡站 39,500+ 商品报价，对比 ChatGPT Plus/Pro、Claude、Gemini、Grok、Cursor 有货最低价、90 天价格历史与 170+ API ",
+    "url": "https://github.com/xuliang2024/lowb"
   },
   {
     "name": "onuncapca1973/patchmind-free-api-for-blender",
@@ -587,10 +587,10 @@ window.FALLBACK_GITHUB_REPOS = [
     "url": "https://github.com/onuncapca1973/patchmind-free-api-for-blender"
   },
   {
-    "name": "getcheap-dev/get-cheap-ai",
-    "lang": "Astro",
-    "stars": "657",
-    "desc": "AI中转站推荐｜API中转站测评排行榜",
-    "url": "https://github.com/getcheap-dev/get-cheap-ai"
+    "name": "DicSeek/gemlatch",
+    "lang": "Rust",
+    "stars": "508",
+    "desc": "Save 80%-90% main-agent quota with Gemini Web — 0 tokens waiting, up to 8 parallel workers, official MCP, single Rust binary | 省80%-90%主力额度、",
+    "url": "https://github.com/DicSeek/gemlatch"
   }
 ];
