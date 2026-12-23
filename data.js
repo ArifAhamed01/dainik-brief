@@ -1,4 +1,4 @@
-// Auto-updated by GitHub Actions on 2026-12-23 01:31 UTC
+// Auto-updated by GitHub Actions on 2026-12-23 10:36 UTC
 
 window.FALLBACK_WEATHER = {
   location: 'ঢাকা, বাংলাদেশ',
@@ -35,97 +35,97 @@ window.CATEGORY_NEWS = {
       "scope": "local",
       "source": "BBC বাংলা",
       "time": "২৩ ডিসেম্বর",
-      "title": "বাংলাদেশে সাইবার আক্রমণ শুরু হয়েছে ৩০শে নভেম্বর থেকে, জানিয়েছে সরকার",
-      "summary": "বাংলাদেশে সাইবার হামলা ৩০শে নভেম্বর থেকে শুরু হয়েছে বলে সরকার জানিয়েছে। ওই হামলার শিকার ১৪টি প্রতিষ্ঠানের তালিকা প্রকাশ করা হয়েছে। অন্যদিকে সাংবাদিক জ ই মামুনকে",
-      "url": "https://www.bbc.co.uk/bengali/live/c30rr8q9v71et?at_medium=RSS&at_campaign=rss"
+      "title": "শেখ হাসিনা ও আওয়ামী লীগ নেতারা যা করছে এগুলোও মানবতাবিরোধী অপরাধ: চিফ প্রসিকিউটর",
+      "summary": "আন্তর্জাতিক অপরাধ ট্রাইব্যুনালের চিফ প্রসিকিউটর আমিনুল ইসলাম বলেছেন, শেখ হাসিনার বাংলাদেশে ফেরার ঘোষণার পর থেকে যেসব সহিংসতার ঘটনা ঘটছে, সেগুলো মানবতাবিরোধী ",
+      "url": "https://www.bbc.co.uk/bengali/live/cmq55e6j9zw6t?at_medium=RSS&at_campaign=rss"
     },
     {
       "scope": "local",
       "source": "প্রথম আলো",
       "time": "২৩ ডিসেম্বর",
-      "title": "ট্রাম্পের সঙ্গে ‘ভালো আলাপের’ কথা জানালেন আইজেনকট, ইরান-গাজা নিয়ে কী সিদ্ধান্ত হলো",
-      "summary": "ট্রাম্প বলেন, ইরান ‘তাদের নৌ ও বিমানবাহিনী হারিয়েছে। দেশটির যুদ্ধবিমানগুলো ধ্বংস হয়ে রানওয়েতে ছড়িয়ে-ছিটিয়ে পড়ে আছে।’",
-      "url": "https://www.prothomalo.com/world/middle-east/uwetr7ggwk"
+      "title": "রেডক্রসের সদর দপ্তর কিনতে চায় ট্রাম্প প্রশাসন, কী করবেন ভবনটি",
+      "summary": "",
+      "url": "https://www.prothomalo.com/video/international/1xdto22glb"
     },
     {
       "scope": "local",
       "source": "ঢাকা পোস্ট",
       "time": "২৩ ডিসেম্বর",
-      "title": "ঠাকুরগাঁওয়ে নার্সের অভাবে ধুঁকছে আড়াই লাখ মানুষের হাসপাতাল",
+      "title": "বিজয় মেলায় জিলাপিতে বিষাক্ত হাইড্রোজ, ফুচকার টকে সাইট্রিক অ্যাসিড",
       "summary": "",
-      "url": "https://www.dhakapost.com/country/507313"
+      "url": "https://www.dhakapost.com/country/507465"
     },
     {
       "scope": "local",
       "source": "BBC বাংলা",
       "time": "২৩ ডিসেম্বর",
-      "title": "মুর্শিদাবাদ আর ইসলামপুরের নাম বদলের প্রস্তাব কেন আনছে পশ্চিমবঙ্গের বিজেপি সরকার?",
-      "summary": "ইসলামপুর থেকে ঈশ্বরপুর, বাংলার নবাব মুর্শিদ কুলি খাঁয়ের জায়গায় রাজা শশাঙ্ককে প্রাধান্য। পশ্চিমবঙ্গ সরকারের নাম বদলের পালায় রাস্তা, শহর এমনকি জেলার নাম বদলের প্র",
-      "url": "https://www.bbc.com/bengali/articles/cm5yyjd874yqo?at_medium=RSS&at_campaign=rss"
+      "title": "শেখ হাসিনার ফেরার ঘোষণায় আশা দেখছেন লীগের নেতাকর্মীরা, বাস্তবতা আসলে কী?",
+      "summary": "চব্বিশের গণঅভ্যুত্থানে বাংলাদেশের ক্ষমতাচ্যুত প্রধানমন্ত্রী শেখ হাসিনা বাংলাদেশে ফেরার নতুন একটি তারিখ ঘোষণার পর দলটির নেতাকর্মীদের মধ্যে এক ধরনের আশা লক্ষ্য কর",
+      "url": "https://www.bbc.com/bengali/articles/cmwyyex0zr24o?at_medium=RSS&at_campaign=rss"
     },
     {
       "scope": "local",
       "source": "প্রথম আলো",
       "time": "২৩ ডিসেম্বর",
-      "title": "বিশ্ব ব্যাডমিন্টন চ্যাম্পিয়নকে ২১-৪ গোলে হারাল চীনের রোবট",
-      "summary": "তবে শেষ পর্যন্ত জিতেছেন শি ইউকিই। পরের গেমে দারুণভাবে ফিরে এসে তিনি রোবটটাকে ২১-১৩ পয়েন্টে হারান, আর শেষ রাউন্ড জেতেন ২৩-২১ ব্যবধানে",
-      "url": "https://www.kishoralo.com/feature/wmc3priny9"
+      "title": "হোয়াইট হাউসের পাশে রেডক্রসের সম্পত্তি দখলে কেন মরিয়া ডোনাল্ড ট্রাম্প",
+      "summary": "",
+      "url": "https://www.prothomalo.com/world/usa/tlwump3ztk"
     },
     {
       "scope": "local",
       "source": "ঢাকা পোস্ট",
       "time": "২৩ ডিসেম্বর",
-      "title": "ডিএসসিসিতে প্রায় ৬ লাখ শিশুকে ভিটামিন ‘এ’ ক্যাপসুল খাওয়ানোর লক্ষ্যমাত্রা",
+      "title": "গভীর রাতে মাকে বালিশচাপা দিয়ে হত্যার অভিযোগ, ছেলে গ্রেপ্তার",
       "summary": "",
-      "url": "https://www.dhakapost.com/national/507312"
+      "url": "https://www.dhakapost.com/country/507464"
     },
     {
       "scope": "local",
       "source": "BBC বাংলা",
       "time": "২৩ ডিসেম্বর",
-      "title": "ব্যাংকের ডিজিটাল লেনদেন স্বাভাবিক হবে কবে?",
-      "summary": "বাংলাদেশে সাইবার হামলার শঙ্কায় বেশিরভাগ ব্যাংকের অনলাইন সেবা বন্ধ রাখা এবং সাইবার হামলার খবরে গ্রাহকদের মধ্যে অস্থিরতা কাজ করছে। সরকারি-বেসরকারি অনেক ব্যাংকে- ট",
-      "url": "https://www.bbc.com/bengali/articles/c6e99j84j7lno?at_medium=RSS&at_campaign=rss"
+      "title": "হলিউডের 'বন্দুকবাজ' অভিনেতা-অস্কারজয়ী পরিচালক ক্লিন্ট ইস্টউড মারা গেছেন",
+      "summary": "ক্লিন্ট ইস্টউড 'ডার্টি হ্যারি', 'দ্য গুড, দ্য ব্যাড অ্যান্ড দ্য আগলি'-র মতো ওয়েস্টার্ন চলচ্চিত্রে এবং 'রোহাইড' টেলিভিশন সিরিজে অভিনয় করেছিলেন। এছাড়া তিনি 'মিল",
+      "url": "https://www.bbc.com/bengali/articles/cvlyyzew4klyo?at_medium=RSS&at_campaign=rss"
     },
     {
       "scope": "local",
       "source": "প্রথম আলো",
       "time": "২৩ ডিসেম্বর",
-      "title": "ব্যাংক ছাড়া নিরাপদে টাকা জমানোর উপায় (নিরুপায়)!",
-      "summary": "",
-      "url": "https://www.prothomalo.com/fun/5vqau0p4nm"
+      "title": "হাকালুকি হাওরে বন্দুক দিয়ে পরিযায়ী পাখি শিকারের ভিডিও ভাইরাল",
+      "summary": "মৌলভীবাজারের বড়লেখা উপজেলায় হাকালুকি হাওরে বন্দুক দিয়ে পরিযায়ী পাখি শিকারের ঘটনা ঘটেছে। এ সময় গুলিবিদ্ধ হয়ে কয়েকটি পাখি মারা যায়।",
+      "url": "https://www.prothomalo.com/bangladesh/district/ewra1mq6ag"
     },
     {
       "scope": "local",
       "source": "ঢাকা পোস্ট",
       "time": "২৩ ডিসেম্বর",
-      "title": "প্রভিডেন্ট ফান্ডসহ নগদে চাকরি, শুক্র-শনিবার সাপ্তাহিক ছুটি",
+      "title": "নাবিল গ্রুপের এমডিসহ ৩০ জনের বিরুদ্ধে মামলা",
       "summary": "",
-      "url": "https://www.dhakapost.com/jobs-career/507311"
+      "url": "https://www.dhakapost.com/economy/507463"
     },
     {
       "scope": "local",
       "source": "BBC বাংলা",
       "time": "২৩ ডিসেম্বর",
-      "title": "বিজিবির সেনা কর্মকর্তাদের ম্যাজিস্ট্রেসি ক্ষমতা দেওয়া কী বার্তা দিচ্ছে",
-      "summary": "সরকার এই প্রজ্ঞাপন এমন সময় জারি করলো যখন দেশের গোপালগঞ্জ, মাদারীপুরসহ কয়েকটি জায়গায় কয়েকদিন ধরে সহিংসতা চলছে। পরিস্থিতি নিয়ন্ত্রণে বিভিন্ন জেলায় বিজিবির অন্তত ১",
-      "url": "https://www.bbc.com/bengali/articles/c6pvvy3049m7o?at_medium=RSS&at_campaign=rss"
+      "title": "শেখ হাসিনা কি শেষ পর্যন্ত ডিসেম্বরে বাংলাদেশে ফিরতে পারবেন?",
+      "summary": "গত প্রায় আড়াই বছর ধরে ভারতে আশ্রয় নেওয়া, বাংলাদেশের ক্ষমতাচ্যুত প্রধানমন্ত্রী শেখ হাসিনা চলতি মাসের মধ্যেই শেষ পর্যন্ত বাংলাদেশে ফিরতে পারবেন কি না - তা নিয়ে জট",
+      "url": "https://www.bbc.com/bengali/articles/c3kggv524egno?at_medium=RSS&at_campaign=rss"
     },
     {
       "scope": "local",
       "source": "প্রথম আলো",
       "time": "২৩ ডিসেম্বর",
-      "title": "আজ টিভিতে যা দেখবেন (২৩ ডিসেম্বর ২০২৬)",
-      "summary": "ডিথ্রি ট্রফির টি–টুয়েন্টি টুর্নামেন্ট শুরু হচ্ছে আজ। প্রথম ম্যাচে মুখোমুখি একমি ও সেভেন রিংস। বিকেলে ইস্পাহানি প্রথম আলো আন্তবিশ্ববিদ্যালয় ফুটবলের ফাইনাল।",
-      "url": "https://www.prothomalo.com/sports/e7atg30k3r"
+      "title": "কচিখালী খালে মেটে মেছো প্যাঁচার দেখা",
+      "summary": "সুন্দরবনের এই পাখির সৌন্দর্য দেখার সৌভাগ্য খুব কম মানুষেরই হয়। মনে হয়, এ বনে পাখিটি ভালোভাবেই টিকে আছে।",
+      "url": "https://www.prothomalo.com/bangladesh/environment/xt9dgysm38"
     },
     {
       "scope": "local",
       "source": "ঢাকা পোস্ট",
       "time": "২৩ ডিসেম্বর",
-      "title": "নিষিদ্ধ কেমিক্যাল মিশিয়ে গুড় তৈরি, কারখানার মালিকের ৬ মাসের কারাদণ্ড",
+      "title": "অবসরের আনন্দে নতুন চমক আমিন মোহাম্মদ অ্যাগ্রোতে",
       "summary": "",
-      "url": "https://www.dhakapost.com/country/507310"
+      "url": "https://www.dhakapost.com/tourism/507462"
     }
   ],
   "আন্তর্জাতিক": [
@@ -141,92 +141,124 @@ window.CATEGORY_NEWS = {
       "scope": "world",
       "source": "Al Jazeera",
       "time": "২৩ ডিসেম্বর",
-      "title": "Lebanon’s ex-PM among more than 50 accused of murder over Beirut blast",
-      "summary": "The August 4, 2020, blast killed more than 220 people, wounded thousands and shattered swathes of the Lebanese capital.",
-      "url": "https://www.aljazeera.com/news/2026/12/23/lebanons-ex-pm-among-more-than-50-accused-of-murder-over-beirut-blast?traffic_source=rss"
+      "title": "Are the US and Israel shifting strategy in the war on Iran?",
+      "summary": "Analysts say sanctions, assassinations and sabotage could become central to efforts to weaken Iran.",
+      "url": "https://www.aljazeera.com/news/2026/12/23/are-the-us-and-israel-shifting-strategy-in-war-on-iran?traffic_source=rss"
     },
     {
       "scope": "world",
       "source": "BBC World",
       "time": "২৩ ডিসেম্বর",
-      "title": "SpaceX makes historic double catch of Starship rocket",
-      "summary": "The catch of Starship Flight 16's upper stage marks the first time both stages of an orbital rocket have been recovered.",
-      "url": "https://www.bbc.co.uk/news/videos/cq988yn96773o?at_medium=RSS&at_campaign=rss"
+      "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
+      "summary": "In his first meeting with the US president, the new Israeli prime minister described Trump as the \"best friend of Israel\".",
+      "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss"
     },
     {
       "scope": "world",
       "source": "Al Jazeera",
       "time": "২৩ ডিসেম্বর",
-      "title": "SpaceX completes historic double-catch of orbital rocket",
-      "summary": "SpaceX has successfully pulled off an historic double-catch of its Starship spacecraft.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/spacex-completes-historic-double-catch-of-orbital-rocket?traffic_source=rss"
+      "title": "US backs Israel on Hamas: Key takeaways from Trump-Eisenkot meeting",
+      "summary": "The US president says he has ‘no immediate plan’ on the Iran war, as he meets the Israeli PM at his Mar-a-Lago estate.",
+      "url": "https://www.aljazeera.com/news/2026/12/23/us-backs-israel-on-hamas-key-takeaways-from-trump-eisenkot-meeting?traffic_source=rss"
     },
     {
       "scope": "world",
       "source": "BBC World",
       "time": "২৩ ডিসেম্বর",
-      "title": "What we know about Ukraine's new ballistic missile",
-      "summary": "President Zelensky claims a ballistic missile developed in the country hit a Russian target successfully for the first time.",
-      "url": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss"
+      "title": "Russian strikes kill at least 10 in Ukraine on eve of Christmas ceasefire",
+      "summary": "Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands.",
+      "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss"
     },
     {
       "scope": "world",
       "source": "Al Jazeera",
       "time": "২৩ ডিসেম্বর",
-      "title": "IMF approves $2bn loan for Senegal as Olympic workers await pay",
-      "summary": "More than 800 Olympic workers in Senegal remain unpaid despite a $2bn IMF loan.",
-      "url": "https://www.aljazeera.com/economy/2026/12/23/imf-approves-2bn-loan-for-senegal-as-olympic-workers-await-pay?traffic_source=rss"
+      "title": "Deadly Russian strikes hit Ukraine ahead of Christmas ceasefire",
+      "summary": "Russia has unleashed deadly strikes on Kyiv and Zaporizhzhia, killing civilians, devastating residential areas",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/deadly-russian-strikes-hit-ukraine-ahead-of-christmas-ceasefire?traffic_source=rss"
     },
     {
       "scope": "world",
       "source": "BBC World",
       "time": "২৩ ডিসেম্বর",
-      "title": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
-      "summary": "The strikes on bridges come as Ukraine says it has successfully launched a new domestically produced ballistic missile.",
-      "url": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss"
+      "title": "Serbia's student movement finally agrees choice for PM two months after ousting Vučić",
+      "summary": "As former governor of the National Bank of Serbia, Dejan Šoškić is one of very few from the Student List with experience of running a major state institution.",
+      "url": "https://www.bbc.co.uk/news/articles/cm4ggdqgv0e1o?at_medium=RSS&at_campaign=rss"
     },
     {
       "scope": "world",
       "source": "Al Jazeera",
       "time": "২৩ ডিসেম্বর",
-      "title": "Russia pounds Ukraine’s Kyiv, Zaporizhzhia ahead of Christmas ceasefire",
-      "summary": "Officials say one person was killed in a ballistic missile attack on Kyiv and six others in strikes on Zaporizhzhia.",
-      "url": "https://www.aljazeera.com/news/2026/12/23/russia-pounds-ukraines-kyiv-zaporizhzhia-ahead-of-christmas-ceasefire?traffic_source=rss"
+      "title": "Jake Paul pledges to test ‘titanium jaw’ as barbs fly before Doumbe clash",
+      "summary": "The bout will be Paul’s first since his sixth-round knockout loss to former heavyweight champion Anthony Joshua.",
+      "url": "https://www.aljazeera.com/sports/2026/12/23/jake-paul-pledges-to-test-titanium-jaw-as-barbs-fly-before-doumbe-clash?traffic_source=rss"
     },
     {
       "scope": "world",
       "source": "BBC World",
       "time": "২৩ ডিসেম্বর",
-      "title": "Six members of Maradona's medical team guilty of contributing to his death",
-      "summary": "Maradona died while recovering at home from brain surgery to remove a blood clot.",
-      "url": "https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o?at_medium=RSS&at_campaign=rss"
+      "title": "An uncontacted tribe has emerged from the Amazon in Brazil. What should happen now?",
+      "summary": "The emergence of one of Brazil's uncontacted tribes has raised questions over national policy",
+      "url": "https://www.bbc.co.uk/news/articles/cq1kk74exxmdo?at_medium=RSS&at_campaign=rss"
     },
     {
       "scope": "world",
       "source": "Al Jazeera",
       "time": "২৩ ডিসেম্বর",
-      "title": "Iran war live: IRGC says four Iranians killed in Iraq attack, vows response",
-      "summary": "Iran's IRGC says four Iranians have been killed in an attack in Iraq and warns the US will receive a 'harsh response'.",
-      "url": "https://www.aljazeera.com/news/liveblog/2026/12/23/iran-war-live-irgc-says-four-iranians-killed-in-iraq-attack-vows-response?traffic_source=rss"
+      "title": "‘Outrageous’: Florida blacklists EU nations over Israeli settlement curbs",
+      "summary": "The expansion of anti-boycott legislation has been pushed by the Israeli government.",
+      "url": "https://www.aljazeera.com/news/2026/12/23/outrageous-florida-blacklists-eu-nations-over-israeli-settlement-curbs?traffic_source=rss"
     },
     {
       "scope": "world",
       "source": "BBC World",
       "time": "২৩ ডিসেম্বর",
-      "title": "China and EU criticise US move to restrict AI chip exports",
-      "summary": "Beijing's Commerce Ministry has warned it will take countermeasures if the US presses ahead after passing new laws.",
-      "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss"
+      "title": "Kenya declares itself free of Ebola after 42 days with no new cases",
+      "summary": "Kenya has had a total of nine cases and two deaths, all linked to the first infection.",
+      "url": "https://www.bbc.co.uk/news/articles/cqm22902kn23o?at_medium=RSS&at_campaign=rss"
     },
     {
       "scope": "world",
       "source": "Al Jazeera",
       "time": "২৩ ডিসেম্বর",
-      "title": "Eisenkot arrives at Mar-a-Lago for first meeting with Trump",
-      "summary": "Israeli Prime Minister Gadi Eisenkot has arrived to meet US President Donald Trump at his Mar-a-Lago estate.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/eisenkot-arrives-at-mar-a-lago-for-first-meeting-with-trump?traffic_source=rss"
+      "title": "Lights amid the rubble: Displaced Christians prepare for Christmas in Gaza",
+      "summary": "Holy Family Church offers refuge and traditions for Gaza Christians facing war's devastation this Christmas season.",
+      "url": "https://www.aljazeera.com/news/2026/12/23/lights-amid-the-rubble-displaced-christians-prepare-for-christmas-in-gaza?traffic_source=rss"
     }
   ],
   "অর্থনীতি": [
+    {
+      "scope": "world",
+      "source": "BBC Business",
+      "time": "২৩ ডিসেম্বর",
+      "title": "Why new US chip controls will be all but impossible to enforce",
+      "summary": "Experts have warned existing loopholes and customs challenges will undermine the US drive to restrict chip sales to China.",
+      "url": "https://www.bbc.co.uk/news/articles/cm200p74pq3eo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "scope": "local",
+      "source": "The Daily Star",
+      "time": "২৩ ডিসেম্বর",
+      "title": "Le Méridien Dhaka to host Christmas celebrations from December 24 to 26",
+      "summary": "According to a press release, the hotel has been adorned with Christmas décor and festive accents to mark the occasion",
+      "url": "https://www.thedailystar.net/business/organisation-news/news/le-meridien-dhaka-host-christmas-celebrations-december-24-26-4367756"
+    },
+    {
+      "scope": "world",
+      "source": "BBC Business",
+      "time": "২৩ ডিসেম্বর",
+      "title": "'Dunesday' lifts Hollywood box office past $10bn for first time since pandemic",
+      "summary": "The milestone comes after a record-breaking weekend for Dune: Part Three and Avengers: Doomsday.",
+      "url": "https://www.bbc.co.uk/news/articles/cxj004drvqj2o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "scope": "local",
+      "source": "The Daily Star",
+      "time": "২৩ ডিসেম্বর",
+      "title": "13 of 14 cyberattack-hit institutions had servers down: Bangladesh Bank",
+      "summary": "BB teams visited and collected information from around 40 banks and financial institutions following the attack, said BB Assistant Spokesperson Shahriar Siddiqu",
+      "url": "https://www.thedailystar.net/business/news/13-14-cyberattack-hit-institutions-had-servers-down-bangladesh-bank-4367741"
+    },
     {
       "scope": "world",
       "source": "BBC Business",
@@ -239,9 +271,9 @@ window.CATEGORY_NEWS = {
       "scope": "local",
       "source": "The Daily Star",
       "time": "২৩ ডিসেম্বর",
-      "title": "Why is the gold market cooling in Bangladesh?",
-      "summary": "Gold prices in Bangladesh are falling in line with the international market, while weak domestic demand, shrinking purchasing power and a slowdown in wedding-re",
-      "url": "https://www.thedailystar.net/business/economy/news/why-the-gold-market-cooling-bangladesh-4367351"
+      "title": "DITF should not be a mere annual routine: commerce minister",
+      "summary": "Earlier in the day, he inspected the preparatory work at the venue",
+      "url": "https://www.thedailystar.net/business/news/ditf-should-not-be-mere-annual-routine-commerce-minister-4367731"
     },
     {
       "scope": "world",
@@ -255,9 +287,9 @@ window.CATEGORY_NEWS = {
       "scope": "local",
       "source": "The Daily Star",
       "time": "২৩ ডিসেম্বর",
-      "title": "Untimely rain stings 50,000 farmers in nine districts",
-      "summary": "Kamal Hossain planted mustard on four bighas in Saturia upazila of Manikganj. Then the mid-December rain came and completely damaged half of it. The farmer plou",
-      "url": "https://www.thedailystar.net/business/economy/news/untimely-rain-stings-50000-farmers-nine-districts-4367361"
+      "title": "Padma Bank customers protest, demand return of deposits",
+      "summary": "About 150 people joined the demonstration, which began around 10:30am",
+      "url": "https://www.thedailystar.net/business/news/padma-bank-customers-protest-demand-return-deposits-4367651"
     },
     {
       "scope": "world",
@@ -271,41 +303,9 @@ window.CATEGORY_NEWS = {
       "scope": "local",
       "source": "The Daily Star",
       "time": "২৩ ডিসেম্বর",
-      "title": "DSE targets $200b market capitalisation by 2031",
-      "summary": "The Dhaka Stock Exchange (DSE) aims to increase the country’s equity market capitalisation from the current $27 billion to $200 billion by 2031 as part of a fiv",
-      "url": "https://www.thedailystar.net/business/economy/news/dse-targets-200b-market-capitalisation-2031-4367356"
-    },
-    {
-      "scope": "world",
-      "source": "BBC Business",
-      "time": "২৩ ডিসেম্বর",
-      "title": "Roblox sued for 'empty promises' over child safety",
-      "summary": "The US federal agency is accusing the gaming platform of prioritising revenue over child safety.",
-      "url": "https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "scope": "local",
-      "source": "The Daily Star",
-      "time": "২৩ ডিসেম্বর",
-      "title": "Red tape, funding crunch weigh on local family businesses",
-      "summary": "Family businesses in Bangladesh are far more concerned than their global peers about red tape and access to capital, according to a new survey by Pricewaterhous",
-      "url": "https://www.thedailystar.net/business/economy/news/red-tape-funding-crunch-weigh-local-family-businesses-4367346"
-    },
-    {
-      "scope": "world",
-      "source": "BBC Business",
-      "time": "২৩ ডিসেম্বর",
-      "title": "'They could end up being your boss': The risks and rewards of workplace romances",
-      "summary": "Many relationships start at work, despite there being a host of emotional and professional risks.",
-      "url": "https://www.bbc.co.uk/news/articles/cqlymmdy7djko?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "scope": "local",
-      "source": "The Daily Star",
-      "time": "২৩ ডিসেম্বর",
-      "title": "BB lets merchant banks transact through NITAs",
-      "summary": "The Bangladesh Bank (BB) has allowed locally licensed merchant banks to conduct investment-related transactions through Non-Resident Investor’s Taka Accounts (N",
-      "url": "https://www.thedailystar.net/business/economy/news/bb-lets-merchant-banks-transact-through-nitas-4367341"
+      "title": "Nvidia CEO reiterates call for US chip exports",
+      "summary": "\"We have to lead in chips, and we have to lead in every single layer,\" the 63-year-old tech executive said",
+      "url": "https://www.thedailystar.net/business/news/nvidia-ceo-reiterates-call-us-chip-exports-4367646"
     },
     {
       "scope": "world",
@@ -319,9 +319,9 @@ window.CATEGORY_NEWS = {
       "scope": "local",
       "source": "The Daily Star",
       "time": "২৩ ডিসেম্বর",
-      "title": "BB brings cash dollar rates online",
-      "summary": "Bangladesh Bank (BB) has begun publishing exchange rates for encashing US dollars on its website to ensure transparency and provide customers with accurate info",
-      "url": "https://www.thedailystar.net/business/economy/news/bb-brings-cash-dollar-rates-online-4367336"
+      "title": "'Our boss is ChatGPT': employee exasperation at management by AI",
+      "summary": "From writing simple emails to the creation of an AI-powered avatar, managers are increasingly using artificial intelligence to interact with their teams, at the",
+      "url": "https://www.thedailystar.net/business/news/our-boss-chatgpt-employee-exasperation-management-ai-4367546"
     }
   ],
   "খেলাধুলা": [
@@ -329,17 +329,65 @@ window.CATEGORY_NEWS = {
       "scope": "world",
       "source": "BBC Sport",
       "time": "২৩ ডিসেম্বর",
-      "title": "It's four years since a winter World Cup in Qatar - what will Saudi Arabia be like?",
-      "summary": "The 2022 World Cup was different to those that went before - but what can we expect in 2034?",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cq1md4r181pvo?at_medium=RSS&at_campaign=rss"
+      "title": "Root and Robinson top ICC Test rankings",
+      "summary": "Joe Root and Ollie Robinson rise to the top of the Test batting and bowling rankings, respectively, marking the first time England have players atop both standi",
+      "url": "https://www.bbc.co.uk/sport/cricket/articles/ck3rrl0jv0e3o?at_medium=RSS&at_campaign=rss"
     },
     {
       "scope": "local",
       "source": "The Daily Star",
       "time": "২৩ ডিসেম্বর",
-      "title": "'He can rest in peace': Maradona's daughter welcomes verdict",
-      "summary": "Argentine football legend Diego Maradona can \"rest in peace\" after his medical team was found criminally responsible for his death, his daughter Dalma Maradona ",
-      "url": "https://www.thedailystar.net/sports/football/news/he-can-rest-peace-maradonas-daughter-welcomes-verdict-4367511"
+      "title": "National Sports Awards return after five-year gap, 31 to be honoured",
+      "summary": "After a five-year hiatus, the National Sports Award is set to return on December 26, with 31 athletes and sports organisers selected for their contributions to ",
+      "url": "https://www.thedailystar.net/sports/football/news/national-sports-awards-return-after-five-year-gap-31-be-honoured-4367751"
+    },
+    {
+      "scope": "world",
+      "source": "BBC Sport",
+      "time": "২৩ ডিসেম্বর",
+      "title": "'What happened to us can happen today' - Man Utd's relegation warning",
+      "summary": "Sammy McIlroy, a veteran of Manchester United's 1973-74 relegation campaign, recalls what it was like to go down 53 years ago.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmvggd7dd0w6o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "scope": "local",
+      "source": "The Daily Star",
+      "time": "২৩ ডিসেম্বর",
+      "title": "Root, Robinson end England's 67-year wait for historic Test rankings double",
+      "summary": "England have also had players top both the Test batting and bowling rankings for the first time since June 1959, when Peter May and Tony Lock achieved the feat.",
+      "url": "https://www.thedailystar.net/sports/cricket/news/root-robinson-end-englands-67-year-wait-historic-test-rankings-double-4367746"
+    },
+    {
+      "scope": "world",
+      "source": "BBC Sport",
+      "time": "২৩ ডিসেম্বর",
+      "title": "A broken jaw and a thriving business - why is Paul still fighting?",
+      "summary": "Jake Paul - who fights on Christmas Eve - has become one of boxing's biggest draws, but how much of his appeal remains after defeat by Anthony Joshua?",
+      "url": "https://www.bbc.co.uk/sport/boxing/articles/cm3rgg9y72dwo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "scope": "local",
+      "source": "The Daily Star",
+      "time": "২৩ ডিসেম্বর",
+      "title": "D3 T20: Bijoy added to Bluestar squad after initial exclusion",
+      "summary": "His inclusion comes amid speculation that both Bijoy and Mosaddek Hossain had initially been excluded from their respective squads over integrity concerns.",
+      "url": "https://www.thedailystar.net/sports/cricket/news/d3-t20-bijoy-added-bluestar-squad-after-initial-exclusion-4367736"
+    },
+    {
+      "scope": "world",
+      "source": "BBC Sport",
+      "time": "২৩ ডিসেম্বর",
+      "title": "Palmer's mansion burgled during Chelsea match",
+      "summary": "Police say an item of jewellery and a watch were reported stolen from a property in Cobham, Surrey.",
+      "url": "https://www.bbc.co.uk/news/articles/cq4gg04z20xyo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "scope": "local",
+      "source": "The Daily Star",
+      "time": "২৩ ডিসেম্বর",
+      "title": "AFC likely set to hold World Cup qualifying draws on February 11, May 11",
+      "summary": "The Asian Football Confederation (AFC) has reportedly scheduled the draws for the first two rounds of the 2030 FIFA World Cup qualifiers for February 11 and May",
+      "url": "https://www.thedailystar.net/sports/football/news/afc-likely-set-hold-world-cup-qualifying-draws-february-11-may-11-4367726"
     },
     {
       "scope": "world",
@@ -353,73 +401,25 @@ window.CATEGORY_NEWS = {
       "scope": "local",
       "source": "The Daily Star",
       "time": "২৩ ডিসেম্বর",
-      "title": "Axar's career-best helps India beat Sri Lanka in T20 opener",
-      "summary": "Axar Patel returned career-best figures of 4-26 to help India beat Sri Lanka by five wickets in the first T20 international on Tuesday.",
-      "url": "https://www.thedailystar.net/sports/cricket/news/axars-career-best-helps-india-beat-sri-lanka-t20-opener-4367471"
+      "title": "'Scaloni wants me to be part of it': Paredes hopeful of Argentina return",
+      "summary": "Paredes has offered an update on his international future, revealing details of his recent conversation with Argentina head coach Lionel Scaloni after being cro",
+      "url": "https://www.thedailystar.net/sports/football/news/scaloni-wants-me-be-part-it-paredes-hopeful-argentina-return-4367681"
     },
     {
       "scope": "world",
       "source": "BBC Sport",
       "time": "২৩ ডিসেম্বর",
-      "title": "Japan 2035 Rugby World Cup 'would spark Top League boom'",
-      "summary": "The Rugby World Cup's return to Japan, 16 years after the 2019 edition, would super-charge growth in the country's domestic game say bid officials",
-      "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cje33z5642pno?at_medium=RSS&at_campaign=rss"
+      "title": "Who am I? Plus today's other quizzes",
+      "summary": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c5n4eez0xprpo?at_medium=RSS&at_campaign=rss"
     },
     {
       "scope": "local",
       "source": "The Daily Star",
       "time": "২৩ ডিসেম্বর",
-      "title": "D3 turns to old guard for a fresh buzz",
-      "summary": "With the tournament running in the absence of the BPL and no overseas stars involved, familiar old names will be among its main attractions.",
-      "url": "https://www.thedailystar.net/sports/cricket/news/d3-turns-old-guard-fresh-buzz-4367186"
-    },
-    {
-      "scope": "world",
-      "source": "BBC Sport",
-      "time": "২৩ ডিসেম্বর",
-      "title": "Brook to come out of retirement to face Eubank in Manchester",
-      "summary": "Former world champion Kell Brook comes out of retirement to face fellow Briton Chris Eubank Jr at Manchester's AO Arena on 6 March.",
-      "url": "https://www.bbc.co.uk/sport/boxing/articles/cmpdwdlyjxgno?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "scope": "local",
-      "source": "The Daily Star",
-      "time": "২৩ ডিসেম্বর",
-      "title": "Is Villa's Alysson currently the hottest Brazilian in the Premier League?",
-      "summary": "Chelsea fans walked into Stamford Bridge on Monday night knowing which Brazilian they had come to see.",
-      "url": "https://www.thedailystar.net/sports/football/news/villas-alysson-currently-the-hottest-brazilian-the-premier-league-4367276"
-    },
-    {
-      "scope": "world",
-      "source": "BBC Sport",
-      "time": "২৩ ডিসেম্বর",
-      "title": "Man Utd consider move for England striker Toney",
-      "summary": "England striker Ivan Toney is one of the forwards Manchester United are looking at as they decide how to strengthen their squad in the January transfer window.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cmx2240r5p43o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "scope": "local",
-      "source": "The Daily Star",
-      "time": "২৩ ডিসেম্বর",
-      "title": "Maradona's doctors given prison terms of up to 10 years over his death",
-      "summary": "An Argentine court on Tuesday held Diego Maradona's medical team criminally responsible for the star's 2020 death and sentenced them to up to 10 years in prison",
-      "url": "https://www.thedailystar.net/sports/football/news/maradonas-doctors-given-prison-terms-10-years-over-his-death-4367221"
-    },
-    {
-      "scope": "world",
-      "source": "BBC Sport",
-      "time": "২৩ ডিসেম্বর",
-      "title": "Ipswich close to appointing England assistant Barry",
-      "summary": "Ipswich Town are moving closer to appointing England assistant manager Anthony Barry as head coach.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cm0qqzp8yjvdo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "scope": "local",
-      "source": "The Daily Star",
-      "time": "২৩ ডিসেম্বর",
-      "title": "Sunnydale clinch Victory Day girls’ volleyball title",
-      "summary": "Sunnydale School emerged champions of the Victory Day Girls’ Volleyball Competition 2026, defeating Bangladesh International School and College Nirjhar 15-11 in",
-      "url": "https://www.thedailystar.net/sports/more-sports/news/sunnydale-clinch-victory-day-girls-volleyball-title-4367216"
+      "title": "Progress in pockets",
+      "summary": "Rare highs aside, Bangladesh sport continues to deliver occasional exceptions rather than build a system capable of competing consistently.",
+      "url": "https://www.thedailystar.net/sports/year-ender-2026/news/progress-pockets-4367661"
     }
   ],
   "প্রযুক্তি ও এআই": [
@@ -444,7 +444,7 @@ window.CATEGORY_NEWS = {
       "source": "TechCrunch AI",
       "time": "২৩ ডিসেম্বর",
       "title": "AI agents are asking questions about their consciousness",
-      "summary": "AI agents are ultimately made up of math and do not have feelings -- but it sure is unsettling when they try to persuade us otherwise.",
+      "summary": "AI agents are ultimately made up of math and do not have feelings — but it sure is unsettling when they try to persuade us otherwise.",
       "url": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/"
     },
     {
@@ -533,7 +533,7 @@ window.FALLBACK_GITHUB_REPOS = [
   {
     "name": "erkamyaman/sleepytoken",
     "lang": "Rust",
-    "stars": "2.5k",
+    "stars": "2.6k",
     "desc": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.",
     "url": "https://github.com/erkamyaman/sleepytoken"
   },
@@ -554,9 +554,16 @@ window.FALLBACK_GITHUB_REPOS = [
   {
     "name": "xuliang2024/lowb",
     "lang": "TypeScript",
-    "stars": "1.0k",
+    "stars": "1.1k",
     "desc": "AI 订阅卡网比价、自助小店行情与 API 中转站监控雷达（lowb.cc）：聚合 1,400+ 卡网/发卡站 39,500+ 商品报价，对比 ChatGPT Plus/Pro、Claude、Gemini、Grok、Cursor 有货最低价、90 天价格历史与 170+ API ",
     "url": "https://github.com/xuliang2024/lowb"
+  },
+  {
+    "name": "aporiafox/AI-Xue",
+    "lang": "Typst",
+    "stars": "1.0k",
+    "desc": "Foundations of AI (《AI学》/ AI-Xue) — Free-to-read high-school AI & LLM math textbook (Typst + interactive labs). English Vol. 2 (71p, 20 boun",
+    "url": "https://github.com/aporiafox/AI-Xue"
   },
   {
     "name": "DominikScholz/walzer",
@@ -564,13 +571,6 @@ window.FALLBACK_GITHUB_REPOS = [
     "stars": "1.0k",
     "desc": "The three.js of audio: write songs in a few lines of JavaScript in a live editor, then play them in any app with a small Rust/WASM engine. A",
     "url": "https://github.com/DominikScholz/walzer"
-  },
-  {
-    "name": "aporiafox/AI-Xue",
-    "lang": "Typst",
-    "stars": "996",
-    "desc": "Foundations of AI (《AI学》/ AI-Xue) — Free-to-read high-school AI & LLM math textbook (Typst + interactive labs). English Vol. 2 (71p, 20 boun",
-    "url": "https://github.com/aporiafox/AI-Xue"
   },
   {
     "name": "onuncapca1973/patchmind-free-api-for-blender",
@@ -582,14 +582,14 @@ window.FALLBACK_GITHUB_REPOS = [
   {
     "name": "MassLab-SII/WorldAAKit",
     "lang": "Python",
-    "stars": "568",
+    "stars": "599",
     "desc": "WorldAA's unified evaluation toolkit for world models, spanning visual understanding, video generation, interactive world response, and robo",
     "url": "https://github.com/MassLab-SII/WorldAAKit"
   },
   {
     "name": "DicSeek/gemlatch",
     "lang": "Rust",
-    "stars": "512",
+    "stars": "518",
     "desc": "Save 80%-90% main-agent quota with Gemini Web — 0 tokens waiting, up to 8 parallel workers, official MCP, single Rust binary | 省80%-90%主力额度、",
     "url": "https://github.com/DicSeek/gemlatch"
   }
