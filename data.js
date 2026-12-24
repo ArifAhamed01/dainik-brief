@@ -1,4 +1,4 @@
-// Auto-updated by GitHub Actions on 2026-12-23 19:12 UTC
+// Auto-updated by GitHub Actions on 2026-12-24 01:38 UTC
 
 window.FALLBACK_WEATHER = {
   location: 'ঢাকা, বাংলাদেশ',
@@ -43,17 +43,17 @@ window.CATEGORY_NEWS = {
       "scope": "local",
       "source": "প্রথম আলো",
       "time": "২৪ ডিসেম্বর",
-      "title": "কেয়ামতের দিনে যে সুরা সুপারিশ করবে: ঘুমের আগে সুরা মুলক",
-      "summary": "মা বিছানায় বসে নিচু গলায় কিছু পড়ছেন। শব্দগুলো আপনার পরিচিত, ছোটবেলা থেকেই প্রতি রাতে শুনে বড় হয়েছেন: ‘তাবারাকাল্লাজি বিইয়াদিহিল মুলক’।",
-      "url": "https://www.prothomalo.com/religion/islam/majrkhx8hh"
+      "title": "খেজুরের গুড় ও পদ্মার মাছ ছাড়াও আর কী কী পাওয়া যায় ঐতিহ্যবাহী বাঘার হাটে",
+      "summary": "",
+      "url": "https://www.prothomalo.com/video/bangladesh/9dc6h7fgxp"
     },
     {
       "scope": "local",
       "source": "ঢাকা পোস্ট",
       "time": "২৪ ডিসেম্বর",
-      "title": "দেশকে অস্থিতিশীলের ষড়যন্ত্রের প্রতিবাদে ভূরুঙ্গামারীতে যুবদলের বিক্ষোভ",
+      "title": "প্রিমিয়ার ব্যাংকে নতুন নিয়োগ বিজ্ঞপ্তি প্রকাশ",
       "summary": "",
-      "url": "https://www.dhakapost.com/country/507585"
+      "url": "https://www.dhakapost.com/jobs-career/507599"
     },
     {
       "scope": "local",
@@ -67,17 +67,17 @@ window.CATEGORY_NEWS = {
       "scope": "local",
       "source": "প্রথম আলো",
       "time": "২৪ ডিসেম্বর",
-      "title": "টি–টুয়েন্টির ‘লিওনেল মেসি’ এবার কী করেছেন",
-      "summary": "সব মিলিয়ে টি–টুয়েন্টি ক্রিকেটেও তাঁর ইকোনমি রেট ৬.০৯। ৬২৯ ম্যাচের দীর্ঘ ক্যারিয়ারে এই ধারাবাহিকতা অবিশ্বাস্য।",
-      "url": "https://www.prothomalo.com/sports/cricket/74ryd0k9ng"
+      "title": "আমার লোনটাও কি ডিলিট হবে?",
+      "summary": "",
+      "url": "https://www.prothomalo.com/fun/0iv3rtqzm4"
     },
     {
       "scope": "local",
       "source": "ঢাকা পোস্ট",
       "time": "২৪ ডিসেম্বর",
-      "title": "যাত্রাবাড়ী থানার বিপরীত পাশে পরপর তিনটি ককটেল বিস্ফোরণ",
+      "title": "সুরা সাফে মানুষের জন্য যে শিক্ষা রয়েছে",
       "summary": "",
-      "url": "https://www.dhakapost.com/national/507584"
+      "url": "https://www.dhakapost.com/religion/507598"
     },
     {
       "scope": "local",
@@ -91,17 +91,17 @@ window.CATEGORY_NEWS = {
       "scope": "local",
       "source": "প্রথম আলো",
       "time": "২৪ ডিসেম্বর",
-      "title": "বাংলা একাডেমির ডিজি মারুফ মল্লিক, নজরুল ইনস্টিটিউটের নির্বাহী পরিচালক কনক চাঁপা",
+      "title": "লাজ্জারো স্পালানজানি, নিজের শরীরকেই যিনি বানিয়েছিলেন পরীক্ষাগার",
       "summary": "",
-      "url": "https://www.prothomalo.com/bangladesh/rgbpcq9jqg"
+      "url": "https://www.bigganchinta.com/feature/zrnoccso38"
     },
     {
       "scope": "local",
       "source": "ঢাকা পোস্ট",
       "time": "২৪ ডিসেম্বর",
-      "title": "গাইবান্ধায় মহাসড়কের পর রেলপথ অবরোধ, ট্রেন আটকে আ.লীগের বিক্ষোভ",
+      "title": "শামীম ওসমানের শ্যালক ও ঘনিষ্ঠ বন্ধু গ্রেপ্তার",
       "summary": "",
-      "url": "https://www.dhakapost.com/country/507583"
+      "url": "https://www.dhakapost.com/country/507597"
     },
     {
       "scope": "local",
@@ -115,17 +115,17 @@ window.CATEGORY_NEWS = {
       "scope": "local",
       "source": "প্রথম আলো",
       "time": "২৪ ডিসেম্বর",
-      "title": "সিলেটের কদমতলী বাস টার্মিনালে দাঁড় করিয়ে রাখা দুটি বাসে আগুন",
-      "summary": "টার্মিনালের অন্ধকার ও নির্জন এক জায়গায় একটি বাসে হঠাৎ আগুন দেখা যায়। পরে এ বাস থেকে আরেক বাসে আগুন ছড়িয়ে পড়ে।",
-      "url": "https://www.prothomalo.com/bangladesh/district/s415m1990i"
+      "title": "‘অ্যাভেঞ্জার্স’, ‘ডুন ৩’–এর সঙ্গে নুহাশের সিনেমার টিজার, ঈদেই আসছে ‘মুভিং বাংলাদেশ’",
+      "summary": "পবিত্র ঈদুল ফিতরে মুক্তি পাবে নুহাশ হুমায়ুনের প্রথম সিনেমা ‘মুভিং বাংলাদেশ’। আজ সিনেমাটি ঈদে মুক্তির খবর জানান, ‘মুভিং বাংলাদেশ’–এর অন্যতম প্রযোজক তানিম নূর।",
+      "url": "https://www.prothomalo.com/entertainment/dhallywood/5dmn1u6vvo"
     },
     {
       "scope": "local",
       "source": "ঢাকা পোস্ট",
       "time": "২৪ ডিসেম্বর",
-      "title": "বাংলা একাডেমি ও বাংলাদেশ জাতীয় জাদুঘরে নতুন মহাপরিচালক",
+      "title": "শামীম ওসমানের ঘনিষ্ঠ বন্ধু চন্দন শীল গ্রেপ্তার",
       "summary": "",
-      "url": "https://www.dhakapost.com/national/507582"
+      "url": "https://www.dhakapost.com/country/507596"
     }
   ],
   "আন্তর্জাতিক": [
@@ -141,9 +141,73 @@ window.CATEGORY_NEWS = {
       "scope": "world",
       "source": "Al Jazeera",
       "time": "২৪ ডিসেম্বর",
-      "title": "World’s richest man Elon Musk increases his wealth by $203bn in 2026",
-      "summary": "The SpaceX CEO's net worth now stands at about $930bn as global wealth inequality continues to rise.",
-      "url": "https://www.aljazeera.com/news/2026/12/23/worlds-richest-man-elon-musk-increases-his-wealth-by-203bn-in-2026?traffic_source=rss"
+      "title": "US judge halts Trump administration’s bid to expel Somali refugees",
+      "summary": "Campaigners welcome stay order, describing the administration's bid to expel Somali refugees as a 'baseless attack'.",
+      "url": "https://www.aljazeera.com/news/2026/12/24/us-judge-halts-trump-administrations-bid-to-expel-somali-refugees?traffic_source=rss"
+    },
+    {
+      "scope": "world",
+      "source": "BBC World",
+      "time": "২৪ ডিসেম্বর",
+      "title": "US and China agree to extend trade truce by six months",
+      "summary": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
+      "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "scope": "world",
+      "source": "Al Jazeera",
+      "time": "২৪ ডিসেম্বর",
+      "title": "Catherine Pollard becomes first woman to lead UN on interim basis",
+      "summary": "The United Nations has appointed Catherine Pollard of Guyana as caretaker secretary-general.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/24-12-msv-catherine-pollard-first-woman-un-leader?traffic_source=rss"
+    },
+    {
+      "scope": "world",
+      "source": "BBC World",
+      "time": "২৪ ডিসেম্বর",
+      "title": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
+      "summary": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity.",
+      "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "scope": "world",
+      "source": "Al Jazeera",
+      "time": "২৪ ডিসেম্বর",
+      "title": "US and China extend trade truce by 6 months, Trump administration says",
+      "summary": "US Treasury Secretary Scott Bessent and US Trade Representative Jamieson Greer say pause will extend to July 10, 2027.",
+      "url": "https://www.aljazeera.com/economy/2026/12/24/us-and-china-extend-trade-truce-by-6-months-trump-administration-says?traffic_source=rss"
+    },
+    {
+      "scope": "world",
+      "source": "BBC World",
+      "time": "২৪ ডিসেম্বর",
+      "title": "Severe weather sweeps across US on busiest travel day before Christmas",
+      "summary": "Blizzard warnings are in place across large parts of the central US, with the threat of flash flooding and tornadoes in the south.",
+      "url": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "scope": "world",
+      "source": "Al Jazeera",
+      "time": "২৪ ডিসেম্বর",
+      "title": "Malaysia’s Anwar survives Barisan Nasional exit, but tough tests lie ahead",
+      "summary": "Anwar Ibrahim clings on to power after Barisan Nasional quits, but faces turbulent months and a tough election by 2028.",
+      "url": "https://www.aljazeera.com/news/2026/12/24/malaysias-anwar-survives-barisan-nasional-exit-but-tough-tests-lie-ahead?traffic_source=rss"
+    },
+    {
+      "scope": "world",
+      "source": "BBC World",
+      "time": "২৪ ডিসেম্বর",
+      "title": "'Mass urinal': Sydney councils are fed up with backpackers' rowdy Christmas beach parties",
+      "summary": "Tension over the alcohol-fuelled parties and the mountains of litter left behind has been building for years.",
+      "url": "https://www.bbc.co.uk/news/articles/cmx22ln4xq17o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "scope": "world",
+      "source": "Al Jazeera",
+      "time": "২৪ ডিসেম্বর",
+      "title": "Iran war live: Houthi drones target Riyadh; 4 tankers ablaze in Hormuz",
+      "summary": "Saudi-led coalition downs four Houthi drones launched at Riyadh as Iran says four oil tankers hit sea mines in Hormuz.",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/24/iran-war-live-houthi-drones-target-riyadh-four-tankers-ablaze-in-hormuz?traffic_source=rss"
     },
     {
       "scope": "world",
@@ -157,76 +221,28 @@ window.CATEGORY_NEWS = {
       "scope": "world",
       "source": "Al Jazeera",
       "time": "২৪ ডিসেম্বর",
-      "title": "US new home sales hit four-year low amid mortgage rate spike",
-      "summary": "There are regional disparities in US housing market as sales tumble in Northeast, West and South but rise in Midwest.",
-      "url": "https://www.aljazeera.com/economy/2026/12/23/us-new-home-sales-hit-four-year-low-amid-mortgage-rate-spike?traffic_source=rss"
-    },
-    {
-      "scope": "world",
-      "source": "BBC World",
-      "time": "২৪ ডিসেম্বর",
-      "title": "Hezbollah supporters disrupt Beirut airport access as protests intensify",
-      "summary": "Protesters in Beirut block roads, disrupting access to the city's airport, as demonstrations against the disarmament of Hezbollah intensify.",
-      "url": "https://www.bbc.co.uk/news/articles/cme33zrnk2ero?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "scope": "world",
-      "source": "Al Jazeera",
-      "time": "২৪ ডিসেম্বর",
-      "title": "IBU ban on Russian athletes remains in place after CAS ruling",
-      "summary": "Russian biathlon federation fails in Court of Arbitration for Sport challenge over ban during war on Ukraine.",
-      "url": "https://www.aljazeera.com/sports/2026/12/23/ibu-ban-on-russian-athletes-remains-in-place-after-cas-ruling?traffic_source=rss"
-    },
-    {
-      "scope": "world",
-      "source": "BBC World",
-      "time": "২৪ ডিসেম্বর",
-      "title": "Anthropic's internal AI agents could cheat safety controls, report says",
-      "summary": "Independent researchers say the vulnerability is theoretical - but if acted on could increase potential future \"catastrophic\" AI risks.",
-      "url": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "scope": "world",
-      "source": "Al Jazeera",
-      "time": "২৪ ডিসেম্বর",
-      "title": "Did Anglo American bosses hide the cause of Chile’s toxic river spill?",
-      "summary": "Two managers face a criminal complaint after a spill seeped into a river supplying water to 500,00 people in Santiago.",
-      "url": "https://www.aljazeera.com/news/2026/12/23/did-anglo-american-bosses-hide-the-cause-of-chiles-toxic-river-spill?traffic_source=rss"
-    },
-    {
-      "scope": "world",
-      "source": "BBC World",
-      "time": "২৪ ডিসেম্বর",
-      "title": "Serbia's student movement finally agrees choice for PM two months after ousting Vučić",
-      "summary": "As former governor of the National Bank of Serbia, Dejan Šoškić is one of very few from the Student List with experience of running a major state institution.",
-      "url": "https://www.bbc.co.uk/news/articles/cm4ggdqgv0e1o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "scope": "world",
-      "source": "Al Jazeera",
-      "time": "২৪ ডিসেম্বর",
-      "title": "Argentina approves tax breaks to attract AI data centre investment",
-      "summary": "Milei seeks to boost the economy ahead of next year's elections, but critics warn of risks to water and energy supplies.",
-      "url": "https://www.aljazeera.com/economy/2026/12/23/argentina-approves-tax-breaks-to-attract-ai-data-centre-investment?traffic_source=rss"
-    },
-    {
-      "scope": "world",
-      "source": "BBC World",
-      "time": "২৪ ডিসেম্বর",
-      "title": "Finland says unmanned object shot down after crossing eastern border with Russia",
-      "summary": "Officials said the object was likely an unmanned aircraft or missile, but refused to say on whether it had been fired from Russia.",
-      "url": "https://www.bbc.co.uk/news/articles/cw200m0pekdro?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "scope": "world",
-      "source": "Al Jazeera",
-      "time": "২৪ ডিসেম্বর",
-      "title": "Is NATO still fit for purpose? Military chief on a changing threat",
-      "summary": "NATO's military chief says the alliance is investing in filling gaps as the US scales down its commitments.",
-      "url": "https://www.aljazeera.com/video/talk-to-al-jazeera/2026/12/23/is-nato-still-fit-for-purpose-military-chief-on-a-changing-threat?traffic_source=rss"
+      "title": "Myanmar to pause offensives over Christmas as air strikes continue",
+      "summary": "President Min Aung Hlaing says offensives will stop from December 24 to 26. The opposition calls the move untrustworthy.",
+      "url": "https://www.aljazeera.com/news/2026/12/23/myanmar-to-pause-offensives-over-christmas-as-air-strikes-continue?traffic_source=rss"
     }
   ],
   "অর্থনীতি": [
+    {
+      "scope": "world",
+      "source": "BBC Business",
+      "time": "২৪ ডিসেম্বর",
+      "title": "US and China agree to extend trade truce by six months",
+      "summary": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
+      "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "scope": "local",
+      "source": "The Daily Star",
+      "time": "২৪ ডিসেম্বর",
+      "title": "Midland Bank holds annual AML, CFT conference",
+      "summary": "Midland Bank PLC held its annual anti-money laundering (AML) and combating the financing of terrorism (CFT) conference on December 19 in Dhaka, focusing on regu",
+      "url": "https://www.thedailystar.net/business/organisation-news/news/midland-bank-holds-annual-aml-cft-conference-4368276"
+    },
     {
       "scope": "world",
       "source": "BBC Business",
@@ -239,9 +255,9 @@ window.CATEGORY_NEWS = {
       "scope": "local",
       "source": "The Daily Star",
       "time": "২৪ ডিসেম্বর",
-      "title": "Shimanto Bank holds annual risk conference",
-      "summary": "Shimanto Bank PLC recently organised its Annual Risk Conference 2026 at its head office, bringing together senior management and officials to discuss risk manag",
-      "url": "https://www.thedailystar.net/business/economy/news/shimanto-bank-holds-annual-risk-conference-4368206"
+      "title": "Modhumoti Bank disburses Tk 20cr in agri loans to Tangail farmers",
+      "summary": "Modhumoti Bank PLC has disbursed Tk 20 crore in agricultural loans among marginal farmers in Tangail to support agricultural activities and encourage investment",
+      "url": "https://www.thedailystar.net/business/organisation-news/news/modhumoti-bank-disburses-tk-20cr-agri-loans-tangail-farmers-4368266"
     },
     {
       "scope": "world",
@@ -255,9 +271,9 @@ window.CATEGORY_NEWS = {
       "scope": "local",
       "source": "The Daily Star",
       "time": "২৪ ডিসেম্বর",
-      "title": "Govt to import 1 lakh tonnes of diesel from India",
-      "summary": "The government yesterday approved the import of one lakh tonnes of diesel from India’s state-owned Numaligarh Refinery for January-June next year at an estimate",
-      "url": "https://www.thedailystar.net/business/economy/news/govt-import-1-lakh-tonnes-diesel-india-4368196"
+      "title": "Prime Bank signs deal with Ambala Foundation for digital collection services",
+      "summary": "Prime Bank PLC has signed an agreement with Ambala Foundation to provide customised digital collection and payment solutions aimed at streamlining the foundatio",
+      "url": "https://www.thedailystar.net/business/organisation-news/news/prime-bank-signs-deal-ambala-foundation-digital-collection-services-4368251"
     },
     {
       "scope": "world",
@@ -271,9 +287,9 @@ window.CATEGORY_NEWS = {
       "scope": "local",
       "source": "The Daily Star",
       "time": "২৪ ডিসেম্বর",
-      "title": "Dhaka int’l trade fair should not be a mere annual routine",
-      "summary": "Commerce Minister Khandakar Abdul Muktadir yesterday urged organisers of the 31st Dhaka International Trade Fair (DITF) not to treat the annual event as a mere ",
-      "url": "https://www.thedailystar.net/business/economy/news/dhaka-intl-trade-fair-should-not-be-mere-annual-routine-4368186"
+      "title": "38 more garment factories get RSC safety recognition",
+      "summary": "Thirty-eight garment factories yesterday received formal recognition from the RMG Sustainability Council (RSC), a factory safety monitoring body, for ensuring m",
+      "url": "https://www.thedailystar.net/business/economy/news/38-more-garment-factories-get-rsc-safety-recognition-4368241"
     },
     {
       "scope": "world",
@@ -287,9 +303,9 @@ window.CATEGORY_NEWS = {
       "scope": "local",
       "source": "The Daily Star",
       "time": "২৪ ডিসেম্বর",
-      "title": "PRAN begins Bangladesh’s first commercial egg exports",
-      "summary": "PRAN Group yesterday began Bangladesh’s first commercial export of table eggs, or eggs meant for human consumption, shipping an initial consignment of 3.10 lakh",
-      "url": "https://www.thedailystar.net/business/economy/news/pran-begins-bangladeshs-first-commercial-egg-exports-4368181"
+      "title": "S&P downgrades Nvidia credit rating over Huang scandal",
+      "summary": "Credit rating agency S&P Global downgraded US chip giant Nvidia by one notch to “AA-” on Tuesday, citing governance failures at the company revealed by CEO Jens",
+      "url": "https://www.thedailystar.net/business/global-economy/news/sp-downgrades-nvidia-credit-rating-over-huang-scandal-4368231"
     },
     {
       "scope": "world",
@@ -303,28 +319,60 @@ window.CATEGORY_NEWS = {
       "scope": "local",
       "source": "The Daily Star",
       "time": "২৪ ডিসেম্বর",
-      "title": "Dhaka chamber calls for better business climate as FDI drops",
-      "summary": "Dhaka Chamber of Commerce and Industry (DCCI) President Taskeen Ahmed has expressed concern over the decline in foreign investment,warning that it poses a major",
-      "url": "https://www.thedailystar.net/business/economy/news/dhaka-chamber-calls-better-business-climate-fdi-drops-4368176"
-    },
+      "title": "Nvidia CEO reiterates call for US chip exports",
+      "summary": "Nvidia chief Jensen Huang has once again argued that American chips should dominate the global market in an interview posted online Tuesday, just one day after ",
+      "url": "https://www.thedailystar.net/business/global-economy/news/nvidia-ceo-reiterates-call-us-chip-exports-4368221"
+    }
+  ],
+  "খেলাধুলা": [
     {
       "scope": "world",
-      "source": "BBC Business",
+      "source": "BBC Sport",
       "time": "২৪ ডিসেম্বর",
-      "title": "Why TV prices are beating inflation",
-      "summary": "When most things are getting more expensive, televisions have become better value. Why is that?",
-      "url": "https://www.bbc.co.uk/news/articles/cw0740mk59ydo?at_medium=RSS&at_campaign=rss"
+      "title": "Van Gerwen through but seeds tumble at Ally Pally",
+      "summary": "Three-time winner Michael van Gerwen produces a clinical display to move into the PDC World Championship last 32, but there are also major upsets.",
+      "url": "https://www.bbc.co.uk/sport/darts/articles/c6wyyevvn0weo?at_medium=RSS&at_campaign=rss"
     },
     {
       "scope": "local",
       "source": "The Daily Star",
       "time": "২৪ ডিসেম্বর",
-      "title": "Writing coal’s obituary? Asia’s three biggest users say not so fast",
-      "summary": "Forecasts of peak coal demand keep missing the mark. The resilience of a fuel blamed for disproportionately fuelling climate change proves that energy security ",
-      "url": "https://www.thedailystar.net/business/global-economy/news/writing-coals-obituary-asias-three-biggest-users-say-not-so-fast-4368171"
-    }
-  ],
-  "খেলাধুলা": [
+      "title": "Carse reprimanded over nightclub incident but avoids England ban",
+      "summary": "The ECB said it considered the matter closed and confirmed Carse would remain with England's Test and one-day international squads for the rest of the South Afr",
+      "url": "https://www.thedailystar.net/sports/cricket/news/carse-reprimanded-over-nightclub-incident-avoids-england-ban-4368311"
+    },
+    {
+      "scope": "world",
+      "source": "BBC Sport",
+      "time": "২৪ ডিসেম্বর",
+      "title": "West Brom 'great escape' hero Hoult dies aged 54",
+      "summary": "West Bromwich Albion confirm that former goalkeeper Russell Hoult - who starred in their 'great escape' season - has died at the age of 54.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cwm22zzy3yj8o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "scope": "local",
+      "source": "The Daily Star",
+      "time": "২৪ ডিসেম্বর",
+      "title": "Robinson says rise to top of Test bowling ranking is surreal",
+      "summary": "His recall after a more than two year absence against New Zealand at Lord's in June came in dramatic fashion, bowling a first-over triple-wicket maiden, but he ",
+      "url": "https://www.thedailystar.net/sports/cricket/news/robinson-says-rise-top-test-bowling-ranking-surreal-4368306"
+    },
+    {
+      "scope": "world",
+      "source": "BBC Sport",
+      "time": "২৪ ডিসেম্বর",
+      "title": "Woods to use career money exemption to play on 2027 Tour",
+      "summary": "Tiger Woods choses to activate his top-25 career money list exemption to compete on the 2027 PGA Tour before the deadline on Wednesday.",
+      "url": "https://www.bbc.co.uk/sport/golf/articles/c5n442ze87xdo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "scope": "local",
+      "source": "The Daily Star",
+      "time": "২৪ ডিসেম্বর",
+      "title": "Ronaldo strikes as Al Nassr win Saudi Super Cup",
+      "summary": "The former Real Madrid and Manchester United forward is now eight short of reaching 1,000 career goals.",
+      "url": "https://www.thedailystar.net/sports/football/news/ronaldo-strikes-al-nassr-win-saudi-super-cup-4368281"
+    },
     {
       "scope": "world",
       "source": "BBC Sport",
@@ -361,9 +409,9 @@ window.CATEGORY_NEWS = {
       "scope": "world",
       "source": "BBC Sport",
       "time": "২৪ ডিসেম্বর",
-      "title": "Arsenal must 'minimise risk' to Saka - Arteta",
-      "summary": "Mikel Arteta says Arsenal have to \"minimise every risk\" as Bukayo Saka gets closer to a return to first team action.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cmvgglgjeln3o?at_medium=RSS&at_campaign=rss"
+      "title": "Only eight to go... Ronaldo nears historic landmark with cup final goal",
+      "summary": "Cristiano Ronaldo scores his 992nd goal to close in on 1,000 competitive goals as Al-Nassr beat Al-Ahli 3–1 in the final of the Saudi Super Cup.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cwdrrdlv1z56o?at_medium=RSS&at_campaign=rss"
     },
     {
       "scope": "local",
@@ -372,54 +420,6 @@ window.CATEGORY_NEWS = {
       "title": "D3 begins with crowds, but will they return?",
       "summary": "The inaugural edition of the Bangladesh Cricket Board’s (BCB) D3 Trophy T20 tournament got off to a lively start at the Sher-e-Bangla National Cricket Stadium i",
       "url": "https://www.thedailystar.net/sports/cricket/news/d3-begins-crowds-will-they-return-4367991"
-    },
-    {
-      "scope": "world",
-      "source": "BBC Sport",
-      "time": "২৪ ডিসেম্বর",
-      "title": "Firefighter & guide-dog raiser Soutar battles through",
-      "summary": "Scotland's Alan Soutar wins a gruelling five-set match against Australia's Raymond Smith to reach the PDC World Championship third round.",
-      "url": "https://www.bbc.co.uk/sport/darts/articles/c6wyyevvn0weo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "scope": "local",
-      "source": "The Daily Star",
-      "time": "২৪ ডিসেম্বর",
-      "title": "Remembering Ronaldo Nazario's historic 1997 Ballon d'Or triumph",
-      "summary": "Twenty-nine years ago today, on December 23, 1997, Ronaldo Luis Nazario de Lima, arguably the best striker of all time, was awarded the Ballon d'Or, becoming th",
-      "url": "https://www.thedailystar.net/sports/football/news/remembering-ronaldo-nazarios-historic-1997-ballon-dor-triumph-4367951"
-    },
-    {
-      "scope": "world",
-      "source": "BBC Sport",
-      "time": "২৪ ডিসেম্বর",
-      "title": "Ex-midfielder Barton in prison for Christmas as bail refused",
-      "summary": "The 44-year-old is due to stand trial next year accused of causing grievous bodily harm with intent.",
-      "url": "https://www.bbc.co.uk/news/articles/cmn88je29wv5o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "scope": "local",
-      "source": "The Daily Star",
-      "time": "২৪ ডিসেম্বর",
-      "title": "Women's Football League deferred, but not everyone’s happy",
-      "summary": "Bangladesh Football Federation (BFF) on Wednesday pushed back the start of the Women’s Football League by five days, easing some clubs’ frustration over the lac",
-      "url": "https://www.thedailystar.net/sports/football/news/start-womens-football-league-deferred-five-days-4367876"
-    },
-    {
-      "scope": "world",
-      "source": "BBC Sport",
-      "time": "২৪ ডিসেম্বর",
-      "title": "Robinson ranked world's best bowler - two years after nearly retiring",
-      "summary": "Seam bowler was dropped by England in 2024, lost his central contract and considered a dramatic career change.",
-      "url": "https://www.bbc.co.uk/sport/cricket/articles/ck3rrl0jv0e3o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "scope": "local",
-      "source": "The Daily Star",
-      "time": "২৪ ডিসেম্বর",
-      "title": "National Sports Awards return after five-year gap, 31 to be honoured",
-      "summary": "After a five-year hiatus, the National Sports Award is set to return on December 26, with 31 athletes and sports organisers selected for their contributions to ",
-      "url": "https://www.thedailystar.net/sports/football/news/national-sports-awards-return-after-five-year-gap-31-be-honoured-4367751"
     }
   ],
   "প্রযুক্তি ও এআই": [
@@ -427,17 +427,33 @@ window.CATEGORY_NEWS = {
       "scope": "world",
       "source": "TechCrunch AI",
       "time": "২৪ ডিসেম্বর",
+      "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+      "summary": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
+      "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/"
+    },
+    {
+      "scope": "world",
+      "source": "The Verge",
+      "time": "২৪ ডিসেম্বর",
+      "title": "SpaceX says it deliberately slowed Starlink in Ukraine ‘to prevent misuse’",
+      "summary": "Without providing answers about whether it was Elon Musk, who tweeted that \"Truth is the first casualty in war,\" or Donald Trump who made the call to change how",
+      "url": "https://www.theverge.com/news/1062395/spacex-starlink-ukraine-slowdown"
+    },
+    {
+      "scope": "world",
+      "source": "TechCrunch AI",
+      "time": "২৪ ডিসেম্বর",
       "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
-      "summary": "Anthropic, the first publicly-traded AI company is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new",
+      "summary": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two ne",
       "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/"
     },
     {
       "scope": "world",
       "source": "The Verge",
       "time": "২৪ ডিসেম্বর",
-      "title": "The Kobo Libra Colour is a great Kindle alternative that’s $30 off today",
-      "summary": "Whether you’re looking for something to keep you entertained on a long flight or you’re resolved to read more in the new year, the Kobo Libra Colour is one of t",
-      "url": "https://www.theverge.com/gadgets/1062176/kobo-libra-colour-e-reader-holiday-2026-deal-sale"
+      "title": "Tesla delivers first steering-wheel-less Cybercab to private buyer",
+      "summary": "A Tesla Cybercab drove itself to real estate agent Matt Holm's home in Austin, Texas today, in what the company is calling the first delivery of a fully driverl",
+      "url": "https://www.theverge.com/transportation/1062349/tesla-first-autonomous-cybercab-private-delivery-austin-mkbhd-bet"
     },
     {
       "scope": "world",
@@ -451,9 +467,9 @@ window.CATEGORY_NEWS = {
       "scope": "world",
       "source": "The Verge",
       "time": "২৪ ডিসেম্বর",
-      "title": "Samsung’s new stove will watch your pot so it doesn’t boil over",
-      "summary": "Ahead of CES 2027 getting underway in about two weeks, Samsung has teased some of the announcements it plans to make at the show. In addition to a teaser for th",
-      "url": "https://www.theverge.com/tech/1062091/samsung-induction-cooktop-ces-boiling-alert-sensor-vibration"
+      "title": "The Kobo Libra Colour is a great Kindle alternative that’s $30 off today",
+      "summary": "Whether you’re looking for something to keep you entertained on a long flight or you’re resolved to read more in the new year, the Kobo Libra Colour is one of t",
+      "url": "https://www.theverge.com/gadgets/1062176/kobo-libra-colour-e-reader-holiday-2026-deal-sale"
     },
     {
       "scope": "world",
@@ -467,9 +483,9 @@ window.CATEGORY_NEWS = {
       "scope": "world",
       "source": "The Verge",
       "time": "২৪ ডিসেম্বর",
-      "title": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
-      "summary": "Anthropic's internal AI models have lied, cheated, and circumvented safeguards - and they could get better at doing it without getting caught. That's according ",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards"
+      "title": "Samsung’s new stove will watch your pot so it doesn’t boil over",
+      "summary": "Ahead of CES 2027 getting underway in about two weeks, Samsung has teased some of the announcements it plans to make at the show. In addition to a teaser for th",
+      "url": "https://www.theverge.com/tech/1062091/samsung-induction-cooktop-ces-boiling-alert-sensor-vibration"
     },
     {
       "scope": "world",
@@ -483,9 +499,9 @@ window.CATEGORY_NEWS = {
       "scope": "world",
       "source": "The Verge",
       "time": "২৪ ডিসেম্বর",
-      "title": "2026, shipped",
-      "summary": "I have to admit, I’m a sucker for a good year-end wrap. I have a soft spot for reflection and nostalgia, and it will come as a surprise to absolutely no one tha",
-      "url": "https://www.theverge.com/verge-product-updates/1060629/2026-shipped"
+      "title": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
+      "summary": "Anthropic's internal AI models have lied, cheated, and circumvented safeguards - and they could get better at doing it without getting caught. That's according ",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards"
     },
     {
       "scope": "world",
@@ -499,25 +515,9 @@ window.CATEGORY_NEWS = {
       "scope": "world",
       "source": "The Verge",
       "time": "২৪ ডিসেম্বর",
-      "title": "Pikmin 4 is one of Nintendo’s best Switch games, and it’s $20 off",
-      "summary": "Nintendo franchises like Zelda, Mario, Donkey Kong, and Metroid get plenty of well-deserved praise, but they’re not the only ones worth checking out. To this da",
-      "url": "https://www.theverge.com/gadgets/1061429/pikmin-4-nintendo-switch-2-airpods-pro-3-deal-sale"
-    },
-    {
-      "scope": "world",
-      "source": "TechCrunch AI",
-      "time": "২৪ ডিসেম্বর",
-      "title": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
-      "summary": "Meta's vision for the future of social networking involves your AI agent making connections with those of your friends and family.",
-      "url": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/"
-    },
-    {
-      "scope": "world",
-      "source": "The Verge",
-      "time": "২৪ ডিসেম্বর",
-      "title": "Claude is refusing to do a ton of math now",
-      "summary": "On Monday, Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6, two of the most intelligent and capable AI models it has ever made publicly available. So c",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now"
+      "title": "2026, shipped",
+      "summary": "I have to admit, I’m a sucker for a good year-end wrap. I have a soft spot for reflection and nostalgia, and it will come as a surprise to absolutely no one tha",
+      "url": "https://www.theverge.com/verge-product-updates/1060629/2026-shipped"
     }
   ]
 };
@@ -582,14 +582,14 @@ window.FALLBACK_GITHUB_REPOS = [
   {
     "name": "MassLab-SII/WorldAAKit",
     "lang": "Python",
-    "stars": "624",
+    "stars": "640",
     "desc": "WorldAA's unified evaluation toolkit for world models, spanning visual understanding, video generation, interactive world response, and robo",
     "url": "https://github.com/MassLab-SII/WorldAAKit"
   },
   {
     "name": "DicSeek/gemlatch",
     "lang": "Rust",
-    "stars": "520",
+    "stars": "521",
     "desc": "Save 80%-90% main-agent quota with Gemini Web — 0 tokens waiting, up to 8 parallel workers, official MCP, single Rust binary | 省80%-90%主力额度、",
     "url": "https://github.com/DicSeek/gemlatch"
   }
