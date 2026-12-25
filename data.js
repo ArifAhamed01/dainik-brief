@@ -1,4 +1,4 @@
-// Auto-updated by GitHub Actions on 2026-12-24 19:03 UTC
+// Auto-updated by GitHub Actions on 2026-12-25 01:30 UTC
 
 window.FALLBACK_WEATHER = {
   location: 'ঢাকা, বাংলাদেশ',
@@ -43,17 +43,17 @@ window.CATEGORY_NEWS = {
       "scope": "local",
       "source": "প্রথম আলো",
       "time": "২৫ ডিসেম্বর",
-      "title": "থার্ড টার্মিনালে প্রথম সোনা উদ্ধার, প্রথম চালানেই ১৬ কেজির বেশি",
-      "summary": "জুলাই থেকে নভেম্বর পর্যন্ত পাঁচ মাসে ঢাকার হজরত শাহজালাল আন্তর্জাতিক বিমানবন্দরে ৭৬ কেজি ৫০৫ দশমিক ৩ গ্রাম (প্রায় ৭৬ দশমিক ৫ কেজি) স্বর্ণ আটক করা হয়েছে",
-      "url": "https://www.prothomalo.com/bangladesh/thaquw4vho"
+      "title": "ব্যাংকে তোমার টাকা কেউ সরিয়ে নিচ্ছে না তো?",
+      "summary": "এমন পরিস্থিতি এখন আর কল্পনার বিষয় নয়। সম্প্রতি বাংলাদেশের বেশ কয়েকটি ব্যাংক সাইবার হামলার শিকার হয়েছে। কোনো কোনো ব্যাংকের সার্ভার অচল হয়ে পড়েছে, বন্ধ বা সীমিত হ",
+      "url": "https://www.kishoralo.com/feature/kgq52if9x7"
     },
     {
       "scope": "local",
       "source": "ঢাকা পোস্ট",
       "time": "২৫ ডিসেম্বর",
-      "title": "সোনারগাঁয়ে আজ বিদ্যুৎ সরবরাহ বন্ধ থাকবে ৪ ঘণ্টা",
+      "title": "বড়দিনে বিনা মূল্যে খাবার বিতরণ করবে অক্সফোর্ডের কেন্দ্রীয় মসজিদ",
       "summary": "",
-      "url": "https://www.dhakapost.com/country/507837"
+      "url": "https://www.dhakapost.com/religion/507855"
     },
     {
       "scope": "local",
@@ -67,17 +67,17 @@ window.CATEGORY_NEWS = {
       "scope": "local",
       "source": "প্রথম আলো",
       "time": "২৫ ডিসেম্বর",
-      "title": "বারিধারার এক ছাদে গানে–গল্পে ফিরলেন আলাউদ্দিন আলী",
-      "summary": "",
-      "url": "https://www.prothomalo.com/entertainment/song/3t4ffk8drd"
+      "title": "আজ টিভিতে যা দেখবেন (২৫ ডিসেম্বর ২০২৬)",
+      "summary": "ড্রি থ্রি ক্রিকেটে আজ মুখোমুখি ওয়ালটন ও ব্লু স্টার। আগামীকাল ভোরে শুরু হচ্ছে অস্ট্রেলিয়া-নিউজিল্যান্ড বক্সিং ডে টেস্ট।",
+      "url": "https://www.prothomalo.com/sports/p83oyl8mwt"
     },
     {
       "scope": "local",
       "source": "ঢাকা পোস্ট",
       "time": "২৫ ডিসেম্বর",
-      "title": "গাইবান্ধার আ. লীগ কর্মীদের কঠোর বার্তা দিলেন রংপুরের ডিআইজি",
+      "title": "বড়দিন উপলক্ষে খ্রিস্টান সম্প্রদায়ের মাঝে পার্বত্যমন্ত্রীর উপহার বিতরণ",
       "summary": "",
-      "url": "https://www.dhakapost.com/country/507836"
+      "url": "https://www.dhakapost.com/country/507854"
     },
     {
       "scope": "local",
@@ -91,17 +91,17 @@ window.CATEGORY_NEWS = {
       "scope": "local",
       "source": "প্রথম আলো",
       "time": "২৫ ডিসেম্বর",
-      "title": "তারেক রহমানের প্রত্যাবর্তনের এক বছর: প্রত্যাশা, প্রাপ্তি ও আগামীর বাংলাদেশ",
-      "summary": "দীর্ঘ রাজনৈতিক প্রতিকূলতা ও প্রায় ১৮ বছরের প্রবাসজীবন শেষে ২০২৫ সালের ২৫ ডিসেম্বর তারেক রহমানের স্বদেশ প্রত্যাবর্তন বাংলাদেশের রাজনীতিতে একটি গুরুত্বপূর্ণ পরিবর",
-      "url": "https://www.prothomalo.com/opinion/column/lugfcpo6c4"
+      "title": "আজ কেন বড়দিন?",
+      "summary": "",
+      "url": "https://www.prothomalo.com/fun/jipkzvhqaf"
     },
     {
       "scope": "local",
       "source": "ঢাকা পোস্ট",
       "time": "২৫ ডিসেম্বর",
-      "title": "বিটিভিকে দেশের এক নম্বর টেলিভিশন চ্যানেলে পরিণত করতে হবে",
+      "title": "২০২৭ সালকে ‘দৃঢ়তার বছর’ ঘোষণা আমিরাতের প্রেসিডেন্টের",
       "summary": "",
-      "url": "https://www.dhakapost.com/national/507835"
+      "url": "https://www.dhakapost.com/probash/507853"
     },
     {
       "scope": "local",
@@ -115,17 +115,17 @@ window.CATEGORY_NEWS = {
       "scope": "local",
       "source": "প্রথম আলো",
       "time": "২৫ ডিসেম্বর",
-      "title": "হীরা-পান্নায় সাজানো ক্রিসমাস ট্রির মূল্য ১২৫ কোটি রুপি!",
-      "summary": "",
-      "url": "https://www.prothomalo.com/video/international/lu79olf3bi"
+      "title": "গান শুনলে মন ভালো হয়, শরীরও কি ভালো থাকে?",
+      "summary": "গান কি কেবল বিনোদনের অনুষঙ্গ? গবেষণা বলছে, পছন্দের গান মানসিক চাপ কমানো, স্মৃতি জাগানো, ব্যথা উপশম ও ঘুমের প্রস্তুতিতে সহায়ক হতে পারে। তবে গান নির্বাচনের বিষয়টি",
+      "url": "https://www.haal.fashion/lifestyle/well-being/5e6jv4a96i"
     },
     {
       "scope": "local",
       "source": "ঢাকা পোস্ট",
       "time": "২৫ ডিসেম্বর",
-      "title": "আ স ম আবদুর রবের মৃত্যুতে এনসিপির গভীর শোক",
+      "title": "নরসিংদীর ১২ ইউপিতে ৭১৪ প্রার্থীর মনোনয়ন জমা, চেয়ারম্যান পদে ৭৭ জন",
       "summary": "",
-      "url": "https://www.dhakapost.com/politics/507834"
+      "url": "https://www.dhakapost.com/country/507852"
     }
   ],
   "আন্তর্জাতিক": [
@@ -141,25 +141,41 @@ window.CATEGORY_NEWS = {
       "scope": "world",
       "source": "Al Jazeera",
       "time": "২৫ ডিসেম্বর",
-      "title": "Hezbollah pauses protests for Christmas as Lebanon’s PM condemns rioters",
-      "summary": "Prime Minister Nawaf Salam calls for stricter action against violent protesters after Christmas tree torched.",
-      "url": "https://www.aljazeera.com/news/2026/12/24/hezbollah-pauses-protests-for-christmas-as-lebanons-pm-condemns-rioters?traffic_source=rss"
+      "title": "A Christmas message from the International Space Station",
+      "summary": "Crew members from Expedition 75 aboard the International Space Station shared their favourite Christmas traditions.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/25-12-clip-christmasinspace?traffic_source=rss"
     },
     {
       "scope": "world",
       "source": "BBC World",
       "time": "২৫ ডিসেম্বর",
-      "title": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
-      "summary": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity.",
-      "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss"
+      "title": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
+      "summary": "Troops near Sumy tell the BBC they won't hesitate to act if Russian forces appear to be preparing to attack.",
+      "url": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&at_campaign=rss"
     },
     {
       "scope": "world",
       "source": "Al Jazeera",
       "time": "২৫ ডিসেম্বর",
-      "title": "Ethiopia’s Abiy warns Sudan’s paramilitary RSF to stay away from border",
-      "summary": "Sudan’s army says drones have attacked from Ethiopian territory, stoking fears of a wider regional conflict.",
-      "url": "https://www.aljazeera.com/news/2026/12/24/ethiopias-abiy-warns-sudans-paramilitary-rsf-to-stay-away-from-border?traffic_source=rss"
+      "title": "Trump says Rubio talks to Cuba ‘a lot’, calls island a ‘failed nation’",
+      "summary": "US president does not rule out seeking regime change during remarks on Christmas Eve.",
+      "url": "https://www.aljazeera.com/news/2026/12/25/trump-says-rubio-talks-to-cuba-a-lot-calls-island-a-failed-nation?traffic_source=rss"
+    },
+    {
+      "scope": "world",
+      "source": "BBC World",
+      "time": "২৫ ডিসেম্বর",
+      "title": "Christmas Eve storm bring flight chaos and flood warnings to US",
+      "summary": "Alongside travel disruption, flood warnings were in place for coastal areas of the US and Canada, including parts of Connecticut.",
+      "url": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "scope": "world",
+      "source": "Al Jazeera",
+      "time": "২৫ ডিসেম্বর",
+      "title": "Iran war live: US says Iran ‘lying’ about tankers hitting mines in Hormuz",
+      "summary": "Iran says 14 tankers have hit mines near the Strait of Hormuz in two days, but the US calls the reports false.",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/25/iran-war-live-us-says-iran-lying-about-tankers-hitting-mines-in-hormuz?traffic_source=rss"
     },
     {
       "scope": "world",
@@ -173,9 +189,25 @@ window.CATEGORY_NEWS = {
       "scope": "world",
       "source": "Al Jazeera",
       "time": "২৫ ডিসেম্বর",
-      "title": "Kishan hits 82 as India beat Sri Lanka by 30 runs to seal T20 series 2-0",
-      "summary": "Sri Lanka stumble in pursuit of India's 191-8 in second T20, as Tharindu and Kishan hit fifties respectively.",
-      "url": "https://www.aljazeera.com/sports/2026/12/24/india-beat-sri-lanka-by-30-runs-to-seal-t20-series-2-0?traffic_source=rss"
+      "title": "In call with Macron, Iranian president rejects cyberattack accusations",
+      "summary": "French president urges Tehran to stop 'hostile actions' as Paris blames the IRGC for hacks on supermarket fridges.",
+      "url": "https://www.aljazeera.com/news/2026/12/24/in-call-with-macron-iranian-president-rejects-cyberattack-accusations?traffic_source=rss"
+    },
+    {
+      "scope": "world",
+      "source": "BBC World",
+      "time": "২৫ ডিসেম্বর",
+      "title": "Demand for cash jumps in Canada after cyber-attack warning",
+      "summary": "Some Canadians have reported problems withdrawing cash after Ottawa advised residents to keep some on hand in case a cyber-attack or digital outage disrupted on",
+      "url": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "scope": "world",
+      "source": "Al Jazeera",
+      "time": "২৫ ডিসেম্বর",
+      "title": "Libya’s eastern commander hands military command to son in succession move",
+      "summary": "Eastern Libya's military commander Khalifa Haftar has handed control of the armed forces to his son, Saddam Haftar.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/25-12-clip-libya-khalifa-haftar-saddam-haftar?traffic_source=rss"
     },
     {
       "scope": "world",
@@ -189,41 +221,9 @@ window.CATEGORY_NEWS = {
       "scope": "world",
       "source": "Al Jazeera",
       "time": "২৫ ডিসেম্বর",
-      "title": "Yemen’s children take on the burden of feeding families as war rages",
-      "summary": "Yemen's war and economic struggles drive children into labour markets, becoming lifelines for their families.",
-      "url": "https://www.aljazeera.com/news/2026/12/24/yemens-children-take-on-the-burden-of-feeding-families-as-war-rages?traffic_source=rss"
-    },
-    {
-      "scope": "world",
-      "source": "BBC World",
-      "time": "২৫ ডিসেম্বর",
-      "title": "Sale of Meta smart glasses banned in Netherlands",
-      "summary": "Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections.",
-      "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "scope": "world",
-      "source": "Al Jazeera",
-      "time": "২৫ ডিসেম্বর",
-      "title": "Manchester United need ‘warriors’ in January transfer window: Pochettino",
-      "summary": "As Manchester United look to rise from the bottom of the Premier League, their manager says January signings are crucial.",
-      "url": "https://www.aljazeera.com/sports/2026/12/24/pochettino-says-man-utd-need-warriors-in-transfer-window?traffic_source=rss"
-    },
-    {
-      "scope": "world",
-      "source": "BBC World",
-      "time": "২৫ ডিসেম্বর",
-      "title": "Nasa shares image of 'Christmas Tree' star cluster on holiday eve",
-      "summary": "The stars, resembling coloured, twinkling ornaments, were detected shining through a gas and dust cloud by the Chandra Observatory.",
-      "url": "https://www.bbc.co.uk/news/articles/cr200g58l81yo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "scope": "world",
-      "source": "Al Jazeera",
-      "time": "২৫ ডিসেম্বর",
-      "title": "Dutch court orders Meta to halt sales of smart glasses over privacy fears",
-      "summary": "Meta says it will appeal after court finds smart glasses enable covert filming.",
-      "url": "https://www.aljazeera.com/news/2026/12/24/dutch-court-orders-meta-to-halt-sales-of-smart-glasses-over-privacy-fears?traffic_source=rss"
+      "title": "What’s behind the $1 trillion US holiday shopping spree?",
+      "summary": "US spending surges 5 percent this holiday season despite persistent concerns about affordability and inflation.",
+      "url": "https://www.aljazeera.com/economy/2026/12/24/whats-behind-the-record-1-trillion-us-holiday-shopping-spree?traffic_source=rss"
     }
   ],
   "অর্থনীতি": [
@@ -239,9 +239,9 @@ window.CATEGORY_NEWS = {
       "scope": "local",
       "source": "The Daily Star",
       "time": "২৫ ডিসেম্বর",
-      "title": "Keep politics out of the economy: Debapriya",
-      "summary": "Economist Debapriya Bhattacharya has called for keeping the economy free from political interference, warning that ongoing disorder is disrupting transport, bus",
-      "url": "https://www.thedailystar.net/business/economy/news/keep-politics-out-the-economy-debapriya-4369016"
+      "title": "Nissan, Toyota in engine tie-up talks",
+      "summary": "Japanese car giants Nissan and Toyota are in talks to co-operate on engines for hybrid cars, reports said Thursday, in a move that would give the former a stron",
+      "url": "https://www.thedailystar.net/business/global-economy/news/nissan-toyota-engine-tie-talks-4369086"
     },
     {
       "scope": "world",
@@ -255,9 +255,9 @@ window.CATEGORY_NEWS = {
       "scope": "local",
       "source": "The Daily Star",
       "time": "২৫ ডিসেম্বর",
-      "title": "US, China agree to extend trade truce despite chip tensions",
-      "summary": "The United States and China agreed to extend their trade ​truce by six months, although the threat of more friction persisted as Beijing weighed retaliation aga",
-      "url": "https://www.thedailystar.net/business/global-economy/news/us-china-agree-extend-trade-truce-despite-chip-tensions-4369001"
+      "title": "SK Hynix to invest $10b in AI, chip industry",
+      "summary": "SK Hynix said in a regulatory filing on Thursday that the company will invest $10 billion in 2027 in artificial intelligence and semiconductor industry opportun",
+      "url": "https://www.thedailystar.net/business/global-economy/news/sk-hynix-invest-10b-ai-chip-industry-4369081"
     },
     {
       "scope": "world",
@@ -271,9 +271,25 @@ window.CATEGORY_NEWS = {
       "scope": "local",
       "source": "The Daily Star",
       "time": "২৫ ডিসেম্বর",
-      "title": "Private firms can now import, supply marine fuel",
-      "summary": "The government has opened the marine fuel supply business to domestic and foreign private companies, allowing them to import and supply fuel to local and foreig",
-      "url": "https://www.thedailystar.net/business/economy/news/private-firms-can-now-import-supply-marine-fuel-4368986"
+      "title": "US plans $45b in LNG sales to Europe over next 13 years",
+      "summary": "The United States plans to sell $45 billion worth of LNG to Europe over the next 13 years as a fresh ban against Russian supply starts in the next month, the Fi",
+      "url": "https://www.thedailystar.net/business/global-economy/news/us-plans-45b-lng-sales-europe-over-next-13-years-4369076"
+    },
+    {
+      "scope": "world",
+      "source": "BBC Business",
+      "time": "২৫ ডিসেম্বর",
+      "title": "Demand for cash jumps in Canada after cyber-attack warning",
+      "summary": "Some Canadians have reported problems withdrawing cash after Ottawa advised residents to keep some on hand in case a cyber-attack or digital outage disrupted on",
+      "url": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "scope": "local",
+      "source": "The Daily Star",
+      "time": "২৫ ডিসেম্বর",
+      "title": "Oil falls to $90.23 a barrel",
+      "summary": "Oil prices extended losses on Thursday after US President Donald Trump ruled out immediate military action against Iran, easing concerns over further disruption",
+      "url": "https://www.thedailystar.net/business/global-economy/news/oil-falls-9023-barrel-4369071"
     },
     {
       "scope": "world",
@@ -287,9 +303,9 @@ window.CATEGORY_NEWS = {
       "scope": "local",
       "source": "The Daily Star",
       "time": "২৫ ডিসেম্বর",
-      "title": "Robot reporting to sir",
-      "summary": "Imagine a local conglomerate putting an AI agent in its organogram. The first challenge is finding it. HR says Admin has it, Admin says a consultant took it in ",
-      "url": "https://www.thedailystar.net/business/column/news/robot-reporting-sir-4368981"
+      "title": "Credence Housing showcases 50 projects at REHAB Fair",
+      "summary": "Credence Housing Limited is showcasing 50 residential projects at the five-day REHAB Fair 2026 that kicked off yesterday.",
+      "url": "https://www.thedailystar.net/business/economy/news/credence-housing-showcases-50-projects-rehab-fair-4369066"
     },
     {
       "scope": "world",
@@ -303,25 +319,9 @@ window.CATEGORY_NEWS = {
       "scope": "local",
       "source": "The Daily Star",
       "time": "২৫ ডিসেম্বর",
-      "title": "Banned, restricted pesticides still in circulation in 4 districts",
-      "summary": "Endosulfan and carbofuran, highly hazardous pesticides banned by the Bangladesh government, are still being sold and used in parts of the country, a recent stud",
-      "url": "https://www.thedailystar.net/business/economy/news/banned-restricted-pesticides-still-circulation-4-districts-4368971"
-    },
-    {
-      "scope": "world",
-      "source": "BBC Business",
-      "time": "২৫ ডিসেম্বর",
-      "title": "South Korea's 'divorce of the century' closes as court confirms $700m settlement",
-      "summary": "The ruling ends the SK Group chairman's nine-year legal battle with his ex-wife.",
-      "url": "https://www.bbc.co.uk/news/articles/cmn44v8jndqvo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "scope": "local",
-      "source": "The Daily Star",
-      "time": "২৫ ডিসেম্বর",
-      "title": "Parliamentary body forms panel to assess banking woes",
-      "summary": "The parliamentary standing committee on the finance ministry yesterday formed a five-member panel, led by Jamaat-e-Islami MP Md Saiful Alam, to identify structu",
-      "url": "https://www.thedailystar.net/business/economy/news/parliamentary-body-forms-panel-assess-banking-woes-4368961"
+      "title": "BSEC approves gold, silver, palm oil for commodity futures trading",
+      "summary": "The Bangladesh Securities and Exchange Commission (BSEC) has approved gold, silver and crude palm oil (CPO) as the initial underlying commodities for cash-settl",
+      "url": "https://www.thedailystar.net/business/economy/news/bsec-approves-gold-silver-palm-oil-commodity-futures-trading-4369061"
     }
   ],
   "খেলাধুলা": [
@@ -329,9 +329,41 @@ window.CATEGORY_NEWS = {
       "scope": "world",
       "source": "BBC Sport",
       "time": "২৫ ডিসেম্বর",
-      "title": "Take on BBC Sport's Christmas crossword",
-      "summary": "All I want for Christmas is... 29 across. Welcome to BBC Sport's Christmas crossword. There are 30 answers to get.",
-      "url": "https://www.bbc.co.uk/sport/articles/c5y44l9vk09yo?at_medium=RSS&at_campaign=rss"
+      "title": "Who will be football's winners and losers in 2027? BBC Sport predictions",
+      "summary": "BBC Sport predict who will be the big winners and losers this season in the Premier League, WSL, Europe and Women's World Cup.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c6pqr0xz1zzeo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "scope": "local",
+      "source": "The Daily Star",
+      "time": "২৫ ডিসেম্বর",
+      "title": "South Africa seek Test rebound against England at Centurion",
+      "summary": "England have not lost a Test series in South Africa since January 2000 and can make it five tours to the country without a series defeat if they replicate the f",
+      "url": "https://www.thedailystar.net/sports/cricket/news/south-africa-seek-test-rebound-against-england-centurion-4369091"
+    },
+    {
+      "scope": "world",
+      "source": "BBC Sport",
+      "time": "২৫ ডিসেম্বর",
+      "title": "Briton Cameron outpoints Mayer in enthralling title rematch",
+      "summary": "Britain's Chantelle Cameron outpoints American rival Mikaela Mayer for a second time in an enthralling contest in Dubai to retain her unified light-middleweight",
+      "url": "https://www.bbc.co.uk/sport/boxing/articles/cmdxxvdy1l2vo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "scope": "local",
+      "source": "The Daily Star",
+      "time": "২৫ ডিসেম্বর",
+      "title": "D3’s low-scoring trend continues as Citizens Bank defend 145",
+      "summary": "Mahmudullah (21 off 20 balls) and Abdul Gaffar Saqlain (35 off 25) then added 46 runs for the sixth wicket to take Acme past the 100-run mark. However, their ef",
+      "url": "https://www.thedailystar.net/sports/cricket/news/d3s-low-scoring-trend-continues-citizens-bank-defend-145-4369036"
+    },
+    {
+      "scope": "world",
+      "source": "BBC Sport",
+      "time": "২৫ ডিসেম্বর",
+      "title": "Paul knocked out before farcical KSI confrontation",
+      "summary": "Jake Paul is knocked out by former kickboxing world champion Cedric Doumbe before squaring up to fellow YouTuber KSI on a farcical night in Dubai.",
+      "url": "https://www.bbc.co.uk/sport/boxing/articles/cq4gg74kz9eyo?at_medium=RSS&at_campaign=rss"
     },
     {
       "scope": "local",
@@ -345,9 +377,9 @@ window.CATEGORY_NEWS = {
       "scope": "world",
       "source": "BBC Sport",
       "time": "২৫ ডিসেম্বর",
-      "title": "'Four years of highs and lows' - Richarlison leaves Spurs in £10m deal",
-      "summary": "Brazil striker Richarlison will join Trabzonspor from Tottenham in a deal worth up to £10m on 1 January.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cwd00g71kdk4o?at_medium=RSS&at_campaign=rss"
+      "title": "Draper won't make injury comeback in Australia",
+      "summary": "Jack Draper decides against making a January comeback from injury at Australian Open.",
+      "url": "https://www.bbc.co.uk/sport/tennis/articles/cqj66kwld70do?at_medium=RSS&at_campaign=rss"
     },
     {
       "scope": "local",
@@ -361,9 +393,9 @@ window.CATEGORY_NEWS = {
       "scope": "world",
       "source": "BBC Sport",
       "time": "২৫ ডিসেম্বর",
-      "title": "Barry to remain with England as Ipswich move off",
-      "summary": "Anthony Barry will remain as England assistant manager after talks for him to become the new Ipswich Town head coach were ended.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c674480gm220o?at_medium=RSS&at_campaign=rss"
+      "title": "Take on BBC Sport's Christmas crossword",
+      "summary": "All I want for Christmas is... 29 across. Welcome to BBC Sport's Christmas crossword. There are 30 answers to get.",
+      "url": "https://www.bbc.co.uk/sport/articles/c5y44l9vk09yo?at_medium=RSS&at_campaign=rss"
     },
     {
       "scope": "local",
@@ -377,9 +409,9 @@ window.CATEGORY_NEWS = {
       "scope": "world",
       "source": "BBC Sport",
       "time": "২৫ ডিসেম্বর",
-      "title": "How England might reshuffle with Tribe 'in isolation' after illness",
-      "summary": "Asa Tribe misses England training on Thursday and is a doubt to play in the second Test against South Africa, beginning on Boxing Day.",
-      "url": "https://www.bbc.co.uk/sport/cricket/articles/ck0eenxq137jo?at_medium=RSS&at_campaign=rss"
+      "title": "Barry to remain with England as Ipswich move off",
+      "summary": "Anthony Barry will remain as England assistant manager after talks for him to become the new Ipswich Town head coach were ended.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c674480gm220o?at_medium=RSS&at_campaign=rss"
     },
     {
       "scope": "local",
@@ -388,38 +420,6 @@ window.CATEGORY_NEWS = {
       "title": "Nine maidens and a hattrick: Kerala's Sajana shatters Bedi, Simmons' world record",
       "summary": "Kerala all-rounder Sajana Sajeevan etched her name into cricket’s record books on Wednesday in India’s Senior Women’s One-Day Trophy, becoming the first bowler ",
       "url": "https://www.thedailystar.net/sports/cricket/news/nine-maidens-and-hattrick-keralas-sajana-shatters-bedi-simmons-world-record-4368836"
-    },
-    {
-      "scope": "world",
-      "source": "BBC Sport",
-      "time": "২৫ ডিসেম্বর",
-      "title": "Sutton's predictions v Everything Everything drummer Michael Spearman",
-      "summary": "BBC Sport football expert Chris Sutton takes on Everything Everything drummer Michael Spearman, plus the BBC readers and AI, with his predictions for this weeke",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cme33101z2pzo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "scope": "local",
-      "source": "The Daily Star",
-      "time": "২৫ ডিসেম্বর",
-      "title": "Richarlison departs Spurs to join Trabzonspor in £10m deal",
-      "summary": "Tottenham have agreed to sell out-of-favour forward Richarlison to Trabzonspor in a £10 million ($13 million) deal, according to British media reports.",
-      "url": "https://www.thedailystar.net/sports/football/news/richarlison-departs-spurs-join-trabzonspor-ps10m-deal-4368776"
-    },
-    {
-      "scope": "world",
-      "source": "BBC Sport",
-      "time": "২৫ ডিসেম্বর",
-      "title": "Draper won't make injury comeback in Australia",
-      "summary": "Jack Draper decides against making a January comeback from injury at Australian Open.",
-      "url": "https://www.bbc.co.uk/sport/tennis/articles/cqj66kwld70do?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "scope": "local",
-      "source": "The Daily Star",
-      "time": "২৫ ডিসেম্বর",
-      "title": "Mustafizur gets the better of Rishad on BBL debut",
-      "summary": "Two Bangladesh teammates faced off in the Big Bash League for the first time on Thursday at Melbourne’s Junction Oval, and it was Mustafizur Rahman who walked a",
-      "url": "https://www.thedailystar.net/sports/cricket/news/mustafizur-gets-the-better-rishad-bbl-debut-4368751"
     }
   ],
   "প্রযুক্তি ও এআই": [
@@ -427,9 +427,9 @@ window.CATEGORY_NEWS = {
       "scope": "world",
       "source": "TechCrunch AI",
       "time": "২৫ ডিসেম্বর",
-      "title": "Why tech made us feel insane this year",
-      "summary": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline.",
-      "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/"
+      "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
+      "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art an",
+      "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/"
     },
     {
       "scope": "world",
@@ -443,9 +443,9 @@ window.CATEGORY_NEWS = {
       "scope": "world",
       "source": "TechCrunch AI",
       "time": "২৫ ডিসেম্বর",
-      "title": "Popular to-do app Things now works with ChatGPT and Claude",
-      "summary": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
-      "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/"
+      "title": "Why tech made us feel insane this year",
+      "summary": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline.",
+      "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/"
     },
     {
       "scope": "world",
@@ -459,9 +459,9 @@ window.CATEGORY_NEWS = {
       "scope": "world",
       "source": "TechCrunch AI",
       "time": "২৫ ডিসেম্বর",
-      "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
-      "summary": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
-      "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/"
+      "title": "Popular to-do app Things now works with ChatGPT and Claude",
+      "summary": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
+      "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/"
     },
     {
       "scope": "world",
@@ -475,9 +475,9 @@ window.CATEGORY_NEWS = {
       "scope": "world",
       "source": "TechCrunch AI",
       "time": "২৫ ডিসেম্বর",
-      "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
-      "summary": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two ne",
-      "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/"
+      "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+      "summary": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
+      "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/"
     },
     {
       "scope": "world",
@@ -491,9 +491,9 @@ window.CATEGORY_NEWS = {
       "scope": "world",
       "source": "TechCrunch AI",
       "time": "২৫ ডিসেম্বর",
-      "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
-      "summary": "Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them.",
-      "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/"
+      "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
+      "summary": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two ne",
+      "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/"
     },
     {
       "scope": "world",
@@ -507,9 +507,9 @@ window.CATEGORY_NEWS = {
       "scope": "world",
       "source": "TechCrunch AI",
       "time": "২৫ ডিসেম্বর",
-      "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
-      "summary": "AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit overlooked security weaknesses.",
-      "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/"
+      "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
+      "summary": "Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them.",
+      "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/"
     },
     {
       "scope": "world",
@@ -552,13 +552,6 @@ window.FALLBACK_GITHUB_REPOS = [
     "url": "https://github.com/xuliang2024/lowb"
   },
   {
-    "name": "sherwinvishesh/Intelligent-Model-Router",
-    "lang": "Python",
-    "stars": "1.1k",
-    "desc": "Stop paying top-model prices for easy prompts. A free, open-source router scores every prompt on your machine and sends it to the cheapest m",
-    "url": "https://github.com/sherwinvishesh/Intelligent-Model-Router"
-  },
-  {
     "name": "aporiafox/AI-Xue",
     "lang": "Typst",
     "stars": "1.1k",
@@ -573,6 +566,13 @@ window.FALLBACK_GITHUB_REPOS = [
     "url": "https://github.com/DominikScholz/walzer"
   },
   {
+    "name": "bharinosha/espectre",
+    "lang": "Python",
+    "stars": "736",
+    "desc": "espectre — adapted from a trending project",
+    "url": "https://github.com/bharinosha/espectre"
+  },
+  {
     "name": "onuncapca1973/patchmind-free-api-for-blender",
     "lang": "Code",
     "stars": "718",
@@ -582,15 +582,15 @@ window.FALLBACK_GITHUB_REPOS = [
   {
     "name": "MassLab-SII/WorldAAKit",
     "lang": "Python",
-    "stars": "687",
+    "stars": "698",
     "desc": "WorldAA's unified evaluation toolkit for world models, spanning visual understanding, video generation, interactive world response, and robo",
     "url": "https://github.com/MassLab-SII/WorldAAKit"
   },
   {
-    "name": "zeeekh35k/deepseek-pojia",
+    "name": "joranemla/reverse-api-engineer",
     "lang": "Python",
-    "stars": "550",
-    "desc": "deepseek破甲：DeepSeek 破甲提示词 / 预设 / 规则，首轮 Low 手选 Max、多轮重锚、冷启动预热 + 宿主清场，v4.2.0，自测 100% 通过。",
-    "url": "https://github.com/zeeekh35k/deepseek-pojia"
+    "stars": "627",
+    "desc": "reverse-api-engineer — adapted from a trending project",
+    "url": "https://github.com/joranemla/reverse-api-engineer"
   }
 ];
