@@ -1,4 +1,4 @@
-// Auto-updated by GitHub Actions on 2026-12-25 01:30 UTC
+// Auto-updated by GitHub Actions on 2026-12-25 10:54 UTC
 
 window.FALLBACK_WEATHER = {
   location: 'ঢাকা, বাংলাদেশ',
@@ -35,97 +35,97 @@ window.CATEGORY_NEWS = {
       "scope": "local",
       "source": "BBC বাংলা",
       "time": "২৫ ডিসেম্বর",
-      "title": "বাংলাদেশে ড্রোন দিয়ে বোমা বিস্ফোরণের চেষ্টার পেছনে বিদেশি এজেন্টরা জড়িত, বললেন রিজভী",
-      "summary": "বাংলাদেশ সম্প্রতি ড্রোন ব্যবহার করে বোমা বিস্ফোরণের চেষ্টা হয়েছে জানিয়ে ওই ঘটনার পেছনে বিদেশি গোয়েন্দা সংস্থার এজেন্টরা জড়িত বলে মন্তব্য করেছেন বিএনপির ভারপ্রাপ",
-      "url": "https://www.bbc.co.uk/bengali/live/cm5yyx59ndelt?at_medium=RSS&at_campaign=rss"
+      "title": "শেখ হাসিনার দেশে ফেরার চেষ্টায় দিল্লি কী করে, সেদিকেই ঢাকার নজর",
+      "summary": "বাংলাদেশ সরকারের নীতিনির্ধারকদের অনেকে মনে করছেন, দিল্লির সম্মতি ও সহায়তা ছাড়া শেখ হাসিনার পক্ষে তার ফেরার রাজনৈতিক চেষ্টা বা পরিকল্পনা দৃশ্যমান করা সম্ভব নয়। ভ",
+      "url": "https://www.bbc.com/bengali/articles/c6gmmv3zn80do?at_medium=RSS&at_campaign=rss"
     },
     {
       "scope": "local",
       "source": "প্রথম আলো",
       "time": "২৫ ডিসেম্বর",
-      "title": "ব্যাংকে তোমার টাকা কেউ সরিয়ে নিচ্ছে না তো?",
-      "summary": "এমন পরিস্থিতি এখন আর কল্পনার বিষয় নয়। সম্প্রতি বাংলাদেশের বেশ কয়েকটি ব্যাংক সাইবার হামলার শিকার হয়েছে। কোনো কোনো ব্যাংকের সার্ভার অচল হয়ে পড়েছে, বন্ধ বা সীমিত হ",
-      "url": "https://www.kishoralo.com/feature/kgq52if9x7"
+      "title": "জমি নিয়ে বিরোধে মাদারীপুরে দুই পক্ষের সংঘর্ষ, ককটেল বিস্ফোরণ, আহত ১৬",
+      "summary": "মাদারীপুর সদর উপজেলায় জমি নিয়ে বিরোধের জেরে দুই পক্ষের সংঘর্ষে টেঁটাবিদ্ধ দুজনসহ অন্তত ১৬ জন আহত হয়েছেন। আহত ব্যক্তিদের মধ্যে তিনজনের অবস্থা আশঙ্কাজনক বলে জানিয়",
+      "url": "https://www.prothomalo.com/bangladesh/district/yfw571un2z"
     },
     {
       "scope": "local",
       "source": "ঢাকা পোস্ট",
       "time": "২৫ ডিসেম্বর",
-      "title": "বড়দিনে বিনা মূল্যে খাবার বিতরণ করবে অক্সফোর্ডের কেন্দ্রীয় মসজিদ",
+      "title": "মৃত্যুর পর ভিক্ষুকের ঘরে মিলল তিন বস্তা টাকা, ৮৪টি নতুন শাড়ি",
       "summary": "",
-      "url": "https://www.dhakapost.com/religion/507855"
+      "url": "https://www.dhakapost.com/country/507937"
     },
     {
       "scope": "local",
       "source": "BBC বাংলা",
       "time": "২৫ ডিসেম্বর",
-      "title": "চীনের কাছ থেকে ২০টি জে-১০ সি ই যুদ্ধবিমান কেনার চুক্তি করল বাংলাদেশ",
-      "summary": "বিএনপি সরকারের সময় চুক্তিটি সই হলেও এর কাজ শুরু হয়েছিল সাবেক অন্তর্বর্তী সরকারের মেয়াদে।",
-      "url": "https://www.bbc.com/bengali/articles/c64ggp3yjl2yo?at_medium=RSS&at_campaign=rss"
+      "title": "'বৃষ্টির মতো গুলি আইসা পড়লো'- কী ঘটেছিল গোপালগঞ্জ ও মাদারীপুরে প্রাণঘাতী সংঘর্ষের দিন?",
+      "summary": "১৯শে ডিসেম্বর গোপালগঞ্জের মুকসুদপুর ও মাদারীপুরের টেকেরহাটে সংঘর্ষে এ পর্যন্ত মোট দশ জনের মৃত্যু হয়েছে বলে নিশ্চিত হতে পেরেছে বিবিসি বাংলা।",
+      "url": "https://www.bbc.com/bengali/articles/cm200gjlplexo?at_medium=RSS&at_campaign=rss"
     },
     {
       "scope": "local",
       "source": "প্রথম আলো",
       "time": "২৫ ডিসেম্বর",
-      "title": "আজ টিভিতে যা দেখবেন (২৫ ডিসেম্বর ২০২৬)",
-      "summary": "ড্রি থ্রি ক্রিকেটে আজ মুখোমুখি ওয়ালটন ও ব্লু স্টার। আগামীকাল ভোরে শুরু হচ্ছে অস্ট্রেলিয়া-নিউজিল্যান্ড বক্সিং ডে টেস্ট।",
-      "url": "https://www.prothomalo.com/sports/p83oyl8mwt"
+      "title": "মসজিদ উদ্বোধন নিয়ে দুই পক্ষের সংঘর্ষ, প্রাণ গেল বিএনপি নেতার, আহত অন্তত ৫০",
+      "summary": "",
+      "url": "https://www.prothomalo.com/bangladesh/district/lkny1xwj7h"
     },
     {
       "scope": "local",
       "source": "ঢাকা পোস্ট",
       "time": "২৫ ডিসেম্বর",
-      "title": "বড়দিন উপলক্ষে খ্রিস্টান সম্প্রদায়ের মাঝে পার্বত্যমন্ত্রীর উপহার বিতরণ",
+      "title": "পেট্রাপোল দিয়ে ভিভিআইপি মুভমেন্টের কোনো খবর নেই বিএসএফের কাছে",
       "summary": "",
-      "url": "https://www.dhakapost.com/country/507854"
+      "url": "https://www.dhakapost.com/international/507936"
     },
     {
       "scope": "local",
       "source": "BBC বাংলা",
       "time": "২৫ ডিসেম্বর",
-      "title": "বিশ্বজুড়ে ছবিতে বছরের শেষ ও বৃহত্তম সুপারমুন",
-      "summary": "ডিসেম্বরের সুপারমুন, যা কোল্ড মুন নামে পরিচিত, ছিল এ বছরের সবচেয়ে বড় এবং ২০১৮ সালের পর বৃহত্তম।",
-      "url": "https://www.bbc.com/bengali/articles/c95yymkmyvxzo?at_medium=RSS&at_campaign=rss"
+      "title": "মধ্যপ্রাচ্যে তেল-গ্যাস উৎপাদন কয়েক বছরের জন্য বন্ধ করে দেওয়ার হুঁশিয়ারি কেন দিলো ইরান?",
+      "summary": "ইরানে যদিও এখনই হামলার পরিকল্পনা নেই বলে জানিয়েছে যুক্তরাষ্ট্র। তবে গাজা ও লেবাননের পরিস্থিতির কথা উল্লেখ করে ইসরায়েলের প্রতি আমেরিকার নিঃশর্ত সমর্থন বন্ধ করার",
+      "url": "https://www.bbc.com/bengali/articles/c52ee70791xjo?at_medium=RSS&at_campaign=rss"
     },
     {
       "scope": "local",
       "source": "প্রথম আলো",
       "time": "২৫ ডিসেম্বর",
-      "title": "আজ কেন বড়দিন?",
-      "summary": "",
-      "url": "https://www.prothomalo.com/fun/jipkzvhqaf"
+      "title": "এক রাতের সম্পর্ককে প্রেম বলতে রাজি নন দুই তারকা",
+      "summary": "অপ্রচলিত সম্পর্কের সমীকরণ নিয়ে দর্শকের কৌতূহল তৈরি করেছে দক্ষিণ কোরিয়ার সিরিজ ‘টানতারা’। এতে অভিনয় করেছেন জনপ্রিয় দুই তারকা সং হে-কিও এবং গং ইউ।",
+      "url": "https://www.prothomalo.com/entertainment/ott/rl1vxwii44"
     },
     {
       "scope": "local",
       "source": "ঢাকা পোস্ট",
       "time": "২৫ ডিসেম্বর",
-      "title": "২০২৭ সালকে ‘দৃঢ়তার বছর’ ঘোষণা আমিরাতের প্রেসিডেন্টের",
+      "title": "ফটিকছড়িতে মসজিদ খোলা নিয়ে দু’পক্ষের সংঘর্ষে বিএনপি নেতা নিহত",
       "summary": "",
-      "url": "https://www.dhakapost.com/probash/507853"
+      "url": "https://www.dhakapost.com/national/507935"
     },
     {
       "scope": "local",
       "source": "BBC বাংলা",
       "time": "২৫ ডিসেম্বর",
-      "title": "বাংকার-বালুর বস্তা: শেখ হাসিনার ঘোষণা ঘিরে সীমান্তে নেওয়া হয়েছে যেসব নিরাপত্তা ব্যবস্থা",
-      "summary": "সীমান্ত রেখা ও চেকপোস্ট ছাড়াও সীমান্তবর্তী বিভিন্ন ইউনিয়ন ও গ্রামের ভেতরের রাস্তায় বিজিবির টহল চলছে। রাস্তায় মাইকিং করা হচ্ছে। ড্রোনসহ আধুনিক প্রযুক্তির ব্যবহার",
-      "url": "https://www.bbc.com/bengali/articles/cmqxxr55lr1zo?at_medium=RSS&at_campaign=rss"
+      "title": "'এগুলো যে তার শেষ ছবি তা জানাটা ছিল মর্মস্পর্শী': মেরিলিন মনরোর অন্তরঙ্গ শেষ আলোকচিত্রগুলো",
+      "summary": "হলিউডের কিংবদন্তি মেরিলিন মনরোর শেষ ফটোশুটের ছবিগুলোয় ফুটে উঠেছিল তার প্রাণোচ্ছল, নির্ভার রূপ, যা তার মৃত্যুর মর্মান্তিক ঘটনার সঙ্গে একেবারেই বেমানান।",
+      "url": "https://www.bbc.com/bengali/articles/ckpqqdq4y3nno?at_medium=RSS&at_campaign=rss"
     },
     {
       "scope": "local",
       "source": "প্রথম আলো",
       "time": "২৫ ডিসেম্বর",
-      "title": "গান শুনলে মন ভালো হয়, শরীরও কি ভালো থাকে?",
-      "summary": "গান কি কেবল বিনোদনের অনুষঙ্গ? গবেষণা বলছে, পছন্দের গান মানসিক চাপ কমানো, স্মৃতি জাগানো, ব্যথা উপশম ও ঘুমের প্রস্তুতিতে সহায়ক হতে পারে। তবে গান নির্বাচনের বিষয়টি",
-      "url": "https://www.haal.fashion/lifestyle/well-being/5e6jv4a96i"
+      "title": "সংবাদ উপস্থাপনায় ক্যারিয়ার: নিয়োগপ্রক্রিয়া ও প্রস্তুতি",
+      "summary": "বাংলাদেশে মিডিয়া–জগতে কাজের ক্ষেত্র এখন অনেক বিস্তৃত। টেলিভিশনের পাশাপাশি অনলাইন নিউজ পোর্টাল, ডিজিটাল প্ল্যাটফর্ম ও বিভিন্ন সংবাদপত্রেও সংবাদ উপস্থাপনা ও কনটেন",
+      "url": "https://www.bondhushava.com/career/wbnw94t3pf"
     },
     {
       "scope": "local",
       "source": "ঢাকা পোস্ট",
       "time": "২৫ ডিসেম্বর",
-      "title": "নরসিংদীর ১২ ইউপিতে ৭১৪ প্রার্থীর মনোনয়ন জমা, চেয়ারম্যান পদে ৭৭ জন",
+      "title": "ঘণ্টা হিসেবে খেলা, নীরবে কোটি টাকার ব্যবসা",
       "summary": "",
-      "url": "https://www.dhakapost.com/country/507852"
+      "url": "https://www.dhakapost.com/sports/507934"
     }
   ],
   "আন্তর্জাতিক": [
@@ -133,17 +133,17 @@ window.CATEGORY_NEWS = {
       "scope": "world",
       "source": "BBC World",
       "time": "২৫ ডিসেম্বর",
-      "title": "Zelensky and Putin say truce largely holding as Ukraine and allies call for extension",
-      "summary": "The Ukrainian leader said the situation was \"calm in most sectors\" while his Russian counterpart said \"minor violations\" were of \"no significant consequence\".",
-      "url": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss"
+      "title": "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds",
+      "summary": "The pontiff's comments come as a 48-hour Christmas ceasefire between Russia and Ukraine appears to be largely holding.",
+      "url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss"
     },
     {
       "scope": "world",
       "source": "Al Jazeera",
       "time": "২৫ ডিসেম্বর",
-      "title": "A Christmas message from the International Space Station",
-      "summary": "Crew members from Expedition 75 aboard the International Space Station shared their favourite Christmas traditions.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/25-12-clip-christmasinspace?traffic_source=rss"
+      "title": "What’s behind a viral photo Israeli officers took with elderly Palestinian?",
+      "summary": "A selfie two Israeli border police officers took with a slumped Palestinian woman renews scrutiny of abusive posts.",
+      "url": "https://www.aljazeera.com/news/2026/12/25/whats-behind-a-viral-photo-israeli-officers-took-with-elderly-palestinian?traffic_source=rss"
     },
     {
       "scope": "world",
@@ -157,15 +157,15 @@ window.CATEGORY_NEWS = {
       "scope": "world",
       "source": "Al Jazeera",
       "time": "২৫ ডিসেম্বর",
-      "title": "Trump says Rubio talks to Cuba ‘a lot’, calls island a ‘failed nation’",
-      "summary": "US president does not rule out seeking regime change during remarks on Christmas Eve.",
-      "url": "https://www.aljazeera.com/news/2026/12/25/trump-says-rubio-talks-to-cuba-a-lot-calls-island-a-failed-nation?traffic_source=rss"
+      "title": "Sudan says army clashing with RSF fighters who crossed border from Ethiopia",
+      "summary": "Sudan's army says it thwarted an RSF cross-border attack near the Ethiopian border, escalating tensions in the region.",
+      "url": "https://www.aljazeera.com/news/2026/12/25/sudan-says-army-clashing-with-rsf-fighters-who-crossed-border-from-ethiopia?traffic_source=rss"
     },
     {
       "scope": "world",
       "source": "BBC World",
       "time": "২৫ ডিসেম্বর",
-      "title": "Christmas Eve storm bring flight chaos and flood warnings to US",
+      "title": "Christmas Eve storms bring flight chaos and flood warnings to US",
       "summary": "Alongside travel disruption, flood warnings were in place for coastal areas of the US and Canada, including parts of Connecticut.",
       "url": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss"
     },
@@ -173,9 +173,9 @@ window.CATEGORY_NEWS = {
       "scope": "world",
       "source": "Al Jazeera",
       "time": "২৫ ডিসেম্বর",
-      "title": "Iran war live: US says Iran ‘lying’ about tankers hitting mines in Hormuz",
-      "summary": "Iran says 14 tankers have hit mines near the Strait of Hormuz in two days, but the US calls the reports false.",
-      "url": "https://www.aljazeera.com/news/liveblog/2026/12/25/iran-war-live-us-says-iran-lying-about-tankers-hitting-mines-in-hormuz?traffic_source=rss"
+      "title": "Israel finds its military most likely killed captive soldier in Gaza",
+      "summary": "Sergeant Tamir Nimrodi was killed on October 9, 2023, during indiscriminate bombing of Gaza by Israeli forces.",
+      "url": "https://www.aljazeera.com/news/2026/12/25/israeli-army-probe-finds-it-killed-its-own-soldier-in-gaza?traffic_source=rss"
     },
     {
       "scope": "world",
@@ -189,9 +189,9 @@ window.CATEGORY_NEWS = {
       "scope": "world",
       "source": "Al Jazeera",
       "time": "২৫ ডিসেম্বর",
-      "title": "In call with Macron, Iranian president rejects cyberattack accusations",
-      "summary": "French president urges Tehran to stop 'hostile actions' as Paris blames the IRGC for hacks on supermarket fridges.",
-      "url": "https://www.aljazeera.com/news/2026/12/24/in-call-with-macron-iranian-president-rejects-cyberattack-accusations?traffic_source=rss"
+      "title": "The language of Jesus, on the lips of Syria’s children",
+      "summary": "In Syria's mountains, Christians and Muslims are striving to keep their shared language alive.",
+      "url": "https://www.aljazeera.com/features/longform/2026/12/25/the-language-of-jesus-on-the-lips-of-syrias-children?traffic_source=rss"
     },
     {
       "scope": "world",
@@ -205,9 +205,9 @@ window.CATEGORY_NEWS = {
       "scope": "world",
       "source": "Al Jazeera",
       "time": "২৫ ডিসেম্বর",
-      "title": "Libya’s eastern commander hands military command to son in succession move",
-      "summary": "Eastern Libya's military commander Khalifa Haftar has handed control of the armed forces to his son, Saddam Haftar.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/25-12-clip-libya-khalifa-haftar-saddam-haftar?traffic_source=rss"
+      "title": "Syrians celebrate Christmas amid instability",
+      "summary": "Christian Syrians celebrate Christmas in Damascus, hoping for peace and stability",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/syrians-celebrate-christmas-amid-instability?traffic_source=rss"
     },
     {
       "scope": "world",
@@ -221,9 +221,9 @@ window.CATEGORY_NEWS = {
       "scope": "world",
       "source": "Al Jazeera",
       "time": "২৫ ডিসেম্বর",
-      "title": "What’s behind the $1 trillion US holiday shopping spree?",
-      "summary": "US spending surges 5 percent this holiday season despite persistent concerns about affordability and inflation.",
-      "url": "https://www.aljazeera.com/economy/2026/12/24/whats-behind-the-record-1-trillion-us-holiday-shopping-spree?traffic_source=rss"
+      "title": "Trump set to sign bill seeking AI chip curbs on China: What we know",
+      "summary": "The US president says he will sign into law a sweeping overhaul of export controls prompted by the Nvidia scandal.",
+      "url": "https://www.aljazeera.com/news/2026/12/25/trump-set-to-sign-bill-seeking-ai-chip-curbs-on-china-what-we-know?traffic_source=rss"
     }
   ],
   "অর্থনীতি": [
@@ -329,6 +329,38 @@ window.CATEGORY_NEWS = {
       "scope": "world",
       "source": "BBC Sport",
       "time": "২৫ ডিসেম্বর",
+      "title": "The 26 best sports photos of 2026 - and the stories behind them",
+      "summary": "How exactly do you photograph cars racing at 200mph? Why is getting drenched sometimes part of the job? And which of these images needed five hours of editing?",
+      "url": "https://www.bbc.co.uk/sport/articles/cq0k667pn4lmo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "scope": "local",
+      "source": "The Daily Star",
+      "time": "২৫ ডিসেম্বর",
+      "title": "'Don't get attracted to records': Kishan on breaking Rizwan's 1,326-run mark",
+      "summary": "\"Today it is me, tomorrow it can be anyone. So, I mean, it doesn't, it doesn't get, I don't get attracted to records, to be honest,\" he said.",
+      "url": "https://www.thedailystar.net/sports/cricket/news/dont-get-attracted-records-kishan-breaking-rizwans-1326-run-mark-4369336"
+    },
+    {
+      "scope": "world",
+      "source": "BBC Sport",
+      "time": "২৫ ডিসেম্বর",
+      "title": "Tribe out of tour after Christmas Eve eye surgery",
+      "summary": "Asa Tribe is out of the Boxing Day Test and the rest of England’s tour of South Africa after having an eye operation on Christmas Eve.",
+      "url": "https://www.bbc.co.uk/sport/cricket/articles/c6jrr4rx7nxgo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "scope": "local",
+      "source": "The Daily Star",
+      "time": "২৫ ডিসেম্বর",
+      "title": "Could Vinicius be heading to Arsenal in January?",
+      "summary": "Arsenal could revive their interest in Real Madrid forward Vinicius Junior in January, with the Spanish giants reportedly open to negotiating a move for the Bra",
+      "url": "https://www.thedailystar.net/sports/football/news/could-vinicius-be-heading-arsenal-january-4369321"
+    },
+    {
+      "scope": "world",
+      "source": "BBC Sport",
+      "time": "২৫ ডিসেম্বর",
       "title": "Who will be football's winners and losers in 2027? BBC Sport predictions",
       "summary": "BBC Sport predict who will be the big winners and losers this season in the Premier League, WSL, Europe and Women's World Cup.",
       "url": "https://www.bbc.co.uk/sport/football/articles/c6pqr0xz1zzeo?at_medium=RSS&at_campaign=rss"
@@ -337,25 +369,25 @@ window.CATEGORY_NEWS = {
       "scope": "local",
       "source": "The Daily Star",
       "time": "২৫ ডিসেম্বর",
-      "title": "South Africa seek Test rebound against England at Centurion",
-      "summary": "England have not lost a Test series in South Africa since January 2000 and can make it five tours to the country without a series defeat if they replicate the f",
-      "url": "https://www.thedailystar.net/sports/cricket/news/south-africa-seek-test-rebound-against-england-centurion-4369091"
+      "title": "From chasing trophies to fearing the drop, Man Utd face mental battle",
+      "summary": "Manchester United's players are accustomed to the pressure of challenging for trophies, but the fear of relegation presents a different psychological challenge ",
+      "url": "https://www.thedailystar.net/sports/football/news/chasing-trophies-fearing-the-drop-man-utd-face-mental-battle-4369306"
     },
     {
       "scope": "world",
       "source": "BBC Sport",
       "time": "২৫ ডিসেম্বর",
-      "title": "Briton Cameron outpoints Mayer in enthralling title rematch",
-      "summary": "Britain's Chantelle Cameron outpoints American rival Mikaela Mayer for a second time in an enthralling contest in Dubai to retain her unified light-middleweight",
-      "url": "https://www.bbc.co.uk/sport/boxing/articles/cmdxxvdy1l2vo?at_medium=RSS&at_campaign=rss"
+      "title": "BBC Sport's big cricket quiz of the year",
+      "summary": "Test your knowledge with BBC Sport's big cricket quiz of 2026.",
+      "url": "https://www.bbc.co.uk/sport/cricket/articles/cmx22k71ngggo?at_medium=RSS&at_campaign=rss"
     },
     {
       "scope": "local",
       "source": "The Daily Star",
       "time": "২৫ ডিসেম্বর",
-      "title": "D3’s low-scoring trend continues as Citizens Bank defend 145",
-      "summary": "Mahmudullah (21 off 20 balls) and Abdul Gaffar Saqlain (35 off 25) then added 46 runs for the sixth wicket to take Acme past the 100-run mark. However, their ef",
-      "url": "https://www.thedailystar.net/sports/cricket/news/d3s-low-scoring-trend-continues-citizens-bank-defend-145-4369036"
+      "title": "15 years at Atletico, 347 wins, but what's next for Simeone?",
+      "summary": "Diego Simeone marked 15 years in charge of Atletico Madrid last Wednesday with more victories than any other coach in LaLiga history, yet there is a growing deb",
+      "url": "https://www.thedailystar.net/sports/football/news/15-years-atletico-347-wins-whats-next-simeone-4369291"
     },
     {
       "scope": "world",
@@ -369,57 +401,25 @@ window.CATEGORY_NEWS = {
       "scope": "local",
       "source": "The Daily Star",
       "time": "২৫ ডিসেম্বর",
-      "title": "Kishan’s 82 leads India to T20 series win over Sri Lanka",
-      "summary": "Left-handed Kishan's 54-ball knock, laced with seven fours and two sixes, guided India to 191-8 after being invited to bat in Cuttack. Sri Lanka managed just 16",
-      "url": "https://www.thedailystar.net/sports/cricket/news/kishans-82-leads-india-t20-series-win-over-sri-lanka-4368906"
+      "title": "‘Extremely proud’: Latham savours entry into exclusive club",
+      "summary": "New Zealand captain Tom Latham said Friday he was proud of his resilience on the eve of becoming only the seventh Black Caps player to appear in 100 Tests.",
+      "url": "https://www.thedailystar.net/sports/cricket/news/extremely-proud-latham-savours-entry-exclusive-club-4369286"
     },
     {
       "scope": "world",
       "source": "BBC Sport",
       "time": "২৫ ডিসেম্বর",
-      "title": "Draper won't make injury comeback in Australia",
-      "summary": "Jack Draper decides against making a January comeback from injury at Australian Open.",
-      "url": "https://www.bbc.co.uk/sport/tennis/articles/cqj66kwld70do?at_medium=RSS&at_campaign=rss"
+      "title": "What is it like to play sport on Christmas Day?",
+      "summary": "The NBA and NFL both have long-standing traditions of hosting matches on Christmas Day.",
+      "url": "https://www.bbc.co.uk/sport/articles/cqrmm2m1422jo?at_medium=RSS&at_campaign=rss"
     },
     {
       "scope": "local",
       "source": "The Daily Star",
       "time": "২৫ ডিসেম্বর",
-      "title": "17 years since chase master Kohli’s first international hundred",
-      "summary": "Seventeen years ago today, on December 24, 2009, Eden Gardens witnessed the first chapter in the story of one of international cricket’s most prolific century-m",
-      "url": "https://www.thedailystar.net/sports/cricket/news/17-years-chase-master-kohlis-first-international-hundred-4368871"
-    },
-    {
-      "scope": "world",
-      "source": "BBC Sport",
-      "time": "২৫ ডিসেম্বর",
-      "title": "Take on BBC Sport's Christmas crossword",
-      "summary": "All I want for Christmas is... 29 across. Welcome to BBC Sport's Christmas crossword. There are 30 answers to get.",
-      "url": "https://www.bbc.co.uk/sport/articles/c5y44l9vk09yo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "scope": "local",
-      "source": "The Daily Star",
-      "time": "২৫ ডিসেম্বর",
-      "title": "Out of Tempo: D3 mirrors T20I struggles",
-      "summary": "Litton Das's laboured 35 off 38 balls for Walton in the afternoon match of the D3 Trophy T20 at the Sher-e-Bangla National Cricket Stadium in Mirpur on Thursday",
-      "url": "https://www.thedailystar.net/sports/cricket/news/out-tempo-d3-mirrors-t20i-struggles-4368851"
-    },
-    {
-      "scope": "world",
-      "source": "BBC Sport",
-      "time": "২৫ ডিসেম্বর",
-      "title": "Barry to remain with England as Ipswich move off",
-      "summary": "Anthony Barry will remain as England assistant manager after talks for him to become the new Ipswich Town head coach were ended.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c674480gm220o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "scope": "local",
-      "source": "The Daily Star",
-      "time": "২৫ ডিসেম্বর",
-      "title": "Nine maidens and a hattrick: Kerala's Sajana shatters Bedi, Simmons' world record",
-      "summary": "Kerala all-rounder Sajana Sajeevan etched her name into cricket’s record books on Wednesday in India’s Senior Women’s One-Day Trophy, becoming the first bowler ",
-      "url": "https://www.thedailystar.net/sports/cricket/news/nine-maidens-and-hattrick-keralas-sajana-shatters-bedi-simmons-world-record-4368836"
+      "title": "What to watch on TV today (25 Dec, 2026)",
+      "summary": "Get all the sporting schedule on TV.",
+      "url": "https://www.thedailystar.net/sports/more-sports/news/what-watch-tv-today-25-dec-2026-4369281"
     }
   ],
   "প্রযুক্তি ও এআই": [
@@ -547,7 +547,7 @@ window.FALLBACK_GITHUB_REPOS = [
   {
     "name": "xuliang2024/lowb",
     "lang": "TypeScript",
-    "stars": "1.1k",
+    "stars": "1.2k",
     "desc": "AI 订阅卡网比价、自助小店行情与 API 中转站监控雷达（lowb.cc）：聚合 1,400+ 卡网/发卡站 39,500+ 商品报价，对比 ChatGPT Plus/Pro、Claude、Gemini、Grok、Cursor 有货最低价、90 天价格历史与 170+ API ",
     "url": "https://github.com/xuliang2024/lowb"
   },
@@ -573,18 +573,18 @@ window.FALLBACK_GITHUB_REPOS = [
     "url": "https://github.com/bharinosha/espectre"
   },
   {
+    "name": "MassLab-SII/WorldAAKit",
+    "lang": "Python",
+    "stars": "727",
+    "desc": "WorldAA's unified evaluation toolkit for world models, spanning visual understanding, video generation, interactive world response, and robo",
+    "url": "https://github.com/MassLab-SII/WorldAAKit"
+  },
+  {
     "name": "onuncapca1973/patchmind-free-api-for-blender",
     "lang": "Code",
     "stars": "718",
     "desc": "Free AI for Blender that edits only what you select: draw a region, pick faces or click an object to retexture, restyle, sculpt or swap it. ",
     "url": "https://github.com/onuncapca1973/patchmind-free-api-for-blender"
-  },
-  {
-    "name": "MassLab-SII/WorldAAKit",
-    "lang": "Python",
-    "stars": "698",
-    "desc": "WorldAA's unified evaluation toolkit for world models, spanning visual understanding, video generation, interactive world response, and robo",
-    "url": "https://github.com/MassLab-SII/WorldAAKit"
   },
   {
     "name": "joranemla/reverse-api-engineer",
