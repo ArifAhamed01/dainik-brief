@@ -39,9 +39,9 @@ const showToast = (msg) => {
   }, 2400);
 };
 
-const formatBnDate = () => {
+const formatBnDate = (d = new Date()) => {
   try {
-    return new Intl.DateTimeFormat('bn-BD', { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' }).format(new Date());
+    return new Intl.DateTimeFormat('bn-BD', { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' }).format(d);
   } catch {
     return 'শনিবার, ১৯ ডিসেম্বর ২০২৬';
   }
@@ -91,10 +91,10 @@ const state = {
   activePage: 'home',
   homeScope: 'all',
   activeCategory: 'বাংলাদেশ',
-  weather: readCache('daily_brief_weather_cache', WEATHER_TTL_MS) || window.FALLBACK_WEATHER,
+  weather: readCache('daily_brief_weather_cache', WEATHER_TTL_MS) || null,
   customSources: safeGetStorage('daily_brief_sources', []),
   customNews: [],
-  githubRepos: readCache('daily_brief_gh_cache', GITHUB_TTL_MS) || window.FALLBACK_GITHUB_REPOS,
+  githubRepos: readCache('daily_brief_gh_cache_v2', GITHUB_TTL_MS) || window.FALLBACK_GITHUB_REPOS,
   aiNews: (window.CATEGORY_NEWS['প্রযুক্তি ও এআই'] || []).slice(0, 10),
   darkMode: safeGetStorage('daily_brief_dark', false),
 };
@@ -165,6 +165,7 @@ const computeWeatherAdvice = (w) => {
 
 const renderWeather = () => {
   const w = state.weather;
+  if (!w) return;
   const adv = computeWeatherAdvice(w);
 
   document.getElementById('weather-location').textContent = w.location;
@@ -204,6 +205,7 @@ const renderWeather = () => {
     rwBadge.classList.add('hidden');
   }
 
+  document.getElementById('card-clothing').classList.remove('hidden');
   document.getElementById('icon-clothing').textContent = adv.clothing.icon;
   document.getElementById('verdict-clothing').textContent = adv.clothing.verdict;
   document.getElementById('reason-clothing').textContent = adv.clothing.reason;
@@ -227,17 +229,18 @@ const renderWeather = () => {
   }).join('');
 };
 
+// Keep the last real reading; never show made-up numbers.
+const showWeatherFailed = () => {
+  if (state.weather) { renderWeather(); return; }
+  document.getElementById('weather-source-badge').textContent = 'সংযোগ নেই';
+  document.getElementById('weather-condition').textContent = 'আবহাওয়া পাওয়া যায়নি';
+};
+
 const renderNewsCard = (item, idx = 0) => {
-  const isLocal = item.scope === 'local';
-  const scopeBadge = isLocal
-    ? 'bg-emerald-50 text-emerald-700 dark:bg-emerald-950/50 dark:text-emerald-300'
-    : 'bg-indigo-50 text-indigo-700 dark:bg-indigo-950/50 dark:text-indigo-300';
-  const scopeText = isLocal ? 'বাংলাদেশ' : 'আন্তর্জাতিক';
   const href = escapeHtml(safeUrl(item.url));
   return `
     <article class="rounded-2xl bg-white dark:bg-slate-900 border border-slate-200/80 dark:border-slate-800 p-4 hover:border-slate-300 dark:hover:border-slate-700 transition animate-in-card" style="animation-delay:${Math.min(idx * 20, 180)}ms">
       <div class="flex items-center flex-wrap gap-1.5 mb-1.5 text-[11px]">
-        <span class="px-2 py-0.5 rounded-full font-semibold ${scopeBadge}">${scopeText}</span>
         <span class="font-medium text-slate-600 dark:text-slate-300">${escapeHtml(item.source)}</span>
         <span class="ml-auto text-slate-400">${escapeHtml(item.time)}</span>
       </div>
@@ -336,11 +339,63 @@ const renderTechPage = () => {
   document.getElementById('ai-news-list').innerHTML = state.aiNews.map((n, i) => renderNewsCard(n, i)).join('');
 };
 
+const fetchBriefFile = async (name) => {
+  const res = await fetch(`./data/briefs/${name}.json`, { cache: 'no-cache' });
+  if (!res.ok) throw new Error(`Brief ${name}: ${res.status}`);
+  return res.json();
+};
+
+const renderBrief = (brief) => {
+  const today = new Intl.DateTimeFormat('en-CA', { timeZone: 'Asia/Dhaka' }).format(new Date());
+  const dateText = formatBnDate(new Date(`${brief.date}T12:00:00`));
+  const failed = brief.sources.filter((s) => !s.ok);
+  document.getElementById('brief-title').textContent = brief.date === today ? `আজকের ব্রিফ — ${dateText}` : `ব্রিফ — ${dateText}`;
+  document.getElementById('brief-content').innerHTML = `
+    <div class="rounded-2xl p-3.5 border bg-sky-50/70 border-sky-200/80 dark:bg-sky-950/30 dark:border-sky-900/60">
+      <p class="text-[11px] font-semibold text-sky-700 dark:text-sky-400">সেরা জিনিস</p>
+      <p class="text-sm font-bold text-slate-900 dark:text-white mt-0.5">${escapeHtml(brief.headline)}</p>
+    </div>
+    ${brief.items.map((item) => {
+      const href = escapeHtml(safeUrl(item.url));
+      return `
+    <article class="rounded-2xl bg-white dark:bg-slate-900 border border-slate-200/80 dark:border-slate-800 p-4 hover:border-slate-300 dark:hover:border-slate-700 transition animate-in-card">
+      <p class="mb-1.5 text-[11px] font-medium text-slate-600 dark:text-slate-300">${escapeHtml(item.source)}</p>
+      <h3 class="text-[15px] font-bold leading-snug text-slate-900 dark:text-slate-50">
+        <a href="${href}" target="_blank" rel="noopener noreferrer" class="hover:underline underline-offset-2">${escapeHtml(item.name)}</a>
+      </h3>
+      <p class="mt-1.5 text-xs text-slate-600 dark:text-slate-400 leading-relaxed">${escapeHtml(item.what)}</p>
+      <p class="mt-1.5 text-xs text-slate-600 dark:text-slate-400 leading-relaxed"><strong class="font-semibold text-slate-800 dark:text-slate-200">কেন কাজের:</strong> ${escapeHtml(item.why)}</p>
+      <div class="mt-2 flex justify-end">
+        <a href="${href}" target="_blank" rel="noopener noreferrer" class="text-xs font-semibold text-slate-500 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white transition">মূল লিংক →</a>
+      </div>
+    </article>`;
+    }).join('')}
+    ${failed.length ? `<p class="text-xs text-amber-700 dark:text-amber-400">পড়া যায়নি: ${failed.map((s) => `${escapeHtml(s.name)} (${escapeHtml(s.note)})`).join(', ')}</p>` : ''}`;
+};
+
+const loadBrief = async (name = 'latest') => {
+  state.briefName = name;
+  try {
+    const [brief, index] = await Promise.all([fetchBriefFile(name), fetchBriefFile('index')]);
+    if (state.briefName !== name) return;  // a newer click won
+    renderBrief(brief);
+    const box = document.getElementById('brief-archive');
+    box.innerHTML = index.map((b) => `
+      <button type="button" data-brief="${escapeHtml(b.date)}" ${b.date === brief.date ? 'aria-current="true"' : ''} class="block w-full p-3.5 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200/80 dark:border-slate-800 hover:border-slate-300 dark:hover:border-slate-700 transition" style="text-align:left">
+        <span class="block text-xs font-semibold text-slate-800 dark:text-slate-100">${formatBnDate(new Date(`${b.date}T12:00:00`))}</span>
+        <span class="block mt-0.5 text-xs text-slate-600 dark:text-slate-400 leading-relaxed">${escapeHtml(b.headline)}</span>
+      </button>`).join('');
+    box.querySelectorAll('button').forEach((btn) => btn.addEventListener('click', () => { loadBrief(btn.dataset.brief); window.scrollTo(0, 0); }));
+  } catch {
+    if (state.briefName !== name) return;
+    document.getElementById('brief-content').innerHTML = '<p class="rounded-2xl bg-white dark:bg-slate-900 border border-dashed border-slate-300 dark:border-slate-700 p-8 text-center text-sm font-semibold">ব্রিফ লোড হয়নি। একটু পরে আবার চেষ্টা করুন।</p>';
+  }
+};
+
 const switchPage = (page) => {
   state.activePage = page;
-  document.getElementById('page-home').classList.toggle('hidden', page !== 'home');
-  document.getElementById('page-categories').classList.toggle('hidden', page !== 'categories');
-  document.getElementById('page-tech').classList.toggle('hidden', page !== 'tech');
+  ['home', 'categories', 'tech', 'brief'].forEach((p) => document.getElementById(`page-${p}`).classList.toggle('hidden', page !== p));
+  if (page === 'brief') loadBrief();
 
   document.querySelectorAll('.page-tab').forEach((btn) => {
     btn.className = btn.dataset.page === page
@@ -358,19 +413,13 @@ const fetchOpenMeteo = async (lat, lon, label, fromGps = false) => {
   const daily = data.daily;
   const info = wmoToInfo(cur.weather_code);
   const now = new Date();
-  const nowHour = now.getHours();
 
+  const fromHour = new Date(now);
+  fromHour.setMinutes(0, 0, 0);
   const hourly = [];
-  for (let i = 0; i < data.hourly.time.length; i++) {
+  for (let i = 0; i < data.hourly.time.length && hourly.length < 12; i++) {
     const t = new Date(data.hourly.time[i]);
-    if (t.getDate() === now.getDate() && t.getHours() >= nowHour && hourly.length < 12) {
-      hourly.push({ hour: t.getHours(), temp: Math.round(data.hourly.temperature_2m[i]), rain: Math.round(data.hourly.precipitation_probability[i] ?? 0), code: data.hourly.weather_code[i] });
-    }
-  }
-  if (hourly.length < 8) {
-    for (let i = 0; i < Math.min(12, data.hourly.time.length); i++) {
-      const t = new Date(data.hourly.time[i]);
-      if (hourly.length >= 12) break;
+    if (t >= fromHour) {
       hourly.push({ hour: t.getHours(), temp: Math.round(data.hourly.temperature_2m[i]), rain: Math.round(data.hourly.precipitation_probability[i] ?? 0), code: data.hourly.weather_code[i] });
     }
   }
@@ -406,7 +455,7 @@ const detectAndFetchWeather = (force = false) => {
   }
   document.getElementById('weather-source-badge').textContent = 'আপডেট হচ্ছে…';
   if (!navigator.geolocation) {
-    fetchOpenMeteo(23.8103, 90.4125, 'ঢাকা, বাংলাদেশ').catch(() => { state.weather = window.FALLBACK_WEATHER; renderWeather(); });
+    fetchOpenMeteo(23.8103, 90.4125, 'ঢাকা, বাংলাদেশ').catch(() => { showWeatherFailed(); });
     return;
   }
   navigator.geolocation.getCurrentPosition(
@@ -420,10 +469,10 @@ const detectAndFetchWeather = (force = false) => {
           city = [g.city || g.locality, g.countryName].filter(Boolean).join(', ') || city;
         }
       } catch {}
-      try { await fetchOpenMeteo(latitude, longitude, city, true); } catch { state.weather = window.FALLBACK_WEATHER; renderWeather(); }
+      try { await fetchOpenMeteo(latitude, longitude, city, true); } catch { showWeatherFailed(); }
     },
     async () => {
-      try { await fetchOpenMeteo(23.8103, 90.4125, 'ঢাকা, বাংলাদেশ'); } catch { state.weather = window.FALLBACK_WEATHER; renderWeather(); }
+      try { await fetchOpenMeteo(23.8103, 90.4125, 'ঢাকা, বাংলাদেশ'); } catch { showWeatherFailed(); }
     },
     { timeout: 6500, maximumAge: 600000 }
   );
@@ -431,7 +480,7 @@ const detectAndFetchWeather = (force = false) => {
 
 const fetchLiveGitHubTrending = async (force = false) => {
   if (!force) {
-    const cached = readCache('daily_brief_gh_cache', GITHUB_TTL_MS);
+    const cached = readCache('daily_brief_gh_cache_v2', GITHUB_TTL_MS);
     if (cached) {
       state.githubRepos = cached;
       renderTechPage();
@@ -440,18 +489,20 @@ const fetchLiveGitHubTrending = async (force = false) => {
   }
   try {
     const since = new Date(Date.now() - 30 * 86400000).toISOString().slice(0, 10);
-    const res = await fetch(`https://api.github.com/search/repositories?q=topic:ai+created:>${since}&sort=stars&order=desc&per_page=10`);
+    const res = await fetch(`https://api.github.com/search/repositories?q=topic:ai+created:>${since}&sort=stars&order=desc&per_page=30`);
     if (!res.ok) return;
     const data = await res.json();
-    if (!Array.isArray(data.items) || data.items.length < 5) return;
-    state.githubRepos = data.items.map((r) => ({
+    // Same rule as is_organic() in scripts/update_data.py: copycats with bought stars have almost no forks.
+    const organic = (data.items || []).filter((r) => r.stargazers_count < 50 || r.forks_count * 20 >= r.stargazers_count).slice(0, 10);
+    if (organic.length < 5) return;
+    state.githubRepos = organic.map((r) => ({
       name: r.full_name,
       lang: r.language || 'Code',
       stars: r.stargazers_count >= 1000 ? `${(r.stargazers_count / 1000).toFixed(1)}k` : String(r.stargazers_count),
       desc: r.description || 'নতুন ট্রেন্ডিং AI ওপেন-সোর্স প্রজেক্ট।',
       url: r.html_url,
     }));
-    writeCache('daily_brief_gh_cache', state.githubRepos);
+    writeCache('daily_brief_gh_cache_v2', state.githubRepos);
     renderTechPage();
   } catch {}
 };
@@ -514,18 +565,20 @@ const renderSavedSourcesList = () => {
 
 const buildWhatsAppText = () => {
   const w = state.weather;
-  const adv = computeWeatherAdvice(w);
   const localTop = (window.CATEGORY_NEWS['বাংলাদেশ'] || []).slice(0, 3);
   const worldTop = (window.CATEGORY_NEWS['আন্তর্জাতিক'] || []).slice(0, 3);
-  const lines = [
-    `📰 দৈনিক ব্রিফ — ${formatBnDate()}`,
-    `📍 ${w.location}: ${toBn(Math.round(w.currentTemp))}°C (${w.condition})`,
-    `• সর্বোচ্চ/সর্বনিম্ন: ${toBn(Math.round(w.highTemp))}°/${toBn(Math.round(w.lowTemp))}°`,
-    `• পোশাক: ${adv.clothing.verdict}`,
-  ];
-  if (adv.hasRain) {
-    lines.push(`• ছাতা: ${adv.umbrella.verdict}`);
-    lines.push(`• বৃষ্টির সময়: ${adv.rainWindowText}`);
+  const lines = [`📰 দৈনিক ব্রিফ — ${formatBnDate()}`];
+  if (w) {
+    const adv = computeWeatherAdvice(w);
+    lines.push(
+      `📍 ${w.location}: ${toBn(Math.round(w.currentTemp))}°C (${w.condition})`,
+      `• সর্বোচ্চ/সর্বনিম্ন: ${toBn(Math.round(w.highTemp))}°/${toBn(Math.round(w.lowTemp))}°`,
+      `• পোশাক: ${adv.clothing.verdict}`,
+    );
+    if (adv.hasRain) {
+      lines.push(`• ছাতা: ${adv.umbrella.verdict}`);
+      lines.push(`• বৃষ্টির সময়: ${adv.rainWindowText}`);
+    }
   }
   lines.push('', '🇧🇩 বাংলাদেশ (প্রধান ৩টি):', ...localTop.map((n, i) => `${toBn(i + 1)}. ${n.title} (${n.source})`));
   lines.push('', '🌍 আন্তর্জাতিক (প্রধান ৩টি):', ...worldTop.map((n, i) => `${toBn(i + 1)}. ${n.title} (${n.source})`));
@@ -573,6 +626,7 @@ const init = () => {
     icon.classList.add('animate-spin');
     detectAndFetchWeather(true);
     fetchLiveGitHubTrending(true);
+    if (state.activePage === 'brief') loadBrief();
     for (const s of state.customSources) await fetchCustomFeed(s);
     setTimeout(() => icon.classList.remove('animate-spin'), 700);
     showToast('তথ্য আপডেট করা হয়েছে');

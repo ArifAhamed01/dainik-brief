@@ -5,12 +5,16 @@ Uses only Python standard library so no pip installs are required.
 
 import datetime
 import html
+import http.client
 import json
 import os
 import re
-import urllib.error
+import sys
 import urllib.request
 import xml.etree.ElementTree as ET
+from pathlib import Path
+
+from validate_data import _extract_json_block
 
 USER_AGENT = "DainikBriefBot/1.0 (+https://github.com/ArifAhamed01/dainik-brief)"
 DATA_FILE = "data.js"
@@ -35,7 +39,7 @@ FEEDS = {
     ],
     "প্রযুক্তি ও এআই": [
         ("TechCrunch AI", "world", "https://techcrunch.com/category/artificial-intelligence/feed/"),
-        ("The Verge", "world", "https://www.theverge.com/rss/index.xml"),
+        ("The Verge", "world", "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml"),
     ],
 }
 
@@ -47,11 +51,11 @@ BN_MONTHS = {
 }
 
 
-def strip_html(text: str) -> str:
+def strip_html(text: str, limit: int = 160) -> str:
     cleaned = re.sub(r"<[^>]+>", " ", text or "")
     cleaned = html.unescape(cleaned)
     cleaned = re.sub(r"\s+", " ", cleaned).strip()
-    return cleaned[:160]
+    return cleaned[:limit]
 
 
 def fetch_url(url: str, headers=None, timeout: int = 12) -> bytes:
@@ -107,21 +111,16 @@ def parse_rss(xml_bytes: bytes, source: str, scope: str, limit: int = 6):
     return items
 
 
-def load_existing_weather():
-    if not os.path.exists(DATA_FILE):
-        return None
-    raw = open(DATA_FILE, "r", encoding="utf-8").read()
-    m = re.search(
-        r"window\.FALLBACK_WEATHER\s*=\s*(\{.*?\});\s*window\.CATEGORY_NEWS",
-        raw,
-        flags=re.S,
-    )
-    return m.group(1) if m else None
+def is_organic(repo) -> bool:
+    """Copycat repos with bought stars have almost no forks."""
+    stars = repo.get("stargazers_count", 0)
+    # shortcut: 5% fork ratio, also drops a few real repos; tune if the list gets short
+    return stars < 50 or repo.get("forks_count", 0) * 20 >= stars
 
 
 def fetch_github_trending():
     since = (datetime.date.today() - datetime.timedelta(days=30)).isoformat()
-    url = f"https://api.github.com/search/repositories?q=topic:ai+created:>{since}&sort=stars&order=desc&per_page=10"
+    url = f"https://api.github.com/search/repositories?q=topic:ai+created:>{since}&sort=stars&order=desc&per_page=30"
     headers = {"User-Agent": USER_AGENT, "Accept": "application/vnd.github+json"}
     token = os.environ.get("GITHUB_TOKEN")
     if token:
@@ -129,7 +128,7 @@ def fetch_github_trending():
 
     data = json.loads(fetch_url(url, headers=headers).decode("utf-8"))
     repos = []
-    for r in data.get("items", [])[:10]:
+    for r in [r for r in data.get("items", []) if is_organic(r)][:10]:
         stars = r.get("stargazers_count", 0)
         stars_str = f"{stars / 1000:.1f}k" if stars >= 1000 else str(stars)
         repos.append({
@@ -143,24 +142,9 @@ def fetch_github_trending():
 
 
 def main():
-    weather_block = load_existing_weather()
-    if not weather_block:
-        weather_block = json.dumps({
-            "location": "ঢাকা, বাংলাদেশ",
-            "isLive": False,
-            "currentTemp": 20,
-            "feelsLike": 20,
-            "highTemp": 23,
-            "lowTemp": 12,
-            "humidity": 59,
-            "windKmh": 8,
-            "condition": "আংশিক রোদ",
-            "emoji": "⛅",
-            "sunrise": "০৬:৩৫",
-            "sunset": "১৭:১৫",
-            "hourly": [],
-        }, ensure_ascii=False, indent=2)
-
+    existing = Path(DATA_FILE).read_text(encoding="utf-8")
+    old_news = _extract_json_block(existing, "CATEGORY_NEWS") or {}
+    fetched = 0
     category_news = {}
     for category, sources in FEEDS.items():
         collected = []
@@ -174,7 +158,7 @@ def main():
                     if key not in seen_titles:
                         seen_titles.add(key)
                         collected.append(item)
-            except (urllib.error.URLError, ET.ParseError, TimeoutError) as exc:
+            except (OSError, http.client.HTTPException, ET.ParseError) as exc:
                 print(f"[WARN] Failed feed {source_name} ({url}): {exc}")
         if collected:
             # Interleave by position so every source gets a share of the 12 slots.
@@ -183,10 +167,13 @@ def main():
                 item["_rank"] = seen_per_source[item["source"]] = seen_per_source.get(item["source"], -1) + 1
             collected.sort(key=lambda x: x.pop("_rank"))
             category_news[category] = collected[:12]
+            fetched += 1
+        elif category in old_news:
+            print(f"[WARN] No fresh news for {category}; keeping the previous items.")
+            category_news[category] = old_news[category]
 
-    if len(category_news) < 3:
-        print("[WARN] Too few categories fetched; keeping existing data.js unchanged.")
-        return
+    if fetched < 3:
+        sys.exit("[FAIL] Too few categories fetched; keeping existing data.js unchanged.")
 
     try:
         repos = fetch_github_trending()
@@ -198,8 +185,6 @@ def main():
     out = [
         f"// Auto-updated by GitHub Actions on {updated_utc}",
         "",
-        f"window.FALLBACK_WEATHER = {weather_block};",
-        "",
         f"window.CATEGORY_NEWS = {json.dumps(category_news, ensure_ascii=False, indent=2)};",
         "",
     ]
@@ -207,7 +192,6 @@ def main():
         out.append(f"window.FALLBACK_GITHUB_REPOS = {json.dumps(repos, ensure_ascii=False, indent=2)};")
         out.append("")
     else:
-        existing = open(DATA_FILE, "r", encoding="utf-8").read()
         gh_match = re.search(r"(window\.FALLBACK_GITHUB_REPOS\s*=\s*\[.*?\];)", existing, flags=re.S)
         if gh_match:
             out.append(gh_match.group(1))

@@ -1,0 +1,54 @@
+name: Daily Brief
+
+on:
+  schedule:
+    - cron: '17 23 * * *' # 05:17 in Dhaka; scheduled runs here start an hour or more late
+  workflow_dispatch:
+
+# Shared with update-news.yml so the two never push at the same time.
+concurrency:
+  group: update-daily-news
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+env:
+  OLLAMA_VERSION: v0.40.26
+  OLLAMA_SHA256: af4d3fd9162092b20626fcf1c28903d45fffe4b32a58a10343121467122a802d
+  BRIEF_MODEL: gemma4:e4b
+
+jobs:
+  brief:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install Ollama
+        run: |
+          curl -fsSL --retry 3 -o "$RUNNER_TEMP/ollama.tar.zst" "https://github.com/ollama/ollama/releases/download/$OLLAMA_VERSION/ollama-linux-amd64.tar.zst"
+          echo "$OLLAMA_SHA256  $RUNNER_TEMP/ollama.tar.zst" | sha256sum -c
+          mkdir "$RUNNER_TEMP/ollama"
+          tar --zstd -xf "$RUNNER_TEMP/ollama.tar.zst" -C "$RUNNER_TEMP/ollama" --exclude='*cuda*' --exclude='*vulkan*'
+          rm "$RUNNER_TEMP/ollama.tar.zst"
+      - name: Download the model
+        run: |
+          nohup "$RUNNER_TEMP/ollama/bin/ollama" serve > "$RUNNER_TEMP/ollama.log" 2>&1 &
+          curl -fsS --retry 20 --retry-delay 1 --retry-connrefused http://127.0.0.1:11434/api/version
+          curl -fsS http://127.0.0.1:11434/api/pull -d "{\"model\": \"$BRIEF_MODEL\", \"stream\": false}"
+      - name: Write the brief
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 scripts/daily_brief.py
+      - name: Commit and push
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/briefs
+          git diff --cached --quiet && exit 0
+          git commit -m "chore: daily brief"
+          git pull --rebase
+          git push

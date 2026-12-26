@@ -61,10 +61,11 @@
     </div>
 
     <div class="max-w-3xl mx-auto px-4 pb-2.5">
-      <nav aria-label="প্রধান নেভিগেশন" class="grid grid-cols-3 gap-1 p-1 rounded-2xl bg-slate-100 dark:bg-slate-900 border border-slate-200/60 dark:border-slate-800 text-xs sm:text-sm font-semibold">
+      <nav aria-label="প্রধান নেভিগেশন" class="grid grid-cols-4 gap-1 p-1 rounded-2xl bg-slate-100 dark:bg-slate-900 border border-slate-200/60 dark:border-slate-800 text-xs sm:text-sm font-semibold">
         <button type="button" data-page="home" class="page-tab py-2 rounded-xl transition bg-white dark:bg-slate-800 text-slate-900 dark:text-white shadow-sm">হোম (টপ ১৪)</button>
         <button type="button" data-page="categories" class="page-tab py-2 rounded-xl transition text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white">ক্যাটাগরি</button>
         <button type="button" data-page="tech" class="page-tab py-2 rounded-xl transition text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white">টেক আপডেট</button>
+        <button type="button" data-page="brief" class="page-tab py-2 rounded-xl transition text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white">আজকের ব্রিফ</button>
       </nav>
     </div>
   </header>
@@ -84,21 +85,21 @@
                 <span id="weather-source-badge" class="ml-1 px-1.5 py-0.5 text-[10px] rounded-full bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-400">ঢাকা (ডিফল্ট)</span>
               </button>
               <div class="mt-2.5 flex items-baseline gap-3">
-                <span id="weather-temp" class="text-5xl font-bold tracking-tight">২০°</span>
+                <span id="weather-temp" class="text-5xl font-bold tracking-tight">—</span>
                 <div>
-                  <p id="weather-condition" class="text-base font-semibold text-slate-800 dark:text-slate-100">আংশিক রোদ</p>
-                  <p id="weather-range" class="text-xs text-slate-500 dark:text-slate-400">সর্বোচ্চ ২৩° · সর্বনিম্ন ১২° · অনুভূত ২০°</p>
+                  <p id="weather-condition" class="text-base font-semibold text-slate-800 dark:text-slate-100">আবহাওয়া লোড হচ্ছে…</p>
+                  <p id="weather-range" class="text-xs text-slate-500 dark:text-slate-400"></p>
                 </div>
               </div>
             </div>
-            <div id="weather-emoji" class="text-4xl sm:text-5xl select-none shrink-0" aria-hidden="true">⛅</div>
+            <div id="weather-emoji" class="text-4xl sm:text-5xl select-none shrink-0" aria-hidden="true"></div>
           </div>
 
           <div class="mt-4 flex flex-wrap gap-x-5 gap-y-1.5 text-xs text-slate-600 dark:text-slate-400">
-            <span id="stat-humidity">আর্দ্রতা: ৫৯%</span>
-            <span id="stat-wind">বাতাস: ৮ কিমি/ঘণ্টা</span>
+            <span id="stat-humidity"></span>
+            <span id="stat-wind"></span>
             <span id="stat-rain-max" class="hidden">বৃষ্টির সম্ভাবনা: ০%</span>
-            <span id="stat-sun">সূর্যোদয় ০৬:৩৫ · সূর্যাস্ত ১৭:১৫</span>
+            <span id="stat-sun"></span>
           </div>
 
           <div id="advice-grid" class="mt-5 grid grid-cols-1 gap-3">
@@ -113,13 +114,13 @@
               </div>
             </div>
 
-            <div id="card-clothing" class="rounded-2xl p-3.5 border transition-colors bg-sky-50/70 border-sky-200/80 dark:bg-sky-950/30 dark:border-sky-900/60">
+            <div id="card-clothing" class="hidden rounded-2xl p-3.5 border transition-colors bg-sky-50/70 border-sky-200/80 dark:bg-sky-950/30 dark:border-sky-900/60">
               <div class="flex items-start gap-3">
                 <span id="icon-clothing" class="text-xl shrink-0 mt-0.5">🧥</span>
                 <div class="min-w-0">
                   <p class="text-[11px] font-semibold text-sky-700 dark:text-sky-400">পোশাক পরামর্শ</p>
-                  <p id="verdict-clothing" class="text-sm font-bold text-slate-900 dark:text-white mt-0.5">সকালে ও রাতে হালকা শীতের পোশাক নিন</p>
-                  <p id="reason-clothing" class="text-xs text-slate-600 dark:text-slate-300 mt-0.5">দিনে আরামদায়ক হলেও সন্ধ্যার পর তাপমাত্রা ১২° পর্যন্ত নেমে আসবে।</p>
+                  <p id="verdict-clothing" class="text-sm font-bold text-slate-900 dark:text-white mt-0.5"></p>
+                  <p id="reason-clothing" class="text-xs text-slate-600 dark:text-slate-300 mt-0.5"></p>
                 </div>
               </div>
             </div>
@@ -190,6 +191,18 @@
           <span class="text-[10px] text-slate-400">নির্বাচিত হাইলাইটস</span>
         </div>
         <div id="ai-news-list" class="space-y-2.5"></div>
+      </section>
+    </div>
+
+    <div id="page-brief" class="hidden space-y-6">
+      <div>
+        <h2 id="brief-title" class="text-base font-bold">আজকের ব্রিফ</h2>
+        <p class="text-xs text-slate-500 dark:text-slate-400">মানুষ Claude Code দিয়ে কী কী বানাচ্ছে</p>
+      </div>
+      <div id="brief-content" class="space-y-2.5" aria-live="polite"></div>
+      <section aria-label="পুরনো ব্রিফ" class="space-y-3">
+        <h3 class="text-sm font-bold">পুরনো ব্রিফ</h3>
+        <div id="brief-archive" class="space-y-2"></div>
       </section>
     </div>
 
