@@ -1,4 +1,4 @@
-const CACHE_NAME = 'dainik-brief-v5';
+const CACHE_NAME = 'dainik-brief-v6';
 const NETWORK_FIRST_SUFFIXES = ['/data.js', '/index.html', '/style.css', '/app.js', '/'];
 const CACHE_FIRST_SUFFIXES = ['/icon.svg', '/icon-192.png', '/icon-512.png', '/manifest.json'];
 const CORE_ASSETS = [
@@ -36,7 +36,7 @@ self.addEventListener('fetch', (event) => {
   const url = new URL(req.url);
   if (url.origin !== self.location.origin) return;
 
-  if (NETWORK_FIRST_SUFFIXES.some((suffix) => url.pathname.endsWith(suffix))) {
+  if (NETWORK_FIRST_SUFFIXES.some((suffix) => url.pathname.endsWith(suffix)) || url.pathname.includes('/data/briefs/')) {
     event.respondWith(
       fetch(req)
         .then((res) => {

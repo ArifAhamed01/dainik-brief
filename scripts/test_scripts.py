@@ -1,0 +1,111 @@
+#!/usr/bin/env python3
+"""Run: python3 scripts/test_scripts.py"""
+
+import datetime
+import http.client
+import os
+import tempfile
+import unittest
+import urllib.error
+from pathlib import Path
+from unittest import mock
+
+import daily_brief
+import update_data
+from validate_data import _extract_json_block
+
+RSS = b"<rss><channel>" + b"".join(
+    b"<item><title>new %d</title><link>https://e.x/%d</link></item>" % (n, n) for n in range(6)) + b"</channel></rss>"
+OLD = 'window.CATEGORY_NEWS = {"বাংলাদেশ": [{"title": "old"}]};\n\nwindow.FALLBACK_GITHUB_REPOS = [{"name": "old/repo"}];\n'
+SINCE = datetime.datetime(2026, 12, 26, tzinfo=datetime.timezone.utc)
+BN = "এটা খুব কাজের জিনিস"
+
+
+class UpdateDataTest(unittest.TestCase):
+    def run_main(self, fetch):
+        cwd = os.getcwd()
+        self.addCleanup(os.chdir, cwd)
+        os.chdir(tempfile.mkdtemp())
+        Path("data.js").write_text(OLD, encoding="utf-8")
+        with mock.patch.object(update_data, "fetch_url", fetch):
+            update_data.main()
+        return _extract_json_block(Path("data.js").read_text(encoding="utf-8"), "CATEGORY_NEWS")
+
+    def test_one_broken_feed_does_not_stop_the_rest(self):
+        def fetch(url, **_):
+            if "aljazeera" in url:
+                raise http.client.IncompleteRead(b"x")
+            if "bbci.co.uk/news/world" in url:
+                raise ConnectionResetError
+            return b'{"items": []}' if "api.github" in url else RSS
+        news = self.run_main(fetch)
+        self.assertEqual(news["বাংলাদেশ"][0]["title"], "new 0")
+        self.assertNotIn("আন্তর্জাতিক", news)
+
+    def test_empty_category_keeps_old_news(self):
+        def fetch(url, **_):
+            if any(host in url for host in ("bengali", "prothomalo", "dhakapost")):
+                raise urllib.error.URLError("down")
+            return b'{"items": []}' if "api.github" in url else RSS
+        self.assertEqual(self.run_main(fetch)["বাংলাদেশ"], [{"title": "old"}])
+
+    def test_all_feeds_down_fails_and_keeps_file(self):
+        with self.assertRaises(SystemExit) as caught:
+            self.run_main(mock.Mock(side_effect=urllib.error.URLError("down")))
+        self.assertTrue(caught.exception.code)
+        self.assertEqual(Path("data.js").read_text(encoding="utf-8"), OLD)
+
+    def test_copycat_repos_are_dropped(self):
+        self.assertFalse(update_data.is_organic({"stargazers_count": 734, "forks_count": 4}))
+        self.assertTrue(update_data.is_organic({"stargazers_count": 1030, "forks_count": 88}))
+
+
+class DailyBriefTest(unittest.TestCase):
+    def collect(self, reader, seen, dated=False, today="2026-12-27", published=()):
+        with mock.patch.object(daily_brief, "robots_allows", return_value=True), \
+                mock.patch.object(daily_brief, "fetch_url", return_value=b""):
+            return daily_brief.collect([("Site", "https://s.x/", reader, dated)], SINCE, today, published, seen)
+
+    def test_robots_disallow_means_no_page_request(self):
+        fetch = mock.Mock(return_value=b"User-agent: *\nDisallow: /\n")
+        with mock.patch.object(daily_brief, "fetch_url", fetch):
+            items, status = daily_brief.collect(
+                [("Reddit", "https://www.reddit.com/r/x/.rss", None, True)], SINCE, "2026-12-27", (), {})
+        fetch.assert_called_once_with("https://www.reddit.com/robots.txt")
+        self.assertEqual((items, status[0]["ok"]), ([], False))
+
+    def test_undated_site_reports_only_what_appeared_today(self):
+        old, new = ({"name": n, "text": "", "url": f"https://s.x/{n}"} for n in ("old", "new"))
+        seen = {}
+        self.assertEqual(self.collect(lambda *_: [old], seen, today="2026-12-26")[0], [])
+        for _ in range(2):  # a second run on the same day gives the same answer
+            self.assertEqual([i["name"] for i in self.collect(lambda *_: [old, new], seen)[0]], ["new"])
+        self.assertEqual(self.collect(lambda *_: [old, new], seen, today="2026-12-28")[0], [])
+
+    def test_already_published_and_duplicate_links_are_dropped(self):
+        found = [{"name": n, "text": "", "url": u} for n, u in
+                 (("a", "http://github.com/A/a/"), ("b", "https://github.com/b/b"), ("b2", "http://github.com/B/b"),
+                  ("bad", "javascript:alert(1)"))]
+        items, _ = self.collect(lambda *_: found, {}, dated=True, published={"github.com/a/a"})
+        self.assertEqual([i["name"] for i in items], ["b"])
+
+    def test_reddit_keeps_last_day_with_showcase_first(self):
+        entry = "<entry><title>{}</title><published>{}</published><content>x</content><link href='https://r.x/{}'/></entry>"
+        feed = "<feed xmlns='http://www.w3.org/2005/Atom'>" + entry.format("stale", "2026-12-25T23:00:00+00:00", 1) \
+            + entry.format("plain", "2026-12-26T05:00:00+00:00", 2) \
+            + entry.format("Showcase thread", "2026-12-26T04:00:00+00:00", 3) + "</feed>"
+        self.assertEqual([i["name"] for i in daily_brief.read_reddit(feed.encode(), SINCE)], ["Showcase thread", "plain"])
+
+    def test_model_text_is_checked_and_links_come_from_source(self):
+        items = [{"name": f"P{n}", "text": "", "url": f"https://p.x/{n}", "source": "S"} for n in range(6)]
+        good = [{"id": n, "what": BN, "why": BN + "\n\nheadline: x", "url": "https://made.up"} for n in range(5)]
+        bad = [{"id": 99, "what": BN, "why": BN}, {"id": 5, "what": "Eta khub kajer", "why": BN}]
+        headline, chosen = daily_brief.write_items(items, lambda *_: {"headline": BN, "projects": bad + good})
+        self.assertEqual([c["url"] for c in chosen], [f"https://p.x/{n}" for n in range(5)])
+        self.assertEqual((headline, chosen[0]["why"]), (BN, BN))
+        with self.assertRaises(SystemExit):
+            daily_brief.write_items(items, lambda *_: {"headline": BN, "projects": bad})
+
+
+if __name__ == "__main__":
+    unittest.main()
