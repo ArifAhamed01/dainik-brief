@@ -1,0 +1,78 @@
+{
+  "date": "2026-12-27",
+  "headline": "Hench একটি AI বট দল যা আপনার সাথে কাজ করে এবং আপনার অনুপস্থিতিতেও কাজ করতে পারে, যা আপনাকে SSH ছাড়াই একাধিক ডিভাইস থেকে কোডিং করার স্বাধীনতা দেয়।",
+  "items": [
+    {
+      "name": "Hench",
+      "what": "Hench একটি AI বট দল যা আপনার সাথে কাজ করে এবং আপনার অনুপস্থিতিতেও কাজ করতে পারে।",
+      "why": "এটির মাধ্যমে আপনি SSH করার ঝামেলা ছাড়াই একাধিক ডিভাইস থেকে কোডিং করতে পারবেন।",
+      "url": "http://github.com/carbongotfound/hench",
+      "source": "Hacker News"
+    },
+    {
+      "name": "agents-tray",
+      "what": "agents-tray হলো একটি ট্রেই অ্যাপ যা Windows, macOS এবং Linux-এ Claude Code, Codex CLI এবং Antigravity CLI পরিচালনা করে।",
+      "why": "এটি আপনাকে চলমান সেশনগুলি দেখা এবং সাবস্ক্রিপশন সীমা নিরীক্ষণ করতে সাহায্য করবে।",
+      "url": "https://github.com/itsa-shame/agents-tray",
+      "source": "GitHub"
+    },
+    {
+      "name": "notchamic",
+      "what": "notchamic হলো একটি নেটিভ Swift অ্যাপ যা Mac-এর notch বা Dynamic Island ব্যবহার করে বিভিন্ন ফাংশন নিয়ন্ত্রণ করে।",
+      "why": "এই অ্যাপটি আপনাকে মেনু বারে বিভিন্ন প্রয়োজনীয় কাজ, যেমন Claude ও Codex সীমা দেখা, পরিচালনা করতে সাহায্য করবে।",
+      "url": "https://github.com/rifatwahid/notchamic",
+      "source": "GitHub"
+    },
+    {
+      "name": "Liny",
+      "what": "Liny হলো একটি ওপেন সোর্স মাল্টি-মডেল প্রোগ্রামিং ওয়ার্কস্টেশন যা বিভিন্ন AI মডেলকে কাজ ভাগ করে দিতে দেয়।",
+      "why": "আপনি মোবাইল বা ডেস্কটপ থেকে বিভিন্ন মডেলের আউটপুট তুলনা করে সেরা সমাধানটি বেছে নিতে পারবেন।",
+      "url": "https://github.com/laolin5564/Liny",
+      "source": "GitHub"
+    },
+    {
+      "name": "Jig Screen",
+      "what": "Jig Screen হলো একটি macOS স্ক্রিনসেভার যা Claude Code সেশনগুলির অবস্থা নিরীক্ষণ করে।",
+      "why": "এটি আপনাকে সহজেই দেখতে সাহায্য করবে কতগুলি সেশন চলছে, কতগুলি শেষ হয়েছে এবং ব্যাকলগে কতগুলি কাজ বাকি আছে।",
+      "url": "https://github.com/HammaRidgeVentures/jig-ui-macos",
+      "source": "Hacker News"
+    },
+    {
+      "name": "agent-screens",
+      "what": "agent-screens হলো একটি টুল যা আপনার Linux PC-তে প্রতিটি Claude Code এবং Codex সেশনের জন্য ব্যক্তিগত স্ক্রিন সরবরাহ করে।",
+      "why": "এটি আপনাকে বিভিন্ন চলমান AI সেশনগুলিকে আলাদাভাবে পর্যবেক্ষণ করার সুযোগ দেবে।",
+      "url": "https://github.com/ajanraj/agent-screens",
+      "source": "GitHub"
+    },
+    {
+      "name": "session-recall",
+      "what": "session-recall হলো একটি Claude Code প্লাগইন যা Claude-কে আপনার পূর্ববর্তী সেশনগুলি অনুসন্ধান এবং পড়তে সক্ষম করে।",
+      "why": "এই প্লাগইনটি আপনাকে আপনার পুরনো কাজ এবং আলোচনাগুলি সহজে খুঁজে বের করতে সাহায্য করবে।",
+      "url": "https://github.com/dorukozgen/session-recall",
+      "source": "GitHub"
+    }
+  ],
+  "sources": [
+    {
+      "name": "Reddit r/ClaudeCode",
+      "ok": false,
+      "note": "robots.txt অনুমতি দেয় না"
+    },
+    {
+      "name": "Claude Builds",
+      "ok": true
+    },
+    {
+      "name": "Claude Creations",
+      "ok": true
+    },
+    {
+      "name": "Hacker News",
+      "ok": true
+    },
+    {
+      "name": "GitHub",
+      "ok": true
+    }
+  ]
+}

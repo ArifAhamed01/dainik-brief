@@ -71,8 +71,24 @@ class DailyBriefTest(unittest.TestCase):
         with mock.patch.object(daily_brief, "fetch_url", fetch):
             items, status = daily_brief.collect(
                 [("Reddit", "https://www.reddit.com/r/x/.rss", None, True)], SINCE, "2026-12-27", (), {})
-        fetch.assert_called_once_with("https://www.reddit.com/robots.txt")
+        self.assertEqual([c.args[0] for c in fetch.call_args_list], ["https://www.reddit.com/robots.txt"])
         self.assertEqual((items, status[0]["ok"]), ([], False))
+
+    def test_github_token_goes_only_to_github_api(self):
+        fetch = mock.Mock(return_value=b"")
+        with mock.patch.object(daily_brief, "fetch_url", fetch), mock.patch.dict(os.environ, GITHUB_TOKEN="t"):
+            for url in ("https://api.github.com/search", "https://s.x/", "https://api.github.com.evil.x/"):
+                daily_brief.robots_allows(url)
+        sent = ["Authorization" in call.args[1] for call in fetch.call_args_list]
+        self.assertEqual(sent, [True, False, False])
+
+    def test_bangla_with_many_product_names_is_accepted(self):
+        for text in ("Rex-agent হলো Rex terminal-এর জন্য একটি Orchestrator যা Claude Code এবং Codex ব্যবহার করে।",
+                     "Asyncopation হলো Django ORM যা sync_to_async ব্যবহার না করে নেটিভ async drivers-এ কাজ করে।",
+                     "Vibebrake হলো Claude Code হুক যা A→B→A→B ফাইল-এডিটিং লুপগুলি শনাক্ত করে।"):
+            self.assertTrue(daily_brief.is_bangla(text), text)
+        for text in ("Eta khub kajer jinish", "এটা একটা khub useful tool ja apnar kaj sohoj kore", "A tool for Claude Code", ""):
+            self.assertFalse(daily_brief.is_bangla(text), text)
 
     def test_undated_site_reports_only_what_appeared_today(self):
         old, new = ({"name": n, "text": "", "url": f"https://s.x/{n}"} for n in ("old", "new"))

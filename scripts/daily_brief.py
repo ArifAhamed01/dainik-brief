@@ -33,10 +33,18 @@ class RobotsDisallowed(Exception):
     pass
 
 
+def fetch_source(url: str) -> bytes:
+    headers = {"User-Agent": USER_AGENT}
+    # Without the token GitHub refuses most requests from its own shared runners.
+    if url.startswith("https://api.github.com/") and os.environ.get("GITHUB_TOKEN"):
+        headers["Authorization"] = f"Bearer {os.environ['GITHUB_TOKEN']}"
+    return fetch_url(url, headers)
+
+
 def robots_allows(url: str) -> bool:
     parts = urllib.parse.urlsplit(url)
     try:
-        body = fetch_url(f"{parts.scheme}://{parts.netloc}/robots.txt")
+        body = fetch_source(f"{parts.scheme}://{parts.netloc}/robots.txt")
     except urllib.error.HTTPError as exc:
         if exc.code in (404, 410):  # no robots.txt means no rules
             return True
@@ -127,10 +135,7 @@ def collect(source_list, since, today, published, seen):
         try:
             if not robots_allows(url):
                 raise RobotsDisallowed("robots.txt অনুমতি দেয় না")
-            headers = {"User-Agent": USER_AGENT}
-            if url.startswith("https://api.github.com/") and os.environ.get("GITHUB_TOKEN"):
-                headers["Authorization"] = f"Bearer {os.environ['GITHUB_TOKEN']}"
-            found = reader(fetch_url(url, headers), since)
+            found = reader(fetch_source(url), since)
         except (RobotsDisallowed, *FETCH_ERRORS) as exc:
             print(f"[WARN] {name}: {exc}")
             note = str(exc) if isinstance(exc, RobotsDisallowed) else "এই মুহূর্তে পড়া যায়নি"
@@ -170,9 +175,9 @@ projects-এর প্রতিটায় তিনটা আলাদা ঘ�
 
 
 def is_bangla(text: str) -> bool:
-    """Mostly Bangla script; English names inside are fine, Banglish is not."""
-    bangla = len(re.findall(r"[\u0985-\u09B9\u09CE\u09DC-\u09DF]", text))
-    return bangla > len(re.findall(r"[A-Za-z]", text))
+    """A Bangla sentence full of English product names passes; Banglish and plain English do not."""
+    bangla = len(re.findall(r"[\u0980-\u09FF]", text))
+    return bangla > 0 and bangla * 2 >= len(re.findall(r"[A-Za-z]", text))
 
 
 def first_line(text: str) -> str:
@@ -215,7 +220,7 @@ def write_items(items, ask=ask_model):
                                    "url": item["url"], "source": item["source"]}
         if len(picked) >= min(MIN_ITEMS, len(items)) and is_bangla(answer["headline"]):
             return first_line(answer["headline"]), list(picked.values())[:MAX_ITEMS]
-        print(f"[WARN] Model attempt {attempt + 1}: only {len(picked)} usable items")
+        print(f"[WARN] Model attempt {attempt + 1}: only {len(picked)} usable items in {json.dumps(answer, ensure_ascii=False)}")
     sys.exit("[FAIL] The model gave no usable Bangla brief; keeping the previous one.")
 
 
