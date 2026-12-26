@@ -1,4 +1,4 @@
-// Auto-updated by GitHub Actions on 2026-12-25 18:54 UTC
+// Auto-updated by GitHub Actions on 2026-12-26 01:27 UTC
 
 window.FALLBACK_WEATHER = {
   location: 'ঢাকা, বাংলাদেশ',
@@ -43,17 +43,17 @@ window.CATEGORY_NEWS = {
       "scope": "local",
       "source": "প্রথম আলো",
       "time": "২৬ ডিসেম্বর",
-      "title": "বরগুনায় ভাড়াটেদের বের করে দিয়ে কার্যক্রম নিষিদ্ধ আওয়ামী লীগ নেতার বাসায় অগ্নিসংযোগ",
-      "summary": "খবর পেয়ে ফায়ার সার্ভিসের একটি দল আগুন নেভাতে রওনা হলে বরগুনা পৌরসভা কার্যালয়ের সামনের সড়কে তাদের গাড়ি আটকে দেওয়া হয় বলে অভিযোগ পাওয়া গেছে।",
-      "url": "https://www.prothomalo.com/bangladesh/district/bp1e6apxqt"
+      "title": "শীতে ত্বকের যত্নে কোলাজেন: খাবারের তালিকায় রাখুন যে ৬ উপাদান",
+      "summary": "শীতের শুষ্কতায় ত্বক হারাতে পারে স্বাভাবিক আর্দ্রতা ও উজ্জ্বলতা। ত্বকের স্থিতিস্থাপকতা ও তারুণ্য ধরে রাখতে কোলাজেন গুরুত্বপূর্ণ। জেনে নিন, কোন ছয় ধরনের খাবার কোল",
+      "url": "https://www.haal.fashion/lifestyle/well-being/3nu4ku1czo"
     },
     {
       "scope": "local",
       "source": "ঢাকা পোস্ট",
       "time": "২৬ ডিসেম্বর",
-      "title": "শেখ হাসিনার জন্য বিশেষ কারাগার প্রস্তুতের তথ্য নেই : কারা কর্তৃপক্ষ",
+      "title": "নামাজের সময়সূচি - ২৬ ডিসেম্বর ২০২৬",
       "summary": "",
-      "url": "https://www.dhakapost.com/national/508030"
+      "url": "https://www.dhakapost.com/religion/508037"
     },
     {
       "scope": "local",
@@ -67,17 +67,17 @@ window.CATEGORY_NEWS = {
       "scope": "local",
       "source": "প্রথম আলো",
       "time": "২৬ ডিসেম্বর",
-      "title": "বড়দিনের পরদিনের টেস্টের নাম কেন বক্সিং ডে টেস্ট",
-      "summary": "দশকের পর দশক এই দিন অনেক কিছু দেখেছে। শেষ উইকেটে হৃদয় ভেঙেছে। এসেছে মাইলফলক ছোঁয়া উইকেট।",
-      "url": "https://www.prothomalo.com/sports/cricket/vwtcd4ac9x"
+      "title": "ফিরে দেখা ২০২৬",
+      "summary": "বিদায় নিচ্ছে ২০২৬ সাল। কেমন ছিল বছরটা? কখনো মহাকাশের নতুন অভিযানে বিস্মিত হয়েছি, কখনো খেলাধুলার মাঠে মেতেছি আনন্দে। আবার প্রকৃতির নানা ঘটনা মনে করিয়ে দিয়েছে, পৃ",
+      "url": "https://www.kishoralo.com/feature/ljz1yqqw23"
     },
     {
       "scope": "local",
       "source": "ঢাকা পোস্ট",
       "time": "২৬ ডিসেম্বর",
-      "title": "কুষ্টিয়ায় অগ্নিকাণ্ডে ৬ দোকান ভস্মীভূত",
+      "title": "জেলা পর্যায়ে চাকরি দেবে ডেল্টা লাইফ ইন্স্যুরেন্স",
       "summary": "",
-      "url": "https://www.dhakapost.com/country/508029"
+      "url": "https://www.dhakapost.com/jobs-career/508036"
     },
     {
       "scope": "local",
@@ -91,17 +91,17 @@ window.CATEGORY_NEWS = {
       "scope": "local",
       "source": "প্রথম আলো",
       "time": "২৬ ডিসেম্বর",
-      "title": "কানে হেডফোন, মুঠোফোনে মগ্ন, ট্রেনে কাটা পড়ে দুই বন্ধুর মৃত্যু",
+      "title": "ঘাম কী বলে আপনার শরীর সম্পর্কে",
       "summary": "",
-      "url": "https://www.prothomalo.com/bangladesh/district/7i5cs58ve5"
+      "url": "https://www.bigganchinta.com/technology/nhj3huadja"
     },
     {
       "scope": "local",
       "source": "ঢাকা পোস্ট",
       "time": "২৬ ডিসেম্বর",
-      "title": "চট্টগ্রামে নতুন ব্রিজ এলাকায় বেপরোয়া বাসের ধাক্কা, নিহত ১",
+      "title": "আক্রমণাত্মকভাবে গাড়ি চালালে কঠোর শাস্তি, সতর্ক করল আবুধাবি পুলিশ",
       "summary": "",
-      "url": "https://www.dhakapost.com/national/508028"
+      "url": "https://www.dhakapost.com/probash/508035"
     },
     {
       "scope": "local",
@@ -115,17 +115,17 @@ window.CATEGORY_NEWS = {
       "scope": "local",
       "source": "প্রথম আলো",
       "time": "২৬ ডিসেম্বর",
-      "title": "৩০ বছর ভিক্ষা করে তিন বস্তা টাকা জমিয়েছিলেন হালিমা, মৃত্যুর আগেও কাউকে বলেননি",
-      "summary": "হালিমা বেগম থাকতেন মাদারীপুরের শিবচর উপজেলার মাদবরচর ইউনিয়নের পাঁচ্চর বাসস্ট্যান্ড–সংলগ্ন সরকারি আশ্রয়ণ প্রকল্পের একটি ঘরে।",
-      "url": "https://www.prothomalo.com/bangladesh/district/xr5kw6cf0c"
+      "title": "বেঁধে রাখা অমিতাভ-জিতেন্দ্রকে উদ্ধার করেছিলেন হেমা, বদলে গিয়েছিল চিত্রনাট্য",
+      "summary": "নায়ক বিপদে পড়া নায়িকাকে উদ্ধার করবেন—বলিউডের সিনেমায় এমন দৃশ্য বহুবার দেখা গেছে। কিন্তু একসময় এই চেনা সমীকরণটাই উল্টে গিয়েছিল।",
+      "url": "https://www.prothomalo.com/entertainment/bollywood/ntvjp2whpv"
     },
     {
       "scope": "local",
       "source": "ঢাকা পোস্ট",
       "time": "২৬ ডিসেম্বর",
-      "title": "পিরোজপুর কারাগারের ফটকের সামনে দুটি ককটেল বিস্ফোরণ, আটক ১",
+      "title": "কানে হেডফোন, সুবর্ণ এক্সপ্রেসে কাটা পড়ে দুই যুবকের মৃত্যু",
       "summary": "",
-      "url": "https://www.dhakapost.com/country/508027"
+      "url": "https://www.dhakapost.com/country/508034"
     }
   ],
   "আন্তর্জাতিক": [
@@ -133,33 +133,17 @@ window.CATEGORY_NEWS = {
       "scope": "world",
       "source": "BBC World",
       "time": "২৬ ডিসেম্বর",
-      "title": "Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it",
-      "summary": "Both sides accused each other of violations but neither reported major strikes on the second of three short ceasefires.",
-      "url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss"
+      "title": "Russia launches missile attack on Kyiv after Christmas ceasefire expires",
+      "summary": "Kyiv Mayor Vitaly Klitschko reported explosions in the city, urging residents to shelter.",
+      "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss"
     },
     {
       "scope": "world",
       "source": "Al Jazeera",
       "time": "২৬ ডিসেম্বর",
-      "title": "Al Jazeera ‘strongly condemns’ Pakistan move to close its Islamabad bureau",
-      "summary": "This is a breaking news story.",
-      "url": "https://www.aljazeera.com/news/2026/12/25/al-jazeera-condemns-pakistan-decision-to-close-its-islamabad-bureau?traffic_source=rss"
-    },
-    {
-      "scope": "world",
-      "source": "BBC World",
-      "time": "২৬ ডিসেম্বর",
-      "title": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
-      "summary": "Troops near Sumy tell the BBC they won't hesitate to act if Russian forces appear to be preparing to attack.",
-      "url": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "scope": "world",
-      "source": "Al Jazeera",
-      "time": "২৬ ডিসেম্বর",
-      "title": "How is Iran exporting oil despite the US naval blockade?",
-      "summary": "US asserts naval blockade halts Iran's crude exports, while Tehran explores unofficial routes and diversifies exports.",
-      "url": "https://www.aljazeera.com/news/2026/12/25/how-is-iran-exporting-oil-despite-the-us-naval-blockade?traffic_source=rss"
+      "title": "Israeli military officer tells class to shoot four-year-old children",
+      "summary": "An Israeli military reserve officer was filmed telling a class they must be prepared to shoot children as young as four.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/israeli-military-officer-tells-class-to-shoot-four-year-old-children?traffic_source=rss"
     },
     {
       "scope": "world",
@@ -173,25 +157,25 @@ window.CATEGORY_NEWS = {
       "scope": "world",
       "source": "Al Jazeera",
       "time": "২৬ ডিসেম্বর",
-      "title": "Stampede at Nigeria Christmas charity event kills 19",
-      "summary": "Amnesty Nigeria calls for investigation into deadly charity stampede amid growing poverty and food insecurity.",
-      "url": "https://www.aljazeera.com/news/2026/12/25/stampede-at-nigeria-christmas-charity-event-kills-19?traffic_source=rss"
+      "title": "Iranians mark Christmas amid war and economic hardship",
+      "summary": "Iranians mark the Christmas season in Tehran, expressing hopes for peace and a better year ahead.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/26-12-msv-iranian-christmas?traffic_source=rss"
     },
     {
       "scope": "world",
       "source": "BBC World",
       "time": "২৬ ডিসেম্বর",
-      "title": "US storms leave over 200,000 without power and travel disrupted on Christmas Day",
-      "summary": "The northeast has been hardest hit, and more than 1,800 flights are delayed and 360 others cancelled so far.",
+      "title": "US storms leave thousands without power and travel disrupted on Christmas Day",
+      "summary": "The northeast has been hardest hit, and more than 2,700 flights have been delayed and 400 cancelled so far.",
       "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss"
     },
     {
       "scope": "world",
       "source": "Al Jazeera",
       "time": "২৬ ডিসেম্বর",
-      "title": "Air attack kills two at Yemen fuel port",
-      "summary": "Saudi-led coalition says it destroyed a Houthi drone bound for Riyadh as thousands of families flee fighting in Taiz.",
-      "url": "https://www.aljazeera.com/news/2026/12/25/air-attack-kills-two-at-yemen-fuel-port?traffic_source=rss"
+      "title": "Iraqi Christians mark Christmas in Qaraqosh a decade after ISIL",
+      "summary": "Christians gathered in Qaraqosh, Iraq, for Christmas Eve Mass and the lighting of the Christmas Flame.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/aje-onl-nf_iraqi-christians-mark-christmas-decade-after-isil-251226?traffic_source=rss"
     },
     {
       "scope": "world",
@@ -205,9 +189,25 @@ window.CATEGORY_NEWS = {
       "scope": "world",
       "source": "Al Jazeera",
       "time": "২৬ ডিসেম্বর",
-      "title": "Suspected AI hack compromises data of 860,000 travellers to South Korea",
-      "summary": "Authorities investigate large data breach affecting names, birth dates, and passport details of travellers.",
-      "url": "https://www.aljazeera.com/news/2026/12/25/suspected-ai-hack-compromises-data-of-860000-travellers-to-south-korea?traffic_source=rss"
+      "title": "King Charles warns of technology’s potential for harm in Christmas message",
+      "summary": "Britain’s King Charles III used his annual Christmas address to reflect on the potential harm that can be caused by tech",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/king-charles-warns-of-technologys-potential-for-harm-in-christmas-message?traffic_source=rss"
+    },
+    {
+      "scope": "world",
+      "source": "BBC World",
+      "time": "২৬ ডিসেম্বর",
+      "title": "South African influencer Sbahle Mpisane, 33, found dead in Johannesburg",
+      "summary": "Police say Mpisane, a fitness influencer and reality TV star, had been stabbed.",
+      "url": "https://www.bbc.co.uk/news/articles/c3ewwx2r91eko?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "scope": "world",
+      "source": "Al Jazeera",
+      "time": "২৬ ডিসেম্বর",
+      "title": "Iran war live: Air strike hits vessel at Yemen’s Houthi-run Ras Isa port",
+      "summary": "An air attack hits a Houthi-run Yemen fuel port as Iran's navy says mines set two tankers ablaze near Hormuz.",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/26/iran-war-live-air-strike-hits-vessel-at-yemens-houthi-run-ras-isa-port?traffic_source=rss"
     },
     {
       "scope": "world",
@@ -221,9 +221,9 @@ window.CATEGORY_NEWS = {
       "scope": "world",
       "source": "Al Jazeera",
       "time": "২৬ ডিসেম্বর",
-      "title": "Europe’s far right says it is saving Christmas; but from whom?",
-      "summary": "From carols to nativity scenes, Christian symbols are being turned into a political badge, analysts say.",
-      "url": "https://www.aljazeera.com/news-analysis/2026/12/25/europes-far-right-says-it-is-saving-christmas-but-from-whom?traffic_source=rss"
+      "title": "Pro-unification parties agree to form Northern Cyprus government",
+      "summary": "This is the first time since 2019 that the Turkish enclave's president and prime minister are aligned on reunification.",
+      "url": "https://www.aljazeera.com/news/2026/12/25/pro-unification-parties-agree-to-form-northern-cyprus-government?traffic_source=rss"
     }
   ],
   "অর্থনীতি": [
@@ -231,9 +231,9 @@ window.CATEGORY_NEWS = {
       "scope": "world",
       "source": "BBC Business",
       "time": "২৬ ডিসেম্বর",
-      "title": "Tobacco giant Imperial Brands set to leave UK stock market in £30bn takeover",
-      "summary": "Imperial Brands, which owns Davidoff cigarettes and Blu Vapes, would be the latest big UK company to leave the FTSE 100.",
-      "url": "https://www.bbc.co.uk/news/articles/crpddvjpyx50o?at_medium=RSS&at_campaign=rss"
+      "title": "China warns of global economic chaos over US chip law",
+      "summary": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
+      "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss"
     },
     {
       "scope": "local",
@@ -247,9 +247,9 @@ window.CATEGORY_NEWS = {
       "scope": "world",
       "source": "BBC Business",
       "time": "২৬ ডিসেম্বর",
-      "title": "Sale of Meta smart glasses banned in Netherlands",
-      "summary": "Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections.",
-      "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss"
+      "title": "Tobacco giant Imperial Brands set to leave UK stock market in £30bn takeover",
+      "summary": "Imperial Brands, which owns Davidoff cigarettes and Blu Vapes, would be the latest big UK company to leave the FTSE 100.",
+      "url": "https://www.bbc.co.uk/news/articles/crpddvjpyx50o?at_medium=RSS&at_campaign=rss"
     },
     {
       "scope": "local",
@@ -263,9 +263,9 @@ window.CATEGORY_NEWS = {
       "scope": "world",
       "source": "BBC Business",
       "time": "২৬ ডিসেম্বর",
-      "title": "US and China agree to extend trade truce by six months",
-      "summary": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
-      "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss"
+      "title": "Sale of Meta smart glasses banned in Netherlands",
+      "summary": "Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections.",
+      "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss"
     },
     {
       "scope": "local",
@@ -279,9 +279,9 @@ window.CATEGORY_NEWS = {
       "scope": "world",
       "source": "BBC Business",
       "time": "২৬ ডিসেম্বর",
-      "title": "Demand for cash jumps in Canada after cyber-attack warning",
-      "summary": "Some Canadians have reported problems withdrawing cash after Ottawa advised residents to keep some on hand in case a cyber-attack or digital outage disrupted on",
-      "url": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss"
+      "title": "US and China agree to extend trade truce by six months",
+      "summary": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
+      "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss"
     },
     {
       "scope": "local",
@@ -295,9 +295,9 @@ window.CATEGORY_NEWS = {
       "scope": "world",
       "source": "BBC Business",
       "time": "২৬ ডিসেম্বর",
-      "title": "Giant airship company goes into administration",
-      "summary": "The company says it has been unable to secure the necessary funding to take it into production.",
-      "url": "https://www.bbc.co.uk/news/articles/c5n442ll0mgmo?at_medium=RSS&at_campaign=rss"
+      "title": "Demand for cash jumps in Canada after cyber-attack warning",
+      "summary": "Some Canadians have reported problems withdrawing cash after Ottawa advised residents to keep some on hand in case a cyber-attack or digital outage disrupted on",
+      "url": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss"
     },
     {
       "scope": "local",
@@ -337,9 +337,9 @@ window.CATEGORY_NEWS = {
       "scope": "local",
       "source": "The Daily Star",
       "time": "২৬ ডিসেম্বর",
-      "title": "England’s Asa Tribe out of South Africa Test series after surgery",
-      "summary": "Tribe had missed England’s training through illness on Thursday as they prepared for the second Test at Centurion, which begins on Saturday, and later had surge",
-      "url": "https://www.thedailystar.net/sports/cricket/news/englands-asa-tribe-out-south-africa-test-series-after-surgery-4369526"
+      "title": "Bavuma urges grit as Proteas fight to save England series",
+      "summary": "The No.1 Test side faced a similar situation earlier against Australia, bouncing back from an opening-Test defeat to win the next two matches and eventually the",
+      "url": "https://www.thedailystar.net/sports/cricket/news/bavuma-urges-grit-proteas-fight-save-england-series-4369541"
     },
     {
       "scope": "world",
@@ -353,9 +353,9 @@ window.CATEGORY_NEWS = {
       "scope": "local",
       "source": "The Daily Star",
       "time": "২৬ ডিসেম্বর",
-      "title": "Spectators show up, entertainment doesn’t",
-      "summary": "For the fourth consecutive match in the ongoing competition, the inability to sustain an aggressive approach, particularly during the middle overs, took much of",
-      "url": "https://www.thedailystar.net/sports/cricket/news/spectators-show-entertainment-doesnt-4369481"
+      "title": "England’s Asa Tribe out of South Africa Test series after surgery",
+      "summary": "Tribe had missed England’s training through illness on Thursday as they prepared for the second Test at Centurion, which begins on Saturday, and later had surge",
+      "url": "https://www.thedailystar.net/sports/cricket/news/englands-asa-tribe-out-south-africa-test-series-after-surgery-4369526"
     },
     {
       "scope": "world",
@@ -369,9 +369,9 @@ window.CATEGORY_NEWS = {
       "scope": "local",
       "source": "The Daily Star",
       "time": "২৬ ডিসেম্বর",
-      "title": "Bangladesh end International Badminton Series without a medal",
-      "summary": "Bangladesh’s hope of winning a medal at the ongoing Bangladesh International Series in Dhaka ended on Friday after Jumar Al-Amin and Urmi Akter lost their mixed",
-      "url": "https://www.thedailystar.net/sports/more-sports/badminton/news/bangladesh-end-international-badminton-series-without-medal-4369471"
+      "title": "Spectators show up, entertainment doesn’t",
+      "summary": "For the fourth consecutive match in the ongoing competition, the inability to sustain an aggressive approach, particularly during the middle overs, took much of",
+      "url": "https://www.thedailystar.net/sports/cricket/news/spectators-show-entertainment-doesnt-4369481"
     },
     {
       "scope": "world",
@@ -385,9 +385,9 @@ window.CATEGORY_NEWS = {
       "scope": "local",
       "source": "The Daily Star",
       "time": "২৬ ডিসেম্বর",
-      "title": "Topu strike keeps Kings on top as Police, Mohammedan win",
-      "summary": "Kings maintained their two-point lead over Bangladesh Police FC, who thrashed Dhaka Wanderers Club 6-0 in Chandpur, while Mohammedan Sporting Club scored twice ",
-      "url": "https://www.thedailystar.net/sports/football/news/topu-strike-keeps-kings-top-police-mohammedan-win-4369401"
+      "title": "Bangladesh end International Badminton Series without a medal",
+      "summary": "Bangladesh’s hope of winning a medal at the ongoing Bangladesh International Series in Dhaka ended on Friday after Jumar Al-Amin and Urmi Akter lost their mixed",
+      "url": "https://www.thedailystar.net/sports/more-sports/badminton/news/bangladesh-end-international-badminton-series-without-medal-4369471"
     },
     {
       "scope": "world",
@@ -401,9 +401,9 @@ window.CATEGORY_NEWS = {
       "scope": "local",
       "source": "The Daily Star",
       "time": "২৬ ডিসেম্বর",
-      "title": "'Don't get attracted to records': Kishan on breaking Rizwan's 1,326-run mark",
-      "summary": "\"Today it is me, tomorrow it can be anyone. So, I mean, it doesn't, it doesn't get, I don't get attracted to records, to be honest,\" he said.",
-      "url": "https://www.thedailystar.net/sports/cricket/news/dont-get-attracted-records-kishan-breaking-rizwans-1326-run-mark-4369336"
+      "title": "Topu strike keeps Kings on top as Police, Mohammedan win",
+      "summary": "Kings maintained their two-point lead over Bangladesh Police FC, who thrashed Dhaka Wanderers Club 6-0 in Chandpur, while Mohammedan Sporting Club scored twice ",
+      "url": "https://www.thedailystar.net/sports/football/news/topu-strike-keeps-kings-top-police-mohammedan-win-4369401"
     },
     {
       "scope": "world",
@@ -417,9 +417,9 @@ window.CATEGORY_NEWS = {
       "scope": "local",
       "source": "The Daily Star",
       "time": "২৬ ডিসেম্বর",
-      "title": "Could Vinicius be heading to Arsenal in January?",
-      "summary": "Arsenal could revive their interest in Real Madrid forward Vinicius Junior in January, with the Spanish giants reportedly open to negotiating a move for the Bra",
-      "url": "https://www.thedailystar.net/sports/football/news/could-vinicius-be-heading-arsenal-january-4369321"
+      "title": "'Don't get attracted to records': Kishan on breaking Rizwan's 1,326-run mark",
+      "summary": "\"Today it is me, tomorrow it can be anyone. So, I mean, it doesn't, it doesn't get, I don't get attracted to records, to be honest,\" he said.",
+      "url": "https://www.thedailystar.net/sports/cricket/news/dont-get-attracted-records-kishan-breaking-rizwans-1326-run-mark-4369336"
     }
   ],
   "প্রযুক্তি ও এআই": [
@@ -427,9 +427,9 @@ window.CATEGORY_NEWS = {
       "scope": "world",
       "source": "TechCrunch AI",
       "time": "২৬ ডিসেম্বর",
-      "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
-      "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art an",
-      "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/"
+      "title": "2026 was the year AI pace-quitting became a thing",
+      "summary": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could res",
+      "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/"
     },
     {
       "scope": "world",
@@ -443,9 +443,9 @@ window.CATEGORY_NEWS = {
       "scope": "world",
       "source": "TechCrunch AI",
       "time": "২৬ ডিসেম্বর",
-      "title": "Why tech made us feel insane this year",
-      "summary": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline.",
-      "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/"
+      "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
+      "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art an",
+      "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/"
     },
     {
       "scope": "world",
@@ -459,9 +459,9 @@ window.CATEGORY_NEWS = {
       "scope": "world",
       "source": "TechCrunch AI",
       "time": "২৬ ডিসেম্বর",
-      "title": "Popular to-do app Things now works with ChatGPT and Claude",
-      "summary": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
-      "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/"
+      "title": "Why tech made us feel insane this year",
+      "summary": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline.",
+      "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/"
     },
     {
       "scope": "world",
@@ -475,9 +475,9 @@ window.CATEGORY_NEWS = {
       "scope": "world",
       "source": "TechCrunch AI",
       "time": "২৬ ডিসেম্বর",
-      "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
-      "summary": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
-      "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/"
+      "title": "Popular to-do app Things now works with ChatGPT and Claude",
+      "summary": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
+      "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/"
     },
     {
       "scope": "world",
@@ -491,9 +491,9 @@ window.CATEGORY_NEWS = {
       "scope": "world",
       "source": "TechCrunch AI",
       "time": "২৬ ডিসেম্বর",
-      "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
-      "summary": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two ne",
-      "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/"
+      "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+      "summary": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
+      "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/"
     },
     {
       "scope": "world",
@@ -507,9 +507,9 @@ window.CATEGORY_NEWS = {
       "scope": "world",
       "source": "TechCrunch AI",
       "time": "২৬ ডিসেম্বর",
-      "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
-      "summary": "Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them.",
-      "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/"
+      "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
+      "summary": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two ne",
+      "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/"
     },
     {
       "scope": "world",
@@ -533,16 +533,9 @@ window.FALLBACK_GITHUB_REPOS = [
   {
     "name": "erkamyaman/sleepytoken",
     "lang": "Rust",
-    "stars": "2.7k",
+    "stars": "2.8k",
     "desc": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.",
     "url": "https://github.com/erkamyaman/sleepytoken"
-  },
-  {
-    "name": "Gradiated/grad",
-    "lang": "Python",
-    "stars": "1.7k",
-    "desc": "Open-source post-training stack for developers. Train, evaluate and ship task-specific models.",
-    "url": "https://github.com/Gradiated/grad"
   },
   {
     "name": "xuliang2024/lowb",
@@ -568,7 +561,7 @@ window.FALLBACK_GITHUB_REPOS = [
   {
     "name": "MassLab-SII/WorldAAKit",
     "lang": "Python",
-    "stars": "740",
+    "stars": "750",
     "desc": "WorldAA's unified evaluation toolkit for world models, spanning visual understanding, video generation, interactive world response, and robo",
     "url": "https://github.com/MassLab-SII/WorldAAKit"
   },
@@ -589,8 +582,15 @@ window.FALLBACK_GITHUB_REPOS = [
   {
     "name": "joranemla/reverse-api-engineer",
     "lang": "Python",
-    "stars": "689",
+    "stars": "690",
     "desc": "reverse-api-engineer — adapted from a trending project",
     "url": "https://github.com/joranemla/reverse-api-engineer"
+  },
+  {
+    "name": "zeeekh35k/deepseek-pojia",
+    "lang": "Python",
+    "stars": "666",
+    "desc": "deepseek破甲：DeepSeek 破甲提示词 / 预设 / 规则，首轮 Low 手选 Max、多轮重锚、冷启动预热 + 宿主清场，v4.2.0，自测 100% 通过。",
+    "url": "https://github.com/zeeekh35k/deepseek-pojia"
   }
 ];
