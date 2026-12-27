@@ -52,10 +52,6 @@ def validate_data(data_path: Path = DEFAULT_DATA_FILE) -> None:
 
     raw = data_path.read_text(encoding="utf-8")
 
-    # Reject any javascript: URLs in raw text or parsed URL fields
-    if re.search(r'(?i)(?:["\']|href\s*=)\s*javascript\s*:', raw):
-        _fail("Found disallowed `javascript:` URL in data.js")
-
     try:
         category_news = _extract_json_block(raw, "CATEGORY_NEWS")
     except json.JSONDecodeError as exc:

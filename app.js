@@ -1,3 +1,7 @@
+// Without data.js the tabs, weather and brief must still work.
+window.CATEGORY_NEWS ||= {};
+window.FALLBACK_GITHUB_REPOS ||= [];
+
 const BN_DIGITS = ['০', '১', '২', '৩', '৪', '৫', '৬', '৭', '৮', '৯'];
 const toBn = (val) => String(val).replace(/\d/g, (d) => BN_DIGITS[Number(d)]);
 const escapeHtml = (str) => String(str || '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
@@ -14,7 +18,6 @@ const safeGetStorage = (k, fb) => { try { const r = localStorage.getItem(k); ret
 const safeSetStorage = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); } catch {} };
 
 const WEATHER_TTL_MS = 15 * 60 * 1000;
-const GITHUB_TTL_MS = 30 * 60 * 1000;
 
 const readCache = (key, ttlMs) => {
   const entry = safeGetStorage(key, null);
@@ -39,33 +42,16 @@ const showToast = (msg) => {
   }, 2400);
 };
 
-const formatBnDate = (d = new Date()) => {
-  try {
-    return new Intl.DateTimeFormat('bn-BD', { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' }).format(d);
-  } catch {
-    return 'শনিবার, ১৯ ডিসেম্বর ২০২৬';
-  }
-};
+const formatBnDate = (d = new Date()) =>
+  new Intl.DateTimeFormat('bn-BD', { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' }).format(d);
 
-const formatBnTime = (d = new Date()) => {
-  try {
-    return new Intl.DateTimeFormat('bn-BD', { hour: '2-digit', minute: '2-digit', hour12: true }).format(d);
-  } catch {
-    return 'সকাল ১১:১২';
-  }
-};
+const formatBnTime = (d = new Date()) =>
+  new Intl.DateTimeFormat('bn-BD', { hour: '2-digit', minute: '2-digit', hour12: true }).format(d);
 
 const formatHourBn = (h24) => {
   const h = h24 % 24;
   const suffix = h < 6 ? 'রাত' : h < 12 ? 'সকাল' : h < 15 ? 'দুপুর' : h < 18 ? 'বিকেল' : h < 20 ? 'সন্ধ্যা' : 'রাত';
   return `${suffix} ${toBn(h % 12 === 0 ? 12 : h % 12)}টা`;
-};
-
-const formatShortHourBn = (h24) => {
-  const h = h24 % 24;
-  const h12 = h % 12 === 0 ? 12 : h % 12;
-  const label = h < 12 ? 'সকাল' : h < 15 ? 'দুপুর' : h < 18 ? 'বিকেল' : h < 20 ? 'সন্ধ্যা' : 'রাত';
-  return `${label} ${toBn(h12)}`;
 };
 
 const getMergedCategoryNews = () => {
@@ -94,8 +80,6 @@ const state = {
   weather: readCache('daily_brief_weather_cache', WEATHER_TTL_MS) || null,
   customSources: safeGetStorage('daily_brief_sources', []),
   customNews: [],
-  githubRepos: readCache('daily_brief_gh_cache_v2', GITHUB_TTL_MS) || window.FALLBACK_GITHUB_REPOS,
-  aiNews: (window.CATEGORY_NEWS['প্রযুক্তি ও এআই'] || []).slice(0, 10),
   darkMode: safeGetStorage('daily_brief_dark', false),
 };
 
@@ -210,6 +194,11 @@ const renderWeather = () => {
   document.getElementById('verdict-clothing').textContent = adv.clothing.verdict;
   document.getElementById('reason-clothing').textContent = adv.clothing.reason;
 
+  if (w.updatedAt) {
+    const at = new Date(w.updatedAt);
+    document.getElementById('last-updated').textContent = `সর্বশেষ আপডেট: ${formatBnDate(at)} · ${formatBnTime(at)}`;
+  }
+
   const strip = document.getElementById('hourly-strip');
   strip.innerHTML = w.hourly.slice(0, 12).map((h) => {
     const isWet = adv.hasRain && (h.rain || 0) >= 30;
@@ -220,7 +209,7 @@ const renderWeather = () => {
           ? 'bg-sky-100/70 border-sky-300 dark:bg-sky-950/60 dark:border-sky-800'
           : 'bg-white dark:bg-slate-950/60 border-slate-200/70 dark:border-slate-800'
       }">
-        <p class="text-[11px] text-slate-500 dark:text-slate-400 font-medium">${formatShortHourBn(h.hour)}</p>
+        <p class="text-[11px] text-slate-500 dark:text-slate-400 font-medium">${formatHourBn(h.hour)}</p>
         <p class="text-lg leading-tight my-1">${isWet ? '🌧️' : info.emoji}</p>
         <p class="text-xs font-bold">${toBn(Math.round(h.temp))}°</p>
         ${adv.hasRain ? `<p class="text-[10px] mt-0.5 ${isWet ? 'text-sky-700 dark:text-sky-300 font-semibold' : 'text-slate-400'}">${toBn(Math.round(h.rain))}%</p>` : ''}
@@ -278,6 +267,10 @@ const renderHomeNews = () => {
         : top14;
 
   const box = document.getElementById('home-news-list');
+  if (list.length === 0 && (state.homeScope !== 'custom' || state.customSources.length)) {
+    box.innerHTML = '<p class="rounded-2xl bg-white dark:bg-slate-900 border border-dashed border-slate-300 dark:border-slate-700 p-8 text-center text-sm font-semibold">খবর এখনো আসেনি। একটু পরে রিফ্রেশ করুন।</p>';
+    return;
+  }
   if (list.length === 0) {
     box.innerHTML = `
       <div class="rounded-2xl bg-white dark:bg-slate-900 border border-dashed border-slate-300 dark:border-slate-700 p-8 text-center">
@@ -321,7 +314,7 @@ const renderCategoriesPage = () => {
 };
 
 const renderTechPage = () => {
-  document.getElementById('github-list').innerHTML = state.githubRepos.map((r) => `
+  document.getElementById('github-list').innerHTML = window.FALLBACK_GITHUB_REPOS.map((r) => `
     <a href="${escapeHtml(safeUrl(r.url))}" target="_blank" rel="noopener noreferrer"
       class="block rounded-2xl bg-white dark:bg-slate-900 border border-slate-200/80 dark:border-slate-800 p-3.5 hover:border-indigo-400 dark:hover:border-indigo-600 transition">
       <div class="flex items-start justify-between gap-2">
@@ -336,7 +329,7 @@ const renderTechPage = () => {
     </a>
   `).join('');
 
-  document.getElementById('ai-news-list').innerHTML = state.aiNews.map((n, i) => renderNewsCard(n, i)).join('');
+  document.getElementById('ai-news-list').innerHTML = (window.CATEGORY_NEWS['প্রযুক্তি ও এআই'] || []).slice(0, 10).map((n, i) => renderNewsCard(n, i)).join('');
 };
 
 const fetchBriefFile = async (name) => {
@@ -412,17 +405,15 @@ const fetchOpenMeteo = async (lat, lon, label, fromGps = false) => {
   const cur = data.current;
   const daily = data.daily;
   const info = wmoToInfo(cur.weather_code);
-  const now = new Date();
 
-  const fromHour = new Date(now);
-  fromHour.setMinutes(0, 0, 0);
-  const hourly = [];
-  for (let i = 0; i < data.hourly.time.length && hourly.length < 12; i++) {
-    const t = new Date(data.hourly.time[i]);
-    if (t >= fromHour) {
-      hourly.push({ hour: t.getHours(), temp: Math.round(data.hourly.temperature_2m[i]), rain: Math.round(data.hourly.precipitation_probability[i] ?? 0), code: data.hourly.weather_code[i] });
-    }
-  }
+  // Hours follow the clock of the place, not of the phone: abroad with GPS off, this shows Dhaka.
+  const from = data.hourly.time.findIndex((t) => t >= cur.time.slice(0, 13));
+  const hourly = data.hourly.time.slice(from, from + 12).map((t, i) => ({
+    hour: Number(t.slice(11, 13)),
+    temp: Math.round(data.hourly.temperature_2m[from + i]),
+    rain: Math.round(data.hourly.precipitation_probability[from + i] ?? 0),
+    code: data.hourly.weather_code[from + i],
+  }));
 
   state.weather = {
     location: label,
@@ -438,10 +429,10 @@ const fetchOpenMeteo = async (lat, lon, label, fromGps = false) => {
     sunrise: toBn(daily.sunrise?.[0]?.split('T')[1]?.slice(0, 5) || '06:35'),
     sunset: toBn(daily.sunset?.[0]?.split('T')[1]?.slice(0, 5) || '17:15'),
     hourly,
+    updatedAt: Date.now(),
   };
   writeCache('daily_brief_weather_cache', state.weather);
   renderWeather();
-  document.getElementById('last-updated').textContent = `সর্বশেষ আপডেট: ${formatBnDate()} · ${formatBnTime()}`;
 };
 
 const detectAndFetchWeather = (force = false) => {
@@ -460,7 +451,9 @@ const detectAndFetchWeather = (force = false) => {
   }
   navigator.geolocation.getCurrentPosition(
     async (pos) => {
-      const { latitude, longitude } = pos.coords;
+      // About 1 km is enough for weather and the city name; the exact spot stays on the phone.
+      const latitude = pos.coords.latitude.toFixed(2);
+      const longitude = pos.coords.longitude.toFixed(2);
       let city = 'আপনার অবস্থান';
       try {
         const gRes = await fetch(`https://api.bigdatacloud.net/data/reverse-geocode-client?latitude=${latitude}&longitude=${longitude}&localityLanguage=bn`);
@@ -478,34 +471,16 @@ const detectAndFetchWeather = (force = false) => {
   );
 };
 
-const fetchLiveGitHubTrending = async (force = false) => {
-  if (!force) {
-    const cached = readCache('daily_brief_gh_cache_v2', GITHUB_TTL_MS);
-    if (cached) {
-      state.githubRepos = cached;
-      renderTechPage();
-      return;
-    }
-  }
-  try {
-    const since = new Date(Date.now() - 30 * 86400000).toISOString().slice(0, 10);
-    const res = await fetch(`https://api.github.com/search/repositories?q=topic:ai+created:>${since}&sort=stars&order=desc&per_page=30`);
-    if (!res.ok) return;
-    const data = await res.json();
-    // Same rule as is_organic() in scripts/update_data.py: copycats with bought stars have almost no forks.
-    const organic = (data.items || []).filter((r) => r.stargazers_count < 50 || r.forks_count * 20 >= r.stargazers_count).slice(0, 10);
-    if (organic.length < 5) return;
-    state.githubRepos = organic.map((r) => ({
-      name: r.full_name,
-      lang: r.language || 'Code',
-      stars: r.stargazers_count >= 1000 ? `${(r.stargazers_count / 1000).toFixed(1)}k` : String(r.stargazers_count),
-      desc: r.description || 'নতুন ট্রেন্ডিং AI ওপেন-সোর্স প্রজেক্ট।',
-      url: r.html_url,
-    }));
-    writeCache('daily_brief_gh_cache_v2', state.githubRepos);
-    renderTechPage();
-  } catch {}
+const refreshNews = () => {
+  const s = document.createElement('script');
+  s.src = './data.js';
+  s.onload = () => { s.remove(); renderHomeNews(); renderCategoriesPage(); renderTechPage(); };
+  s.onerror = () => { s.remove(); showToast('নতুন খবর আনা যায়নি'); };
+  document.head.append(s);
 };
+
+// Feeds send HTML and codes like &#8217;. A parsed document runs no scripts.
+const plainText = (html) => new DOMParser().parseFromString(html || '', 'text/html').body.textContent.trim();
 
 const fetchCustomFeed = async (src) => {
   try {
@@ -520,8 +495,8 @@ const fetchCustomFeed = async (src) => {
       category: src.category || 'সাধারণ',
       source: src.name,
       time: 'সাম্প্রতিক',
-      title: item.title || 'শিরোনাম নেই',
-      summary: (item.description || '').replace(/<[^>]*>/g, '').trim().slice(0, 130),
+      title: plainText(item.title) || 'শিরোনাম নেই',
+      summary: plainText(item.description).slice(0, 130),
       url: safeUrl(item.link || src.url),
     }));
     state.customNews = [...state.customNews.filter((n) => n.sourceId !== src.id), ...parsed];
@@ -624,12 +599,13 @@ const init = () => {
   document.getElementById('btn-refresh').addEventListener('click', async () => {
     const icon = document.getElementById('refresh-icon');
     icon.classList.add('animate-spin');
+    showToast('আপডেট করা হচ্ছে…');
+    document.getElementById('header-date').textContent = formatBnDate();
+    refreshNews();
     detectAndFetchWeather(true);
-    fetchLiveGitHubTrending(true);
     if (state.activePage === 'brief') loadBrief();
     for (const s of state.customSources) await fetchCustomFeed(s);
     setTimeout(() => icon.classList.remove('animate-spin'), 700);
-    showToast('আপডেট করা হচ্ছে…');
   });
 
   document.getElementById('btn-gps').addEventListener('click', () => detectAndFetchWeather(true));
@@ -641,6 +617,8 @@ const init = () => {
   document.getElementById('btn-whatsapp').addEventListener('click', openWhatsAppModal);
   document.getElementById('close-whatsapp').addEventListener('click', closeWhatsAppModal);
   document.getElementById('modal-whatsapp').addEventListener('click', (e) => { if (e.target.id === 'modal-whatsapp') closeWhatsAppModal(); });
+
+  document.addEventListener('keydown', (e) => { if (e.key === 'Escape') { closeSourcesModal(); closeWhatsAppModal(); } });
 
   document.getElementById('btn-wa-copy').addEventListener('click', async () => {
     const text = buildWhatsAppText();
@@ -670,7 +648,6 @@ const init = () => {
 
   registerServiceWorker();
   detectAndFetchWeather(false);
-  fetchLiveGitHubTrending(false);
   state.customSources.forEach((s) => fetchCustomFeed(s));
 };
 
