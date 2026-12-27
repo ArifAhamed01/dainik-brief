@@ -188,10 +188,10 @@ class DailyBriefTest(unittest.TestCase):
 
 
 class WeatherAdviceTest(unittest.TestCase):
-    def advice(self, hours, low=20):
+    def advice(self, hours, **now):
         """hours: (hour, temperature, rain %) from now on. Runs the part of app.js above the page code."""
         app = (Path(__file__).parent.parent / "app.js").read_text(encoding="utf-8").split("const renderWeather =")[0]
-        weather = {"currentTemp": 22, "highTemp": 27, "lowTemp": low, "windKmh": 3,
+        weather = {"currentTemp": 22, "feelsLike": 22, "highTemp": 27, "lowTemp": 20, "windKmh": 3, **now,
                    "hourly": [{"hour": h, "temp": t, "rain": r} for h, t, r in hours]}
         script = f"var window = {{}};{app}\nconsole.log(JSON.stringify(computeWeatherAdvice({json.dumps(weather)})))"
         return json.loads(subprocess.run(["node", "-"], input=script, capture_output=True, text=True, check=True).stdout)
@@ -199,6 +199,13 @@ class WeatherAdviceTest(unittest.TestCase):
     def test_clothing_counts_the_coming_night(self):
         self.assertEqual(self.advice([(19, 22, 0), (5, 10, 0)])["clothing"]["level"], "heavy")
         self.assertEqual(self.advice([(19, 22, 0), (5, 21, 0)])["clothing"]["level"], "normal")
+
+    def test_heat_is_not_called_comfortable(self):
+        self.assertEqual(self.advice([(9, 30, 0), (14, 38, 0)], currentTemp=30, highTemp=38)["clothing"]["level"], "hot")
+        self.assertEqual(self.advice([(9, 30, 0)], currentTemp=30, feelsLike=37)["clothing"]["level"], "hot")
+        # In the evening the day's heat is over.
+        evening = self.advice([(20, 27, 0), (21, 26, 0)], currentTemp=27, feelsLike=28, highTemp=36, lowTemp=25)["clothing"]
+        self.assertEqual((evening["level"], evening["reason"]), ("normal", "তাপমাত্রা ২৫° থেকে ২৭° এর মধ্যে আরামদায়ক থাকবে।"))
 
     def test_dry_hours_are_not_called_rain(self):
         self.assertEqual(self.advice([(19, 22, 0), (20, 22, 60), (21, 22, 40), (22, 22, 0), (6, 21, 80)])["rainWindowText"],

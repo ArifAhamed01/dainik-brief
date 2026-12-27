@@ -121,13 +121,15 @@ const computeWeatherAdvice = (w) => {
 
   const cur = Math.round(w.currentTemp);
   const low = Math.min(w.lowTemp, ...hourly.map((h) => h.temp)); // lowTemp is today's; the coming night can be colder
+  const peak = Math.max(cur, ...hourly.map((h) => h.temp)); // highTemp may already be over by evening
+  const hot = Math.max(peak, w.feelsLike);
   const wind = Math.round(w.windKmh || 0);
   const effLow = low - (wind >= 15 ? 2 : 0);
 
   let clothing = {
     level: 'normal',
     verdict: 'সাধারণ হালকা পোশাকই যথেষ্ট',
-    reason: `তাপমাত্রা ${toBn(cur)}° থেকে ${toBn(Math.round(w.highTemp))}° এর মধ্যে আরামদায়ক থাকবে।`,
+    reason: `তাপমাত্রা ${toBn(low)}° থেকে ${toBn(peak)}° এর মধ্যে আরামদায়ক থাকবে।`,
     icon: '👕',
   };
   if (effLow <= 11 || cur <= 13) {
@@ -143,6 +145,13 @@ const computeWeatherAdvice = (w) => {
       verdict: 'সকালে ও রাতে হালকা শীতের পোশাক নিন',
       reason: `দিনে আরামদায়ক হলেও সন্ধ্যার পর তাপমাত্রা ${toBn(low)}° পর্যন্ত নেমে আসবে।`,
       icon: '🧥',
+    };
+  } else if (hot >= 33) {
+    clothing = {
+      level: 'hot',
+      verdict: 'পাতলা সুতির ঢিলেঢালা পোশাক পরুন',
+      reason: `গরম ${toBn(hot)}° পর্যন্ত লাগতে পারে। সাথে পানি রাখুন।`,
+      icon: '🥵',
     };
   }
 
