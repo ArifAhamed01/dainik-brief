@@ -1,13 +1,12 @@
-const CACHE_NAME = 'dainik-brief-v6';
+const CACHE_NAME = 'dainik-brief-v7';
 const NETWORK_FIRST_SUFFIXES = ['/data.js', '/index.html', '/style.css', '/app.js', '/'];
-const CACHE_FIRST_SUFFIXES = ['/icon.svg', '/icon-192.png', '/icon-512.png', '/manifest.json'];
+const CACHE_FIRST_SUFFIXES = ['/icon-192.png', '/icon-512.png', '/manifest.json'];
 const CORE_ASSETS = [
   './',
   './index.html',
   './style.css',
   './app.js',
   './data.js',
-  './icon.svg',
   './icon-192.png',
   './icon-512.png',
   './fonts/noto-sans-bengali-bengali.woff2',
