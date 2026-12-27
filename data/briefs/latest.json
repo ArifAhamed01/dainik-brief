@@ -1,54 +1,54 @@
 {
   "date": "2026-12-27",
-  "headline": "Hench হলো এমন একটি AI বট দল যা আপনার সাথে কাজ করে, যা আপনাকে একাধিক ডিভাইস থেকে কোড করার সুযোগ দেয় এবং SSH করার ঝামেলা দূর করে।",
+  "headline": "Hench একটি AI বট দল যা আপনার সাথে কাজ করে এবং আপনার অনুপস্থিতিতেও কাজ করতে পারে, যা আপনাকে SSH ছাড়াই একাধিক ডিভাইস থেকে কোডিং করার স্বাধীনতা দেয়।",
   "items": [
     {
       "name": "Hench",
-      "what": "Hench হলো এমন একটি AI বট দল যা আপনার সাথে কাজ করে, যা আপনাকে একাধিক ডিভাইস থেকে কোড করার সুযোগ দেয়।",
-      "why": "এটি আপনাকে আপনার Mac Mini-তে SSH করার ঝামেলা ছাড়াই Claude code ব্যবহার করতে সাহায্য করবে।",
+      "what": "Hench একটি AI বট দল যা আপনার সাথে কাজ করে এবং আপনার অনুপস্থিতিতেও কাজ করতে পারে।",
+      "why": "এটির মাধ্যমে আপনি SSH করার ঝামেলা ছাড়াই একাধিক ডিভাইস থেকে কোডিং করতে পারবেন।",
       "url": "http://github.com/carbongotfound/hench",
       "source": "Hacker News"
     },
     {
-      "name": "team-lead",
-      "what": "team-lead হলো এমন একটি ব্যবস্থা যা T3 Code-এর জন্য একাধিক এজেন্টের কোডিং দক্ষতা ব্যবহার করে।",
-      "why": "এটি আপনাকে বিভিন্ন কাজের জন্য মডেল নির্বাচন করতে এবং স্বাধীন পর্যালোচকের মাধ্যমে পরিবর্তন যাচাই করতে সাহায্য করবে।",
-      "url": "https://github.com/flatmoonsociety/team-lead",
+      "name": "agents-tray",
+      "what": "agents-tray হলো একটি ট্রেই অ্যাপ যা Windows, macOS এবং Linux-এ Claude Code, Codex CLI এবং Antigravity CLI পরিচালনা করে।",
+      "why": "এটি আপনাকে চলমান সেশনগুলি দেখা এবং সাবস্ক্রিপশন সীমা নিরীক্ষণ করতে সাহায্য করবে।",
+      "url": "https://github.com/itsa-shame/agents-tray",
+      "source": "GitHub"
+    },
+    {
+      "name": "notchamic",
+      "what": "notchamic হলো একটি নেটিভ Swift অ্যাপ যা Mac-এর notch বা Dynamic Island ব্যবহার করে বিভিন্ন ফাংশন নিয়ন্ত্রণ করে।",
+      "why": "এই অ্যাপটি আপনাকে মেনু বারে বিভিন্ন প্রয়োজনীয় কাজ, যেমন Claude ও Codex সীমা দেখা, পরিচালনা করতে সাহায্য করবে।",
+      "url": "https://github.com/rifatwahid/notchamic",
       "source": "GitHub"
     },
     {
       "name": "Liny",
-      "what": "Liny হলো একটি ওপেন সোর্স মাল্টি-মডেল প্রোগ্রামিং ওয়ার্কস্টেশন।",
-      "why": "এটি আপনাকে Claude Code, Codex সহ বিভিন্ন মডেলকে কাজ ভাগ করে নিতে, পারস্পরিক পর্যালোচনা করতে এবং বিভিন্ন প্ল্যাটফর্মে ফলাফল দেখতে সাহায্য করে।",
+      "what": "Liny হলো একটি ওপেন সোর্স মাল্টি-মডেল প্রোগ্রামিং ওয়ার্কস্টেশন যা বিভিন্ন AI মডেলকে কাজ ভাগ করে দিতে দেয়।",
+      "why": "আপনি মোবাইল বা ডেস্কটপ থেকে বিভিন্ন মডেলের আউটপুট তুলনা করে সেরা সমাধানটি বেছে নিতে পারবেন।",
       "url": "https://github.com/laolin5564/Liny",
       "source": "GitHub"
     },
     {
       "name": "Jig Screen",
-      "what": "Jig Screen হলো একটি macOS স্ক্রিনসেভার যা Claude Code সেশনগুলি নিরীক্ষণ করে।",
-      "why": "এটি আপনাকে সহজেই দেখতে সাহায্য করবে যে কতগুলি Claude Code সেশন চলছে, সম্পন্ন হয়েছে বা ব্যাকলগে আছে।",
+      "what": "Jig Screen হলো একটি macOS স্ক্রিনসেভার যা Claude Code সেশনগুলির অবস্থা নিরীক্ষণ করে।",
+      "why": "এটি আপনাকে সহজেই দেখতে সাহায্য করবে কতগুলি সেশন চলছে, কতগুলি শেষ হয়েছে এবং ব্যাকলগে কতগুলি কাজ বাকি আছে।",
       "url": "https://github.com/HammaRidgeVentures/jig-ui-macos",
       "source": "Hacker News"
     },
     {
-      "name": "meeting-room",
-      "what": "meeting-room হলো এমন একটি অ্যাপ্লিকেশন যেখানে Claude, Codex এবং Gemini একসাথে আলোচনা করে।",
-      "why": "এটি আপনাকে একবার প্রশ্ন করে প্রতিটি মডেলের কাছ থেকে উত্তর পেতে এবং তাদের আলোচনা ও ভোট দেখতে দেয়।",
-      "url": "https://github.com/donsinhat/meeting-room",
+      "name": "agent-screens",
+      "what": "agent-screens হলো একটি টুল যা আপনার Linux PC-তে প্রতিটি Claude Code এবং Codex সেশনের জন্য ব্যক্তিগত স্ক্রিন সরবরাহ করে।",
+      "why": "এটি আপনাকে বিভিন্ন চলমান AI সেশনগুলিকে আলাদাভাবে পর্যবেক্ষণ করার সুযোগ দেবে।",
+      "url": "https://github.com/ajanraj/agent-screens",
       "source": "GitHub"
     },
     {
-      "name": "athren-recall",
-      "what": "athren-recall হলো একটি Mac অ্যাপ যা আপনাকে কোনো কিছু উল্লেখ করার পর Tab দুবার চাপলে সেই লিঙ্ক Claude Code বা Codex প্রম্পটে খুঁজে দেয়।",
-      "why": "এটি আপনাকে দ্রুত প্রাসঙ্গিক লিঙ্কগুলি আপনার কোডিং সেশনে ফিরিয়ে আনতে সাহায্য করবে।",
-      "url": "https://github.com/LucasDuys/athren-recall",
-      "source": "GitHub"
-    },
-    {
-      "name": "ThreadDelta",
-      "what": "ThreadDelta হলো একটি টুল যা ব্যাকআপ বা কম্পিউটার স্থানান্তরের পরে Codex এবং Claude Code সেশন ফাইল পরীক্ষা করে।",
-      "why": "এটি আপনাকে কোনো ইনস্টলেশন বা আপলোড ছাড়াই আপনার ব্রাউজারে দুটি ফোল্ডার বা ম্যানিফেস্ট অফলাইনে তুলনা করতে দেয়।",
-      "url": "https://github.com/flashonion/ThreadDelta",
+      "name": "session-recall",
+      "what": "session-recall হলো একটি Claude Code প্লাগইন যা Claude-কে আপনার পূর্ববর্তী সেশনগুলি অনুসন্ধান এবং পড়তে সক্ষম করে।",
+      "why": "এই প্লাগইনটি আপনাকে আপনার পুরনো কাজ এবং আলোচনাগুলি সহজে খুঁজে বের করতে সাহায্য করবে।",
+      "url": "https://github.com/dorukozgen/session-recall",
       "source": "GitHub"
     }
   ],

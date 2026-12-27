@@ -1,4 +1,4 @@
-// Auto-updated by GitHub Actions on 2026-12-27 01:10 UTC
+// Auto-updated by GitHub Actions on 2026-12-27 00:52 UTC
 
 window.CATEGORY_NEWS = {
   "বাংলাদেশ": [
@@ -14,9 +14,9 @@ window.CATEGORY_NEWS = {
       "scope": "local",
       "source": "প্রথম আলো",
       "time": "২৭ ডিসেম্বর",
-      "title": "খেজুরের রস কেন এত প্রিয়",
-      "summary": "খেজুরের রস এত জনপ্রিয় হওয়ার প্রথম কারণ এর স্বাদ। শীতের ঠান্ডা আবহাওয়ায় রস তুলনামূলক ধীরে গাঁজে। ফলে সংগ্রহের পর দ্রুত টক হয়ে যাওয়ার আশঙ্কা গরমকালের তুলনায় কম…",
-      "url": "https://www.kishoralo.com/feature/5mutj3v9dz"
+      "title": "বিজিবির গাড়িতে আগুন, পদ্মা সেতু হয়ে ২১ জেলায় যান চলাচল বন্ধ",
+      "summary": "ভাঙ্গায় ঢাকা-বরিশাল মহাসড়কসহ বিভিন্ন এলাকায় সকাল সাড়ে ৭টা থেকে দুপুর সাড়ে ১২টা পর্যন্ত নাশকতার ঘটনা ঘটে।",
+      "url": "https://www.prothomalo.com/bangladesh/h26l88ftq9"
     },
     {
       "scope": "local",
@@ -38,9 +38,9 @@ window.CATEGORY_NEWS = {
       "scope": "local",
       "source": "প্রথম আলো",
       "time": "২৭ ডিসেম্বর",
-      "title": "‘দোষের বেলায় কও, চাঁদেরও কলঙ্ক আছে। নিজের কলঙ্ক ঢাকতে ফিল্টার মারো’ — কোল্ড সুপারমুন",
-      "summary": "বাংলাদেশের আকাশে দেখা গেল বিরল কোল্ড সুপারমুন। প্রায় ৯ বছর পর পূর্ণিমার চাঁদ পৃথিবীর সবচেয়ে কাছে এসেছে। দূরত্ব মাত্র ৩ লাখ ৫৬ হাজার ৭৪০ কিলোমিটার। সাধারণত…",
-      "url": "https://www.prothomalo.com/fun/rgmi2jzmyl"
+      "title": "শীতের সকালে ঘুম ভাঙতে কষ্ট হয়? ভোরের অলসতা কাটাতে নবীজির ৩ অভ্যাস",
+      "summary": "সূর্যের আলো কম থাকায় কারও কারও ঘুম বেশি পায়, কাজে মন বসে না বা অকারণে মন ভারী লাগে। আধুনিক মনোবিজ্ঞানে একে মৌসুমি অবসাদ বলা হয়।",
+      "url": "https://www.prothomalo.com/religion/islam/erdxxfhdcc"
     },
     {
       "scope": "local",
@@ -62,9 +62,9 @@ window.CATEGORY_NEWS = {
       "scope": "local",
       "source": "প্রথম আলো",
       "time": "২৭ ডিসেম্বর",
-      "title": "সিনথেটিক ওষুধের যাত্রা কীভাবে শুরু হলো",
-      "summary": "১৮৯৭ সালে জার্মান রসায়নবিদ ফেলিক্স হফম্যান এক অভূতপূর্ব কাজ করেছিলেন। স্যালিসাইলিক অ্যাসিডকে তিনি খুবই সাধারণ একটি রাসায়নিক বিক্রিয়ার মাধ্যমে…",
-      "url": "https://www.bigganchinta.com/chemistry/ljkjch0uck"
+      "title": "হাটহাজারীতে নিষিদ্ধ ছাত্রলীগের মিছিল ঘিরে ছাত্রদলের সঙ্গে সংঘর্ষ, ককটেল বিস্ফোরণ ও গোলাগুলি",
+      "summary": "শনিবার দিবাগত রাত ১২টা থেকে রাত দুইটা পর্যন্ত চট্টগ্রাম বিশ্ববিদ্যালয়ের ১ নম্বর রেলগেট এলাকায় থেমে থেমে ককটেল বিস্ফোরণ ও গুলির শব্দ শোনা যায়। এ প্রতিবেদন লেখা…",
+      "url": "https://www.prothomalo.com/bangladesh/district/cvsbkzuu7n"
     },
     {
       "scope": "local",
@@ -84,19 +84,19 @@ window.CATEGORY_NEWS = {
     },
     {
       "scope": "local",
-      "source": "প্রথম আলো",
-      "time": "২৭ ডিসেম্বর",
-      "title": "মামাতো বোনের প্রেম, দাদির কাণ্ড, আলোচনায় জোভান–তটিনীর ‘মামাতো বউ’",
-      "summary": "অভিনেতা ফারহান আহমেদ জোভান ও অভিনেত্রী তটিনী অভিনীত নাটকটি মুক্তির পর থেকেই ইউটিউবে দর্শকের মনোযোগ কেড়েছে।",
-      "url": "https://www.prothomalo.com/entertainment/tv/3hwdyldv2q"
-    },
-    {
-      "scope": "local",
       "source": "ঢাকা পোস্ট",
       "time": "২৭ ডিসেম্বর",
       "title": "পরপর দুই দিন ট্রেন লাইনচ্যুত, রেলপথ পাহারায় যুবদলের নেতাকর্মীরা",
       "summary": "",
       "url": "https://www.dhakapost.com/country/508267"
+    },
+    {
+      "scope": "local",
+      "source": "BBC বাংলা",
+      "time": "২৫ ডিসেম্বর",
+      "title": "শেখ হাসিনার দেশে ফেরার চেষ্টায় দিল্লি কী করে, সেদিকেই ঢাকার নজর",
+      "summary": "বাংলাদেশ সরকারের নীতিনির্ধারকদের অনেকে মনে করছেন, দিল্লির সম্মতি ও সহায়তা ছাড়া শেখ হাসিনার পক্ষে তার ফেরার রাজনৈতিক চেষ্টা বা পরিকল্পনা দৃশ্যমান করা সম্ভব নয়।…",
+      "url": "https://www.bbc.com/bengali/articles/c6gmmv3zn80do?at_medium=RSS&at_campaign=rss"
     }
   ],
   "আন্তর্জাতিক": [
@@ -177,7 +177,7 @@ window.CATEGORY_NEWS = {
       "source": "Al Jazeera",
       "time": "২৭ ডিসেম্বর",
       "title": "Netanyahu rallies thousands against Israel’s new government in Tel Aviv",
-      "summary": "Police say 31 officers were injured and 29 people arrested after protesters clashed with security forces.",
+      "summary": "According to police, five officers hurt and three 'rioters' arrested after protesters clashed with security forces.",
       "url": "https://www.aljazeera.com/news/2026/12/26/netanyahu-rallies-thousands-against-israels-new-government-in-tel-aviv?traffic_source=rss"
     },
     {
@@ -532,7 +532,7 @@ window.FALLBACK_GITHUB_REPOS = [
   {
     "name": "gmidave/ai-motion-studio",
     "lang": "Shell",
-    "stars": "634",
+    "stars": "633",
     "desc": "all-in-one AI motion graphics & 3D studio toolkit; 38 open-source video, 3D, CAD, voice & audio tools wired for coding agents. By @GMIDave",
     "url": "https://github.com/gmidave/ai-motion-studio"
   },
