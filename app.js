@@ -95,7 +95,6 @@ const state = {
   customSources: safeGetStorage('daily_brief_sources', []),
   customNews: [],
   githubRepos: readCache('daily_brief_gh_cache_v2', GITHUB_TTL_MS) || window.FALLBACK_GITHUB_REPOS,
-  aiNews: (window.CATEGORY_NEWS['প্রযুক্তি ও এআই'] || []).slice(0, 10),
   darkMode: safeGetStorage('daily_brief_dark', false),
 };
 
@@ -336,7 +335,7 @@ const renderTechPage = () => {
     </a>
   `).join('');
 
-  document.getElementById('ai-news-list').innerHTML = state.aiNews.map((n, i) => renderNewsCard(n, i)).join('');
+  document.getElementById('ai-news-list').innerHTML = (window.CATEGORY_NEWS['প্রযুক্তি ও এআই'] || []).slice(0, 10).map((n, i) => renderNewsCard(n, i)).join('');
 };
 
 const fetchBriefFile = async (name) => {
@@ -412,17 +411,15 @@ const fetchOpenMeteo = async (lat, lon, label, fromGps = false) => {
   const cur = data.current;
   const daily = data.daily;
   const info = wmoToInfo(cur.weather_code);
-  const now = new Date();
 
-  const fromHour = new Date(now);
-  fromHour.setMinutes(0, 0, 0);
-  const hourly = [];
-  for (let i = 0; i < data.hourly.time.length && hourly.length < 12; i++) {
-    const t = new Date(data.hourly.time[i]);
-    if (t >= fromHour) {
-      hourly.push({ hour: t.getHours(), temp: Math.round(data.hourly.temperature_2m[i]), rain: Math.round(data.hourly.precipitation_probability[i] ?? 0), code: data.hourly.weather_code[i] });
-    }
-  }
+  // Hours follow the clock of the place, not of the phone: abroad with GPS off, this shows Dhaka.
+  const from = data.hourly.time.findIndex((t) => t >= cur.time.slice(0, 13));
+  const hourly = data.hourly.time.slice(from, from + 12).map((t, i) => ({
+    hour: Number(t.slice(11, 13)),
+    temp: Math.round(data.hourly.temperature_2m[from + i]),
+    rain: Math.round(data.hourly.precipitation_probability[from + i] ?? 0),
+    code: data.hourly.weather_code[from + i],
+  }));
 
   state.weather = {
     location: label,
@@ -505,6 +502,14 @@ const fetchLiveGitHubTrending = async (force = false) => {
     writeCache('daily_brief_gh_cache_v2', state.githubRepos);
     renderTechPage();
   } catch {}
+};
+
+const refreshNews = () => {
+  const s = document.createElement('script');
+  s.src = './data.js';
+  s.onload = () => { s.remove(); renderHomeNews(); renderCategoriesPage(); renderTechPage(); };
+  s.onerror = () => { s.remove(); showToast('নতুন খবর আনা যায়নি'); };
+  document.head.append(s);
 };
 
 const fetchCustomFeed = async (src) => {
@@ -624,12 +629,14 @@ const init = () => {
   document.getElementById('btn-refresh').addEventListener('click', async () => {
     const icon = document.getElementById('refresh-icon');
     icon.classList.add('animate-spin');
+    showToast('আপডেট করা হচ্ছে…');
+    document.getElementById('header-date').textContent = formatBnDate();
+    refreshNews();
     detectAndFetchWeather(true);
     fetchLiveGitHubTrending(true);
     if (state.activePage === 'brief') loadBrief();
     for (const s of state.customSources) await fetchCustomFeed(s);
     setTimeout(() => icon.classList.remove('animate-spin'), 700);
-    showToast('আপডেট করা হচ্ছে…');
   });
 
   document.getElementById('btn-gps').addEventListener('click', () => detectAndFetchWeather(true));

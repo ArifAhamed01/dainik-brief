@@ -4,6 +4,7 @@ Uses only Python standard library so no pip installs are required.
 """
 
 import datetime
+import email.utils
 import html
 import http.client
 import json
@@ -64,10 +65,18 @@ def fetch_url(url: str, headers=None, timeout: int = 12) -> bytes:
         return resp.read()
 
 
-def today_bn() -> str:
-    now = datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=6)))
-    day = str(now.day).translate(BN_DIGITS)
-    return f"{day} {BN_MONTHS[now.month]}"
+def published_bn(node) -> str:
+    """The day the feed says it was published, in Dhaka. Blank when the feed gives no usable date."""
+    raw = (node.findtext("pubDate") or node.findtext("{http://www.w3.org/2005/Atom}published") or "").strip()
+    try:
+        when = email.utils.parsedate_to_datetime(raw)
+    except ValueError:
+        try:
+            when = datetime.datetime.fromisoformat(raw)  # Dhaka Post and The Verge
+        except ValueError:
+            return ""
+    when = when.astimezone(datetime.timezone(datetime.timedelta(hours=6)))
+    return f"{str(when.day).translate(BN_DIGITS)} {BN_MONTHS[when.month]}"
 
 
 def parse_rss(xml_bytes: bytes, source: str, scope: str, limit: int = 6):
@@ -101,7 +110,7 @@ def parse_rss(xml_bytes: bytes, source: str, scope: str, limit: int = 6):
         items.append({
             "scope": scope,
             "source": source,
-            "time": today_bn(),
+            "time": published_bn(node),
             "title": title,
             "summary": summary,
             "url": link,

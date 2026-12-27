@@ -13,7 +13,7 @@ from unittest import mock
 
 import daily_brief
 import update_data
-from validate_data import _extract_json_block
+from validate_data import _extract_json_block, validate_data
 
 RSS = b"<rss><channel>" + b"".join(
     b"<item><title>new %d</title><link>https://e.x/%d</link></item>" % (n, n) for n in range(6)) + b"</channel></rss>"
@@ -55,6 +55,29 @@ class UpdateDataTest(unittest.TestCase):
             self.run_main(mock.Mock(side_effect=urllib.error.URLError("down")))
         self.assertTrue(caught.exception.code)
         self.assertEqual(Path("data.js").read_text(encoding="utf-8"), OLD)
+
+    def test_news_shows_its_own_publish_day_in_dhaka(self):
+        def day(tag):
+            item = f"<item><title>t</title><link>https://e.x/</link>{tag}</item>"
+            return update_data.parse_rss(f"<rss><channel>{item}</channel></rss>".encode(), "S", "world")[0]["time"]
+        self.assertEqual(day("<pubDate>Wed, 23 Dec 2026 20:00:00 GMT</pubDate>"), "২৪ ডিসেম্বর")
+        self.assertEqual(day("<pubDate>Sat, 26 Dec 26 23:30:00 +0600\n</pubDate>"), "২৬ ডিসেম্বর")  # The Daily Star
+        self.assertEqual(day("<pubDate>2026-12-27T06:21:46+06:00</pubDate>"), "২৭ ডিসেম্বর")  # Dhaka Post
+        self.assertEqual(day(""), "")
+        self.assertEqual(day("<pubDate>soon</pubDate>"), "")
+        atom = b"""<feed xmlns="http://www.w3.org/2005/Atom"><entry><title>t</title><link href="https://e.x/"/>
+            <updated>2026-12-26T00:00:00Z</updated><published>2026-12-24T13:00:00-05:00</published></entry></feed>"""
+        self.assertEqual(update_data.parse_rss(atom, "S", "world")[0]["time"], "২৫ ডিসেম্বর")
+
+    def test_only_links_are_checked_for_javascript(self):
+        def check(title, url):
+            news = {"c": [{"title": f"{title} {n}", "url": url, "summary": "x" * 50} for n in range(10)]}
+            path = Path(tempfile.mkdtemp()) / "data.js"
+            path.write_text(f"window.CATEGORY_NEWS = {json.dumps(news)};\n", encoding="utf-8")
+            validate_data(path)
+        check("JavaScript: 30 years on", "https://e.x/")
+        with self.assertRaises(SystemExit):
+            check("News", " JavaScript:alert(1)")
 
     def test_copycat_repos_are_dropped(self):
         self.assertFalse(update_data.is_organic({"stargazers_count": 734, "forks_count": 4}))
