@@ -1,4 +1,4 @@
-// Auto-updated by GitHub Actions on 2026-12-27 00:52 UTC
+// Auto-updated by GitHub Actions on 2026-12-27 06:13 UTC
 
 window.CATEGORY_NEWS = {
   "বাংলাদেশ": [
@@ -6,97 +6,97 @@ window.CATEGORY_NEWS = {
       "scope": "local",
       "source": "BBC বাংলা",
       "time": "",
-      "title": "সীমান্তে ‘কোনো পুশ ইন হবে না’: স্বরাষ্ট্রমন্ত্রী",
-      "summary": "বাংলাদেশের স্বরাষ্ট্রমন্ত্রী সালাহউদ্দিন আহমদ বলেছেন, বাংলাদেশের সীমান্ত প্রহরীরা এবং জনগণ পাহারা দিচ্ছে, এখানে কোনো পুশ ইন হবে না। এদিকে, কার্যক্রম নিষিদ্ধ…",
-      "url": "https://www.bbc.co.uk/bengali/live/cmpww2kdqv8zt?at_medium=RSS&at_campaign=rss"
+      "title": "শেখ হাসিনাসহ সাজাপ্রাপ্ত আওয়ামী লীগ নেতারা সীমান্ত দিয়ে দেশে ঢুকলেই গ্রেফতার: চিফ প্রসিকিউটর",
+      "summary": "বাংলাদেশে আন্তর্জাতিক অপরাধ ট্রাইব্যুনালের (আইসিটি) চিফ প্রসিকিউটর মো. আমিনুল ইসলাম আজ রোববার যশোরের বেনাপোল সীমান্ত পরিদর্শনের পর সাংবাদিকদের বলেছেন, শেখ…",
+      "url": "https://www.bbc.co.uk/bengali/live/c85yye3wr2klt?at_medium=RSS&at_campaign=rss"
     },
     {
       "scope": "local",
       "source": "প্রথম আলো",
       "time": "২৭ ডিসেম্বর",
-      "title": "বিজিবির গাড়িতে আগুন, পদ্মা সেতু হয়ে ২১ জেলায় যান চলাচল বন্ধ",
-      "summary": "ভাঙ্গায় ঢাকা-বরিশাল মহাসড়কসহ বিভিন্ন এলাকায় সকাল সাড়ে ৭টা থেকে দুপুর সাড়ে ১২টা পর্যন্ত নাশকতার ঘটনা ঘটে।",
-      "url": "https://www.prothomalo.com/bangladesh/h26l88ftq9"
+      "title": "‘পাকিস্তান’ শুনেই ধরে নিলেন আমাদের টাকা নেই, গোল্ডকে পাল্টা প্রশ্ন মুলতান মালিকের",
+      "summary": "আইপিএলের সঙ্গে পাল্লা দিতে গিয়ে পিএসএলে তারকা ক্রিকেটারদের যে অঙ্কের চুক্তি প্রস্তাব করা হচ্ছে, পাকিস্তান তা কোথা থেকে জোগাবে, সে প্রশ্ন তুলেছিলেন গোল্ড।",
+      "url": "https://www.prothomalo.com/sports/cricket/nrjahj3gb0"
     },
     {
       "scope": "local",
       "source": "ঢাকা পোস্ট",
       "time": "২৭ ডিসেম্বর",
-      "title": "চট্টগ্রামে আ. লীগের ঝটিকা মিছিল, সাবেক দুই কাউন্সিলরসহ গ্রেপ্তার ৮",
+      "title": "সোমবার শুরু হচ্ছে প্রাথমিক বৃত্তি পরীক্ষা, চলবে ৪ দিন",
       "summary": "",
-      "url": "https://www.dhakapost.com/national/508270"
+      "url": "https://www.dhakapost.com/education/508338"
     },
     {
       "scope": "local",
       "source": "BBC বাংলা",
-      "time": "২৬ ডিসেম্বর",
-      "title": "আওয়ামী লীগের বিক্ষোভ-সহিংসতায় ঢাকার সঙ্গে দক্ষিণের সড়ক যোগাযোগ বন্ধ",
-      "summary": "কার্যক্রম নিষিদ্ধ দল আওয়ামী লীগের কর্মসূচি ঘিরে দেশের দক্ষিণাঞ্চলের যোগাযোগ ব্যবস্থায় অচলাবস্থা সৃষ্টি হয়েছে।",
-      "url": "https://www.bbc.com/bengali/articles/cqdjjg74z7p3o?at_medium=RSS&at_campaign=rss"
+      "time": "২৭ ডিসেম্বর",
+      "title": "শেখ হাসিনার দেশে ফেরা নিয়ে এখনো কেন এত বিভ্রান্তি ও অস্পষ্টতা",
+      "summary": "সোমবার দেশে ফেরার ঘোষণা দিয়েছেন শেখ হাসিনা। শেষ পর্যন্ত আদৌ ঘটবে কি না তা নিয়ে গুরুতর প্রশ্ন থেকেই যাচ্ছে।",
+      "url": "https://www.bbc.com/bengali/articles/cmvgg6z4wq15o?at_medium=RSS&at_campaign=rss"
     },
     {
       "scope": "local",
       "source": "প্রথম আলো",
       "time": "২৭ ডিসেম্বর",
-      "title": "শীতের সকালে ঘুম ভাঙতে কষ্ট হয়? ভোরের অলসতা কাটাতে নবীজির ৩ অভ্যাস",
-      "summary": "সূর্যের আলো কম থাকায় কারও কারও ঘুম বেশি পায়, কাজে মন বসে না বা অকারণে মন ভারী লাগে। আধুনিক মনোবিজ্ঞানে একে মৌসুমি অবসাদ বলা হয়।",
-      "url": "https://www.prothomalo.com/religion/islam/erdxxfhdcc"
+      "title": "এআই–চালিত সাইবার হামলা: ব্যাংকিং খাতে নতুন বিপদ",
+      "summary": "স্মার্টফোনে কেনাকাটা, অনলাইন ব্যাংকিং, রাইড বুকিং কিংবা সামাজিক যোগাযোগমাধ্যম—প্রযুক্তি এখন আমাদের দৈনন্দিন যাপনের অবিচ্ছেদ্য অংশ। কৃত্রিম বুদ্ধিমত্তা এসব…",
+      "url": "https://www.haal.fashion/lifestyle/vnrbj09pf8"
     },
     {
       "scope": "local",
       "source": "ঢাকা পোস্ট",
       "time": "২৭ ডিসেম্বর",
-      "title": "ঘন কুয়াশায় পাটুরিয়া-দৌলতদিয়া নৌ রুটে ফেরি চলাচল বন্ধ",
+      "title": "ইসির পরামর্শ ছাড়া ডিসি-এসপি-ইউএনওদের বদলি করা যাবে না",
       "summary": "",
-      "url": "https://www.dhakapost.com/country/508269"
+      "url": "https://www.dhakapost.com/national/508337"
     },
     {
       "scope": "local",
       "source": "BBC বাংলা",
-      "time": "২৬ ডিসেম্বর",
-      "title": "রাজনৈতিক অস্থিরতা-সংঘাতের দিকে এগোচ্ছে বাংলাদেশ?",
-      "summary": "দেশে যেসব রাজনৈতিক দল সক্রিয় আছে, বিশেষ করে জামায়াত-এনসিপি জোট প্রত্যক্ষ কিংবা পরোক্ষ কোনোভাবেই আওয়ামী লীগের সঙ্গে কোনো আলোচনার পক্ষপাতী নয়।",
-      "url": "https://www.bbc.com/bengali/articles/cm62270lx5gjo?at_medium=RSS&at_campaign=rss"
+      "time": "২৭ ডিসেম্বর",
+      "title": "ইসরায়েলের হামলায় হেজবুল্লাহর শীর্ষ সামরিক কমান্ডার নিহত",
+      "summary": "চলতি মাসে বেনিয়ামিন নেতানিয়াহুর স্থলাভিষিক্ত হয়ে গাদি আইজেনকোট প্রধানমন্ত্রী হওয়ার পর হেজবুল্লাহর ওপর এটিই ইসরায়েলের সবচেয়ে বড় ধরনের হামলা।",
+      "url": "https://www.bbc.com/bengali/articles/cwddd6d16ev7o?at_medium=RSS&at_campaign=rss"
     },
     {
       "scope": "local",
       "source": "প্রথম আলো",
       "time": "২৭ ডিসেম্বর",
-      "title": "হাটহাজারীতে নিষিদ্ধ ছাত্রলীগের মিছিল ঘিরে ছাত্রদলের সঙ্গে সংঘর্ষ, ককটেল বিস্ফোরণ ও গোলাগুলি",
-      "summary": "শনিবার দিবাগত রাত ১২টা থেকে রাত দুইটা পর্যন্ত চট্টগ্রাম বিশ্ববিদ্যালয়ের ১ নম্বর রেলগেট এলাকায় থেমে থেমে ককটেল বিস্ফোরণ ও গুলির শব্দ শোনা যায়। এ প্রতিবেদন লেখা…",
-      "url": "https://www.prothomalo.com/bangladesh/district/cvsbkzuu7n"
+      "title": "নোয়াখালীতে ওবায়দুল কাদেরের ভাইয়ের বাড়ির ফটকে আগুন, ভাঙচুর",
+      "summary": "মোটরসাইকেল নিয়ে একদল তরুণ ও যুবক বসুরহাট পৌরসভার বিভিন্ন এলাকায় মহড়া দেন। একপর্যায়ে তাঁরা রাত সাড়ে ১১টার দিকে শাহদাত হোসেনের বাড়ির ফটকে আগুন দেন।",
+      "url": "https://www.prothomalo.com/bangladesh/3nghq8yu5z"
     },
     {
       "scope": "local",
       "source": "ঢাকা পোস্ট",
       "time": "২৭ ডিসেম্বর",
-      "title": "রাজধানীতে যুবদলের ঘেরাওয়ের পর পত্রিকা অফিস থেকে আটক ১৭",
+      "title": "এসিআই মোটরসে চাকরি, ভাতা-বিমাসহ রয়েছে প্রভিডেন্ট ফান্ড",
       "summary": "",
-      "url": "https://www.dhakapost.com/national/508268"
+      "url": "https://www.dhakapost.com/jobs-career/508336"
     },
     {
       "scope": "local",
       "source": "BBC বাংলা",
-      "time": "২৬ ডিসেম্বর",
-      "title": "কেএনএফ এর হাতে জিম্মি তিন জনের মুক্তি মেলেনি তিন সপ্তাহেও",
-      "summary": "বাংলাদেশের পার্বত্য এলাকায় সশস্ত্র গোষ্ঠী কেএনএফ এর হাত থেকে তিন জিম্মিকে উদ্ধারে আলোচনা, অভিযান পরিচালনাসহ সরকারের পক্ষ থেকে নানা পদক্ষেপের কথা বলা হলেও তিন…",
-      "url": "https://www.bbc.com/bengali/articles/c9p88n1342zlo?at_medium=RSS&at_campaign=rss"
+      "time": "২৭ ডিসেম্বর",
+      "title": "পত্রিকা: 'ভারতে হাসিনার কর্মকাণ্ডে আবারও বাধাগ্রস্ত হতে পারে তারেকের দিল্লি সফর'",
+      "summary": "আজ রোববার ২৭শে ডিসেম্বর ঢাকা থেকে প্রকাশিত পত্রিকাগুলোয় ক্ষমতাচ্যুত প্রধানমন্ত্রী শেখ হাসিনার দেশে ফেরার চেষ্টার বিষয়ে খবর প্রাধান্য পেয়েছে। এই ইস্যুতেই নানা…",
+      "url": "https://www.bbc.com/bengali/articles/cw1lln000m6no?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "scope": "local",
+      "source": "প্রথম আলো",
+      "time": "২৭ ডিসেম্বর",
+      "title": "রিয়াদে হুতিদের ক্ষেপণাস্ত্রের ধ্বংসাবশেষ পড়ে দুই নারী নিহত, বাংলাদেশিসহ আহত ২৪",
+      "summary": "আল–জাজিরার প্রতিবেদনের তথ্য, গত অক্টোবর মাসের পর রিয়াদে হুতিদের হামলায় গতকালই প্রথম কারও নিহত হওয়ার খবর জানা গেল।",
+      "url": "https://www.prothomalo.com/world/middle-east/va99s9772a"
     },
     {
       "scope": "local",
       "source": "ঢাকা পোস্ট",
       "time": "২৭ ডিসেম্বর",
-      "title": "পরপর দুই দিন ট্রেন লাইনচ্যুত, রেলপথ পাহারায় যুবদলের নেতাকর্মীরা",
+      "title": "নতুন বছর হবে শ্রেক, স্পাইডার-ম্যান আর সুপারম্যানদের",
       "summary": "",
-      "url": "https://www.dhakapost.com/country/508267"
-    },
-    {
-      "scope": "local",
-      "source": "BBC বাংলা",
-      "time": "২৫ ডিসেম্বর",
-      "title": "শেখ হাসিনার দেশে ফেরার চেষ্টায় দিল্লি কী করে, সেদিকেই ঢাকার নজর",
-      "summary": "বাংলাদেশ সরকারের নীতিনির্ধারকদের অনেকে মনে করছেন, দিল্লির সম্মতি ও সহায়তা ছাড়া শেখ হাসিনার পক্ষে তার ফেরার রাজনৈতিক চেষ্টা বা পরিকল্পনা দৃশ্যমান করা সম্ভব নয়।…",
-      "url": "https://www.bbc.com/bengali/articles/c6gmmv3zn80do?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.dhakapost.com/entertainment/508335"
     }
   ],
   "আন্তর্জাতিক": [
@@ -104,7 +104,7 @@ window.CATEGORY_NEWS = {
       "scope": "world",
       "source": "BBC World",
       "time": "২৭ ডিসেম্বর",
-      "title": "Hezbollah's top military commander targeted in air strike, Israel says",
+      "title": "Hezbollah's top military commander killed in Israeli air strike",
       "summary": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
       "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss"
     },
@@ -112,9 +112,25 @@ window.CATEGORY_NEWS = {
       "scope": "world",
       "source": "Al Jazeera",
       "time": "২৭ ডিসেম্বর",
-      "title": "Arab bus driver attacked by group of yeshiva Jews",
-      "summary": "An Arab bus driver was injured after being attacked in an illegal Israeli settlement on Saturday.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/arab-bus-driver-attacked-by-group-of-yeshiva-jews?traffic_source=rss"
+      "title": "US ambassador says Cuba is the ‘most isolated’ it has ever been",
+      "summary": "US Ambassador to the UN Mike Waltz said Cuba is ‘the most diplomatically isolated it has ever been’.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/us-ambassador-says-cuba-is-the-most-isolated-it-has-ever-been?traffic_source=rss"
+    },
+    {
+      "scope": "world",
+      "source": "BBC World",
+      "time": "২৭ ডিসেম্বর",
+      "title": "Scores injured as Pro-Netanyahu protesters clash with Israeli police",
+      "summary": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway.",
+      "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "scope": "world",
+      "source": "Al Jazeera",
+      "time": "২৭ ডিসেম্বর",
+      "title": "Israel releases footage of deadly airstrike in southern Syria",
+      "summary": "Israel’s military released footage on Sunday of an airstrike it says killed an individual in southern Syria.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/israel-releases-footage-of-deadly-airstrike-in-southern-syria?traffic_source=rss"
     },
     {
       "scope": "world",
@@ -128,9 +144,9 @@ window.CATEGORY_NEWS = {
       "scope": "world",
       "source": "Al Jazeera",
       "time": "২৭ ডিসেম্বর",
-      "title": "Dominican Republic seizes Cuba-bound fuel shipment",
-      "summary": "Dominican authorities confiscate diesel from Comoros-flagged vessel with help from two US government agencies.",
-      "url": "https://www.aljazeera.com/news/2026/12/27/dominican-republic-seizes-cuba-bound-fuel-shipment?traffic_source=rss"
+      "title": "Serbia heads to presidential polls in shadow of deadly factory blasts",
+      "summary": "Student-backed candidate leads Serbia’s presidential race after deadly factory blasts disrupted campaigning.",
+      "url": "https://www.aljazeera.com/news/2026/12/27/serbia-heads-to-presidential-polls-in-shadow-of-deadly-factory-blasts?traffic_source=rss"
     },
     {
       "scope": "world",
@@ -144,9 +160,9 @@ window.CATEGORY_NEWS = {
       "scope": "world",
       "source": "Al Jazeera",
       "time": "২৭ ডিসেম্বর",
-      "title": "Iran war live: Israel claims killing Hezbollah official; Iraq on high alert",
-      "summary": "Israel's military claims killing Hezbollah chief of staff as the group's supporters resume protests in Beirut.",
-      "url": "https://www.aljazeera.com/news/liveblog/2026/12/27/iran-war-live-israel-claims-killing-hezbollah-official-iraq-on-high-alert?traffic_source=rss"
+      "title": "Protesters tear down posters of Shah Rukh Khan’s latest film",
+      "summary": "Protesters tore down posters for Bollywood star Shah Rukh Khan’s latest film ‘King’ over a controversial fight scene.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/protesters-tear-down-posters-of-shah-rukh-khans-latest-film?traffic_source=rss"
     },
     {
       "scope": "world",
@@ -160,25 +176,9 @@ window.CATEGORY_NEWS = {
       "scope": "world",
       "source": "Al Jazeera",
       "time": "২৭ ডিসেম্বর",
-      "title": "Iraq deploys forces, Kataib Hezbollah issues US embassy alert: What we know",
-      "summary": "Iraq deploys security forces as Kataib Hezbollah warns residents to avoid the US Embassy and banks linked to the PM.",
-      "url": "https://www.aljazeera.com/news/2026/12/26/iraq-deploys-forces-kataib-hezbollah-issues-us-embassy-alert-what-we-know?traffic_source=rss"
-    },
-    {
-      "scope": "world",
-      "source": "BBC World",
-      "time": "২৭ ডিসেম্বর",
-      "title": "Scores reported injured as Pro-Netanyahu protesters clash with Israeli police",
-      "summary": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway.",
-      "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "scope": "world",
-      "source": "Al Jazeera",
-      "time": "২৭ ডিসেম্বর",
-      "title": "Netanyahu rallies thousands against Israel’s new government in Tel Aviv",
-      "summary": "According to police, five officers hurt and three 'rioters' arrested after protesters clashed with security forces.",
-      "url": "https://www.aljazeera.com/news/2026/12/26/netanyahu-rallies-thousands-against-israels-new-government-in-tel-aviv?traffic_source=rss"
+      "title": "Israeli strike targeting Hezbollah commander threatens “fragile” truce",
+      "summary": "An Israeli strike targeting Hezbollah commander Bilal Abu Issa threatens to break Lebanon’s fragile truce.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/israeli-strike-targeting-hezbollah-commander-threatens-fragile-truce-2?traffic_source=rss"
     },
     {
       "scope": "world",
@@ -192,9 +192,9 @@ window.CATEGORY_NEWS = {
       "scope": "world",
       "source": "Al Jazeera",
       "time": "২৭ ডিসেম্বর",
-      "title": "Man City beat Newcastle despite Donnarumma howler, while Brighton win again",
-      "summary": "Manchester City close on Arsenal with 2-1 win against Newcastle, while Brighton beat Fulham, but Liverpool held by Hull.",
-      "url": "https://www.aljazeera.com/sports/2026/12/26/man-city-beat-newcastle-despite-donnarumma-howler-while-brighton-win-again?traffic_source=rss"
+      "title": "Targeted Israeli strike kills Hezbollah’s chief of staff near Beirut",
+      "summary": "The attack on Bilal Abu Issa was 'to remove an immediate threat', Israel's military says.",
+      "url": "https://www.aljazeera.com/news/2026/12/27/israel-says-hezbollahs-chief-of-staff-targeted-in-strike-near-beirut?traffic_source=rss"
     }
   ],
   "অর্থনীতি": [
@@ -308,9 +308,9 @@ window.CATEGORY_NEWS = {
       "scope": "local",
       "source": "The Daily Star",
       "time": "২৭ ডিসেম্বর",
-      "title": "Hamza wins POTM with solid display in Sheffield United win",
-      "summary": "Bangladesh international Hamza Choudhury responded to criticism over his performance in Sheffield United's previous outing with a composed display as the…",
-      "url": "https://www.thedailystar.net/sports/football/news/hamza-wins-potm-solid-display-sheffield-united-win-4370446"
+      "title": "‘Reaching 50 goals isn’t normal’: Raphinha on chasing Messi’s La Liga record",
+      "summary": "Messi set the extraordinary benchmark during the 2011-12 campaign, scoring 50 goals in just 37 league appearances. Now, Raphinha is scoring at an even quicker…",
+      "url": "https://www.thedailystar.net/sports/football/news/reaching-50-goals-isnt-normal-raphinha-chasing-messis-la-liga-record-4370756"
     },
     {
       "scope": "world",
@@ -323,10 +323,10 @@ window.CATEGORY_NEWS = {
     {
       "scope": "local",
       "source": "The Daily Star",
-      "time": "২৬ ডিসেম্বর",
-      "title": "Where have the runs gone in D3 T20?",
-      "summary": "Shortly after Saturday's match, in which Citizens Bank suffered a crushing 75-run defeat, Bangladesh Cricket Board (BCB) president Tamim Iqbal inspected the…",
-      "url": "https://www.thedailystar.net/sports/cricket/news/where-have-the-runs-gone-d3-t20-4370266"
+      "time": "২৭ ডিসেম্বর",
+      "title": "Christmas sacrifice worth it if United escape drop: Pochettino",
+      "summary": "Manchester United manager Mauricio Pochettino said a Christmas spent away from his family and friends will be worth the \"sacrifice\" if he can turn around the…",
+      "url": "https://www.thedailystar.net/sports/football/news/christmas-sacrifice-worth-it-if-united-escape-drop-pochettino-4370716"
     },
     {
       "scope": "world",
@@ -339,10 +339,10 @@ window.CATEGORY_NEWS = {
     {
       "scope": "local",
       "source": "The Daily Star",
-      "time": "২৬ ডিসেম্বর",
-      "title": "Hridoy stars as Nahid endures difficult comeback",
-      "summary": "Tawhid Hridoy carried his impressive international form into domestic cricket, smashing a blistering fifty to guide Fortune to a comprehensive 29-run victory…",
-      "url": "https://www.thedailystar.net/sports/cricket/news/hridoy-stars-nahid-endures-difficult-comeback-4370316"
+      "time": "২৭ ডিসেম্বর",
+      "title": "Iraola fumes over Gomez row after Liverpool draw",
+      "summary": "Andoni Iraola claimed referee Darren England and his assistants would find a way to \"justify their decisions\" after Liverpool were held to a controversial 1-1…",
+      "url": "https://www.thedailystar.net/sports/football/news/iraola-fumes-over-gomez-row-after-liverpool-draw-4370706"
     },
     {
       "scope": "world",
@@ -355,10 +355,10 @@ window.CATEGORY_NEWS = {
     {
       "scope": "local",
       "source": "The Daily Star",
-      "time": "২৬ ডিসেম্বর",
-      "title": "Bavuma hits 84 but England bowlers on top in second Test",
-      "summary": "South Africa captain Temba Bavuma hit 84 but England's bowlers held sway on the first day of the second Test at SuperSport Park on Saturday.",
-      "url": "https://www.thedailystar.net/sports/cricket/news/bavuma-hits-84-england-bowlers-top-second-test-4370311"
+      "time": "২৭ ডিসেম্বর",
+      "title": "What to watch on TV today (27 Dec, 2026)",
+      "summary": "Get all the sporting schedule around the world.",
+      "url": "https://www.thedailystar.net/sports/more-sports/news/what-watch-tv-today-27-dec-2026-4370721"
     },
     {
       "scope": "world",
@@ -371,10 +371,10 @@ window.CATEGORY_NEWS = {
     {
       "scope": "local",
       "source": "The Daily Star",
-      "time": "২৬ ডিসেম্বর",
-      "title": "Villa's deadly duo strike again in 2-0 win over Leeds",
-      "summary": "The Manzambi/Jackson combination has now delivered four goals for the latter, and no duo have been involved in more goals in the English top flight this…",
-      "url": "https://www.thedailystar.net/sports/football/news/villas-deadly-duo-strike-again-2-0-win-over-leeds-4370251"
+      "time": "২৭ ডিসেম্বর",
+      "title": "Cummins hits 58 as Australia all out for 228 in third New Zealand Test",
+      "summary": "Pat Cummins scored a gritty 58 to keep Australia in the hunt as they were bowled out for 228 by New Zealand after lunch on day two of the third Test in…",
+      "url": "https://www.thedailystar.net/sports/cricket/news/australia-all-out-228-third-new-zealand-test-4370701"
     },
     {
       "scope": "world",
@@ -387,10 +387,10 @@ window.CATEGORY_NEWS = {
     {
       "scope": "local",
       "source": "The Daily Star",
-      "time": "২৬ ডিসেম্বর",
-      "title": "PSL's overseas splurge driven by market reality, says Multan franchise owner",
-      "summary": "The Pakistan Super League's (PSL) splurge on top overseas players is driven by market realities, and local players have no reason to feel slighted, Multan…",
-      "url": "https://www.thedailystar.net/sports/cricket/news/psls-overseas-splurge-driven-market-reality-says-multan-franchise-owner-4370226"
+      "time": "২৭ ডিসেম্বর",
+      "title": "'Can't continue to concede silly goals': Donnarumma to be 'rested' after latest howler",
+      "summary": "Manchester City manager Enzo Maresca hinted that goalkeeper Gianluigi Donnarumma will be taken out of the firing line after his latest error in a 2-1 win over…",
+      "url": "https://www.thedailystar.net/sports/football/news/cant-continue-concede-silly-goals-donnarumma-be-rested-after-latest-howler-4370681"
     }
   ],
   "প্রযুক্তি ও এআই": [
@@ -532,14 +532,14 @@ window.FALLBACK_GITHUB_REPOS = [
   {
     "name": "gmidave/ai-motion-studio",
     "lang": "Shell",
-    "stars": "633",
+    "stars": "642",
     "desc": "all-in-one AI motion graphics & 3D studio toolkit; 38 open-source video, 3D, CAD, voice & audio tools wired for coding agents. By @GMIDave",
     "url": "https://github.com/gmidave/ai-motion-studio"
   },
   {
     "name": "DicSeek/gemlatch",
     "lang": "Rust",
-    "stars": "551",
+    "stars": "555",
     "desc": "Save 80%-90% main-agent quota with Gemini Web — 0 tokens waiting, up to 8 parallel workers, official MCP, single Rust binary | 省80%-90%主力额度、",
     "url": "https://github.com/DicSeek/gemlatch"
   },
@@ -560,7 +560,7 @@ window.FALLBACK_GITHUB_REPOS = [
   {
     "name": "banbanzhige/zeqi",
     "lang": "Java",
-    "stars": "311",
+    "stars": "313",
     "desc": "择栖 ZeQi · 面向普通人的免费本地 AI 求职决策工作台｜聚合 Boss直聘 / 智联 / 猎聘 / 51job / 央国企 / 广西人才网 / 外聘网，打破市场信息不对称，查真实薪资与技能需求、量化筛岗推荐、自动蹲好岗即时推送抢先机，零代码零提示词一站搞定 AI 背调、专",
     "url": "https://github.com/banbanzhige/zeqi"
   }
