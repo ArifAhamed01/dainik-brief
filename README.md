@@ -20,7 +20,7 @@
 - **স্বয়ংক্রিয় ভ্যালিডেশন (`scripts/validate_data.py`):** কমিট ও পুশ করার আগে যাচাই করে যে `data.js` উপস্থিত ও ন্যূনতম ৫০০ বাইট, `node --check data.js` সিনট্যাক্স চেক পাস করে, অন্তত ১০টি খবরের শিরোনাম আছে, ডুপ্লিকেট শিরোনামের সংখ্যা লগ করে এবং কোনো `javascript:` URL নেই।
 
 ## আজকের ব্রিফ
-প্রতিদিন ভোর ৫:১৭-তে (ঢাকা) `.github/workflows/daily-brief.yml` চলে, যাতে GitHub দেরি করলেও সকাল ৭টার আগে ব্রিফ তৈরি থাকে। কাজটা করে `scripts/daily_brief.py`।
+প্রতিদিন রাত ৩:১৭-তে (ঢাকা) `.github/workflows/daily-brief.yml` চলে, যাতে GitHub তিন ঘণ্টা দেরি করলেও সকাল ৭টার আগে ব্রিফ তৈরি থাকে। কাজটা করে `scripts/daily_brief.py`।
 
 - **সূত্র:** Reddit r/ClaudeCode, Claude Builds, Claude Creations, Hacker News (Show HN) আর GitHub-এর নতুন `claude-code` রিপো। প্রতিটার robots.txt আগে দেখা হয়। Reddit এখন সব বট নিষেধ করে, তাই ওটা "পড়া যায়নি" দেখাবে।
 - **AI:** ওপেন মডেল Gemma 4 workflow-এর ভেতরেই চলে। কোনো API key লাগে না।

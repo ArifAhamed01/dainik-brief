@@ -2,7 +2,7 @@ name: Daily Brief
 
 on:
   schedule:
-    - cron: '17 23 * * *' # 05:17 in Dhaka; scheduled runs here start an hour or more late
+    - cron: '17 21 * * *' # 03:17 in Dhaka; runs here start up to 3h20m late and the brief is due at 07:00
   workflow_dispatch:
 
 # Shared with update-news.yml so the two never push at the same time.

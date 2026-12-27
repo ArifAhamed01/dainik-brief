@@ -51,7 +51,7 @@ BN_MONTHS = {
 }
 
 
-def strip_html(text: str, limit: int = 160) -> str:
+def strip_html(text: str, limit: int | None = 160) -> str:
     cleaned = re.sub(r"<[^>]+>", " ", text or "")
     cleaned = html.unescape(cleaned)
     cleaned = re.sub(r"\s+", " ", cleaned).strip()

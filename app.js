@@ -629,7 +629,7 @@ const init = () => {
     if (state.activePage === 'brief') loadBrief();
     for (const s of state.customSources) await fetchCustomFeed(s);
     setTimeout(() => icon.classList.remove('animate-spin'), 700);
-    showToast('তথ্য আপডেট করা হয়েছে');
+    showToast('আপডেট করা হচ্ছে…');
   });
 
   document.getElementById('btn-gps').addEventListener('click', () => detectAndFetchWeather(true));

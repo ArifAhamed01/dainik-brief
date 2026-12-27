@@ -3,6 +3,7 @@
 
 import datetime
 import http.client
+import json
 import os
 import tempfile
 import unittest
@@ -90,13 +91,20 @@ class DailyBriefTest(unittest.TestCase):
         for text in ("Eta khub kajer jinish", "এটা একটা khub useful tool ja apnar kaj sohoj kore", "A tool for Claude Code", ""):
             self.assertFalse(daily_brief.is_bangla(text), text)
 
-    def test_undated_site_reports_only_what_appeared_today(self):
+    def test_undated_site_offers_new_project_until_published(self):
         old, new = ({"name": n, "text": "", "url": f"https://s.x/{n}"} for n in ("old", "new"))
         seen = {}
         self.assertEqual(self.collect(lambda *_: [old], seen, today="2026-12-26")[0], [])
-        for _ in range(2):  # a second run on the same day gives the same answer
-            self.assertEqual([i["name"] for i in self.collect(lambda *_: [old, new], seen)[0]], ["new"])
-        self.assertEqual(self.collect(lambda *_: [old, new], seen, today="2026-12-28")[0], [])
+        for today in ("2026-12-27", "2026-12-27", "2026-12-28"):  # same day again, then the next day
+            self.assertEqual([i["name"] for i in self.collect(lambda *_: [old, new], seen, today=today)[0]], ["new"])
+        self.assertEqual(self.collect(lambda *_: [old, new], seen, published={"s.x/new"})[0], [])
+
+    def test_hacker_news_needs_the_words_claude_code_together(self):
+        hits = [{"objectID": "1", "title": "Show HN: Yes, a tool", "story_text": "Built with <b>Claude</b> Code"},
+                {"objectID": "2", "title": "Show HN: Also - x", "url": "https://github.com/a/claude-code-x"},
+                {"objectID": "3", "title": "Show HN: No - x", "story_text": "I wrote the code, Claude helped"}]
+        found = daily_brief.read_hacker_news(json.dumps({"hits": hits}).encode(), SINCE)
+        self.assertEqual([i["name"] for i in found], ["Yes", "Also"])
 
     def test_already_published_and_duplicate_links_are_dropped(self):
         found = [{"name": n, "text": "", "url": u} for n, u in
@@ -116,11 +124,19 @@ class DailyBriefTest(unittest.TestCase):
         items = [{"name": f"P{n}", "text": "", "url": f"https://p.x/{n}", "source": "S"} for n in range(6)]
         good = [{"id": n, "what": BN, "why": BN + "\n\nheadline: x", "url": "https://made.up"} for n in range(5)]
         bad = [{"id": 99, "what": BN, "why": BN}, {"id": 5, "what": "Eta khub kajer", "why": BN}]
-        headline, chosen = daily_brief.write_items(items, lambda *_: {"headline": BN, "projects": bad + good})
+        headline, chosen = daily_brief.write_items(items, lambda *_: {"headline": BN, "projects": good + bad})
         self.assertEqual([c["url"] for c in chosen], [f"https://p.x/{n}" for n in range(5)])
         self.assertEqual((headline, chosen[0]["why"]), (BN, BN))
         with self.assertRaises(SystemExit):
             daily_brief.write_items(items, lambda *_: {"headline": BN, "projects": bad})
+
+    def test_headline_project_must_be_in_the_list(self):
+        items = [{"name": f"P{n}", "text": "", "url": f"https://p.x/{n}", "source": "S"} for n in range(7)]
+        good = [{"id": n, "what": BN, "why": BN} for n in range(5)]
+        lost = [{"id": 6, "what": "Only English", "why": BN}]
+        answers = iter([{"headline": BN + " P6", "projects": lost + good}, {"headline": BN + " P0", "projects": good}])
+        headline, chosen = daily_brief.write_items(items, lambda *_: next(answers))
+        self.assertEqual((headline, chosen[0]["name"]), (BN + " P0", "P0"))
 
 
 if __name__ == "__main__":
