@@ -5,6 +5,7 @@ import datetime
 import http.client
 import json
 import os
+import subprocess
 import tempfile
 import unittest
 import urllib.error
@@ -183,6 +184,26 @@ class DailyBriefTest(unittest.TestCase):
         answers = iter([{"headline": BN + " P6", "projects": lost + good}, {"headline": BN + " P0", "projects": good}])
         headline, chosen = daily_brief.write_items(items, lambda *_: next(answers))
         self.assertEqual((headline, chosen[0]["name"]), (BN + " P0", "P0"))
+
+
+
+class WeatherAdviceTest(unittest.TestCase):
+    def advice(self, hours, low=20):
+        """hours: (hour, temperature, rain %) from now on. Runs the part of app.js above the page code."""
+        app = (Path(__file__).parent.parent / "app.js").read_text(encoding="utf-8").split("const renderWeather =")[0]
+        weather = {"currentTemp": 22, "highTemp": 27, "lowTemp": low, "windKmh": 3,
+                   "hourly": [{"hour": h, "temp": t, "rain": r} for h, t, r in hours]}
+        script = f"var window = {{}};{app}\nconsole.log(JSON.stringify(computeWeatherAdvice({json.dumps(weather)})))"
+        return json.loads(subprocess.run(["node", "-"], input=script, capture_output=True, text=True, check=True).stdout)
+
+    def test_clothing_counts_the_coming_night(self):
+        self.assertEqual(self.advice([(19, 22, 0), (5, 10, 0)])["clothing"]["level"], "heavy")
+        self.assertEqual(self.advice([(19, 22, 0), (5, 21, 0)])["clothing"]["level"], "normal")
+
+    def test_dry_hours_are_not_called_rain(self):
+        self.assertEqual(self.advice([(19, 22, 0), (20, 22, 60), (21, 22, 40), (22, 22, 0), (6, 21, 80)])["rainWindowText"],
+                         "রাত ৮টা – রাত ১০টা (সর্বোচ্চ ৬০%), পরে আবার হতে পারে")
+        self.assertEqual(self.advice([(22, 22, 0), (23, 22, 50)])["rainWindowText"], "রাত ১১টা – রাত ১২টা (সর্বোচ্চ ৫০%)")
 
 
 if __name__ == "__main__":

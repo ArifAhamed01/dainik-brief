@@ -2,7 +2,7 @@ name: Daily Brief
 
 on:
   schedule:
-    - cron: '17 21 * * *' # 03:17 in Dhaka; runs here start up to 3h20m late and the brief is due at 07:00
+    - cron: '17 19,21 * * *' # 01:17 and 03:17 in Dhaka: GitHub starts runs hours late or drops them, and the brief is due at 07:00
   workflow_dispatch:
 
 # Shared with update-news.yml so the two never push at the same time.
@@ -23,11 +23,21 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 45
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@v7
+        with:
+          ref: ${{ github.ref_name }} # the newest commit, so a run that waited in the queue sees today's brief
+      - uses: actions/setup-python@v7
         with:
           python-version: '3.12'
+      - name: Look for today's brief
+        id: today
+        run: |
+          if [ "$GITHUB_EVENT_NAME" = schedule ] && [ -e "data/briefs/$(TZ=Asia/Dhaka date +%F).json" ]; then
+            echo "Today's brief is already here, nothing to do."
+            echo "done=true" >> "$GITHUB_OUTPUT"
+          fi
       - name: Install Ollama
+        if: steps.today.outputs.done != 'true'
         run: |
           curl -fsSL --retry 3 -o "$RUNNER_TEMP/ollama.tar.zst" "https://github.com/ollama/ollama/releases/download/$OLLAMA_VERSION/ollama-linux-amd64.tar.zst"
           echo "$OLLAMA_SHA256  $RUNNER_TEMP/ollama.tar.zst" | sha256sum -c
@@ -35,11 +45,13 @@ jobs:
           tar --zstd -xf "$RUNNER_TEMP/ollama.tar.zst" -C "$RUNNER_TEMP/ollama" --exclude='*cuda*' --exclude='*vulkan*'
           rm "$RUNNER_TEMP/ollama.tar.zst"
       - name: Download the model
+        if: steps.today.outputs.done != 'true'
         run: |
           nohup "$RUNNER_TEMP/ollama/bin/ollama" serve > "$RUNNER_TEMP/ollama.log" 2>&1 &
           curl -fsS --retry 20 --retry-delay 1 --retry-connrefused http://127.0.0.1:11434/api/version
           curl -fsS http://127.0.0.1:11434/api/pull -d "{\"model\": \"$BRIEF_MODEL\", \"stream\": false}"
       - name: Write the brief
+        if: steps.today.outputs.done != 'true'
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python3 scripts/daily_brief.py

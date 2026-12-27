@@ -15,12 +15,12 @@
 - ডার্ক মোড ও স্পষ্ট Noto Sans Bengali ফন্ট
 
 ## অটো-আপডেট ও ভ্যালিডেশন আর্কিটেকচার
-- **GitHub Actions (`.github/workflows/update-news.yml`):** প্রতি ৩ ঘণ্টায় (`cron: '30 */3 * * *'`) এবং ম্যানুয়াল `workflow_dispatch`-এ রান হয়। `concurrency` গার্ড দিয়ে একাধিক রান একসাথে কনফ্লিক্ট করা আটকানো হয়।
+- **GitHub Actions (`.github/workflows/update-news.yml`):** দিনে ৩-৪ বার এবং ম্যানুয়াল `workflow_dispatch`-এ রান হয়। সময় দেওয়া আছে প্রতি ৩ ঘণ্টায় (`cron: '30 */3 * * *'`), কিন্তু GitHub অনেক রান দেরিতে চালায় বা বাদ দেয়। `concurrency` গার্ড দিয়ে একাধিক রান একসাথে কনফ্লিক্ট করা আটকানো হয়।
 - **ডেটা সংগ্রহ (`scripts/update_data.py`):** শুধু Python স্ট্যান্ডার্ড লাইব্রেরি ব্যবহার করে RSS ফিড ও GitHub ট্রেন্ডিং AI রিপোজিটরি সংগ্রহ করে `data.js` আপডেট করে।
 - **স্বয়ংক্রিয় ভ্যালিডেশন (`scripts/validate_data.py`):** কমিট ও পুশ করার আগে যাচাই করে যে `data.js` উপস্থিত ও ন্যূনতম ৫০০ বাইট, `node --check data.js` সিনট্যাক্স চেক পাস করে, অন্তত ১০টি খবরের শিরোনাম আছে, ডুপ্লিকেট শিরোনামের সংখ্যা লগ করে এবং কোনো `javascript:` URL নেই।
 
 ## আজকের ব্রিফ
-প্রতিদিন রাত ৩:১৭-তে (ঢাকা) `.github/workflows/daily-brief.yml` চলে, যাতে GitHub তিন ঘণ্টা দেরি করলেও সকাল ৭টার আগে ব্রিফ তৈরি থাকে। কাজটা করে `scripts/daily_brief.py`।
+প্রতিদিন রাত ১:১৭ আর ৩:১৭-তে (ঢাকা) `.github/workflows/daily-brief.yml` চলার কথা। GitHub একটা রান দেরি করলে বা বাদ দিলে অন্যটা ব্রিফ বানায়, আর আজকের ব্রিফ আগে থেকে থাকলে পরেরটা কিছু না করে থামে। কাজটা করে `scripts/daily_brief.py`।
 
 - **সূত্র:** Reddit r/ClaudeCode, Claude Builds, Claude Creations, Hacker News (Show HN) আর GitHub-এর নতুন `claude-code` রিপো। প্রতিটার robots.txt আগে দেখা হয়। Reddit এখন সব বট নিষেধ করে, তাই ওটা "পড়া যায়নি" দেখাবে।
 - **AI:** ওপেন মডেল Gemma 4 workflow-এর ভেতরেই চলে। কোনো API key লাগে না।

@@ -99,15 +99,17 @@ const wmoToInfo = (code) => {
 const computeWeatherAdvice = (w) => {
   const hourly = w.hourly || [];
   const maxRain = hourly.length ? Math.max(...hourly.map((h) => h.rain || 0)) : 0;
-  const wetHours = hourly.filter((h) => (h.rain || 0) >= 30);
-  const hasRain = wetHours.length > 0;
+  const isWet = (h) => (h.rain || 0) >= 30;
+  const hasRain = hourly.some(isWet);
 
   let rainWindowText = '';
   if (hasRain) {
-    const start = wetHours[0].hour;
-    const end = wetHours[wetHours.length - 1].hour + 1;
-    const peak = wetHours.reduce((a, b) => (b.rain > a.rain ? b : a), wetHours[0]);
-    rainWindowText = `${formatHourBn(start)} – ${formatHourBn(end)} (সর্বোচ্চ ${toBn(Math.round(peak.rain))}%)`;
+    const start = hourly.findIndex(isWet);
+    let end = start;
+    while (end < hourly.length && isWet(hourly[end])) end += 1;
+    const peak = Math.max(...hourly.slice(start, end).map((h) => h.rain));
+    rainWindowText = `${formatHourBn(hourly[start].hour)} – ${formatHourBn(hourly[end - 1].hour + 1)} (সর্বোচ্চ ${toBn(peak)}%)`
+      + (hourly.slice(end).some(isWet) ? ', পরে আবার হতে পারে' : '');
   }
 
   const umbrella = hasRain ? {
@@ -118,7 +120,7 @@ const computeWeatherAdvice = (w) => {
   } : { needed: false };
 
   const cur = Math.round(w.currentTemp);
-  const low = Math.round(w.lowTemp);
+  const low = Math.min(w.lowTemp, ...hourly.map((h) => h.temp)); // lowTemp is today's; the coming night can be colder
   const wind = Math.round(w.windKmh || 0);
   const effLow = low - (wind >= 15 ? 2 : 0);
 
@@ -153,7 +155,7 @@ const renderWeather = () => {
   const adv = computeWeatherAdvice(w);
 
   document.getElementById('weather-location').textContent = w.location;
-  document.getElementById('weather-source-badge').textContent = w.isLive ? 'লাইভ GPS' : 'ঢাকা (ডিফল্ট)';
+  document.getElementById('weather-source-badge').textContent = w.badge || '';
   document.getElementById('weather-temp').textContent = `${toBn(Math.round(w.currentTemp))}°`;
   document.getElementById('weather-condition').textContent = w.condition;
   document.getElementById('weather-range').textContent =
@@ -397,9 +399,9 @@ const switchPage = (page) => {
   });
 };
 
-const fetchOpenMeteo = async (lat, lon, label, fromGps = false) => {
+const fetchOpenMeteo = async (lat, lon, label, badge = 'ঢাকা (ডিফল্ট)') => {
   const url = `https://api.open-meteo.com/v1/forecast?latitude=${lat}&longitude=${lon}&current=temperature_2m,relative_humidity_2m,apparent_temperature,weather_code,wind_speed_10m&hourly=temperature_2m,precipitation_probability,weather_code&daily=temperature_2m_max,temperature_2m_min,sunrise,sunset&timezone=auto&forecast_days=2`;
-  const res = await fetch(url);
+  const res = await fetch(url, { signal: AbortSignal.timeout?.(10000) });
   if (!res.ok) throw new Error('Weather error');
   const data = await res.json();
   const cur = data.current;
@@ -417,7 +419,7 @@ const fetchOpenMeteo = async (lat, lon, label, fromGps = false) => {
 
   state.weather = {
     location: label,
-    isLive: fromGps,
+    badge,
     currentTemp: Math.round(cur.temperature_2m),
     feelsLike: Math.round(cur.apparent_temperature),
     highTemp: Math.round(daily.temperature_2m_max[0]),
@@ -456,16 +458,22 @@ const detectAndFetchWeather = (force = false) => {
       const longitude = pos.coords.longitude.toFixed(2);
       let city = 'আপনার অবস্থান';
       try {
-        const gRes = await fetch(`https://api.bigdatacloud.net/data/reverse-geocode-client?latitude=${latitude}&longitude=${longitude}&localityLanguage=bn`);
+        const gRes = await fetch(`https://api.bigdatacloud.net/data/reverse-geocode-client?latitude=${latitude}&longitude=${longitude}&localityLanguage=bn`, { signal: AbortSignal.timeout?.(4000) });
         if (gRes.ok) {
           const g = await gRes.json();
           city = [g.city || g.locality, g.countryName].filter(Boolean).join(', ') || city;
         }
       } catch {}
-      try { await fetchOpenMeteo(latitude, longitude, city, true); } catch { showWeatherFailed(); }
+      safeSetStorage('daily_brief_place', { latitude, longitude, city });
+      try { await fetchOpenMeteo(latitude, longitude, city, 'লাইভ GPS'); } catch { showWeatherFailed(); }
     },
-    async () => {
-      try { await fetchOpenMeteo(23.8103, 90.4125, 'ঢাকা, বাংলাদেশ'); } catch { showWeatherFailed(); }
+    async (err) => {
+      // GPS was only slow or off: the last place is a better guess than Dhaka. Not when permission was refused.
+      const last = err.code === err.PERMISSION_DENIED ? null : safeGetStorage('daily_brief_place', null);
+      try {
+        if (last) await fetchOpenMeteo(last.latitude, last.longitude, last.city, 'শেষ জানা জায়গা');
+        else await fetchOpenMeteo(23.8103, 90.4125, 'ঢাকা, বাংলাদেশ');
+      } catch { showWeatherFailed(); }
     },
     { timeout: 6500, maximumAge: 600000 }
   );
@@ -491,7 +499,6 @@ const fetchCustomFeed = async (src) => {
     const parsed = data.items.slice(0, 5).map((item, idx) => ({
       id: `c-${src.id}-${idx}`,
       sourceId: src.id,
-      scope: src.scope,
       category: src.category || 'সাধারণ',
       source: src.name,
       time: 'সাম্প্রতিক',
@@ -632,10 +639,9 @@ const init = () => {
     e.preventDefault();
     const name = document.getElementById('src-name').value.trim();
     const url = document.getElementById('src-url').value.trim();
-    const scope = document.getElementById('src-scope').value;
     const category = document.getElementById('src-cat').value.trim() || 'সাধারণ';
     if (!name || !url.startsWith('https://')) { showToast('সঠিক HTTPS RSS URL দিন'); return; }
-    const newSrc = { id: String(Date.now()), name, url, scope, category };
+    const newSrc = { id: String(Date.now()), name, url, category };
     state.customSources.push(newSrc);
     safeSetStorage('daily_brief_sources', state.customSources);
     e.target.reset();
