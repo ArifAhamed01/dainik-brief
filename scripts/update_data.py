@@ -11,6 +11,7 @@ import json
 import os
 import re
 import sys
+import textwrap
 import urllib.request
 import xml.etree.ElementTree as ET
 from pathlib import Path
@@ -56,7 +57,7 @@ def strip_html(text: str, limit: int | None = 160) -> str:
     cleaned = re.sub(r"<[^>]+>", " ", text or "")
     cleaned = html.unescape(cleaned)
     cleaned = re.sub(r"\s+", " ", cleaned).strip()
-    return cleaned[:limit]
+    return textwrap.shorten(cleaned, limit, placeholder="…") if limit else cleaned
 
 
 def fetch_url(url: str, headers=None, timeout: int = 12) -> bytes:
@@ -102,7 +103,8 @@ def parse_rss(xml_bytes: bytes, source: str, scope: str, limit: int = 6):
         link = ""
         if link_el is not None:
             link = (link_el.text or link_el.attrib.get("href") or "").strip()
-        summary = strip_html(desc_el.text if desc_el is not None else "")
+        summary = (strip_html(desc_el.text if desc_el is not None else "")
+                   or strip_html(node.findtext("{http://purl.org/rss/1.0/modules/content/}encoded")))
 
         if not title or not link.startswith(("https://", "http://")):
             continue
@@ -188,7 +190,7 @@ def main():
         repos = fetch_github_trending()
     except Exception as exc:
         print(f"[WARN] Failed GitHub trending fetch: {exc}")
-        repos = []
+        repos = _extract_json_block(existing, "FALLBACK_GITHUB_REPOS") or []
 
     updated_utc = datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%d %H:%M UTC")
     out = [
@@ -196,15 +198,9 @@ def main():
         "",
         f"window.CATEGORY_NEWS = {json.dumps(category_news, ensure_ascii=False, indent=2)};",
         "",
+        f"window.FALLBACK_GITHUB_REPOS = {json.dumps(repos, ensure_ascii=False, indent=2)};",
+        "",
     ]
-    if repos:
-        out.append(f"window.FALLBACK_GITHUB_REPOS = {json.dumps(repos, ensure_ascii=False, indent=2)};")
-        out.append("")
-    else:
-        gh_match = re.search(r"(window\.FALLBACK_GITHUB_REPOS\s*=\s*\[.*?\];)", existing, flags=re.S)
-        if gh_match:
-            out.append(gh_match.group(1))
-            out.append("")
 
     with open(DATA_FILE, "w", encoding="utf-8") as f:
         f.write("\n".join(out))

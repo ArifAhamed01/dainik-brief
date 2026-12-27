@@ -69,6 +69,29 @@ class UpdateDataTest(unittest.TestCase):
             <updated>2026-12-26T00:00:00Z</updated><published>2026-12-24T13:00:00-05:00</published></entry></feed>"""
         self.assertEqual(update_data.parse_rss(atom, "S", "world")[0]["time"], "২৫ ডিসেম্বর")
 
+    def test_summary_ends_on_a_whole_word_and_falls_back_to_the_article(self):
+        def summary(tags):
+            feed = f"""<rss xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel><item><title>t</title>
+                <link>https://e.x/</link>{tags}</item></channel></rss>"""
+            return update_data.parse_rss(feed.encode(), "S", "local")[0]["summary"]
+        cut = summary(f"<description>{'নিষিদ্ধ ' * 40}</description>")
+        self.assertLessEqual(len(cut), 160)
+        self.assertEqual(set(cut.rstrip("…").split()), {"নিষিদ্ধ"})
+        body = "<content:encoded>&lt;p&gt;মূল লেখা&lt;/p&gt;</content:encoded>"
+        self.assertEqual(summary("<description> </description>" + body), "মূল লেখা")
+        self.assertEqual(summary("<description>ছোট</description>" + body), "ছোট")
+
+    def test_github_down_keeps_the_whole_old_repo_list(self):
+        old = [{"name": "a", "desc": "use a[0]; fast"}, {"name": "b"}]
+        def fetch(url, **_):
+            if "api.github" in url:
+                raise urllib.error.URLError("down")
+            return RSS
+        with mock.patch(f"{__name__}.OLD", OLD.split("window.FALLBACK")[0]
+                        + f"window.FALLBACK_GITHUB_REPOS = {json.dumps(old)};\n"):
+            self.run_main(fetch)
+        self.assertEqual(_extract_json_block(Path("data.js").read_text(encoding="utf-8"), "FALLBACK_GITHUB_REPOS"), old)
+
     def test_only_links_are_checked_for_javascript(self):
         def check(title, url):
             news = {"c": [{"title": f"{title} {n}", "url": url, "summary": "x" * 50} for n in range(10)]}

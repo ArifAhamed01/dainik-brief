@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https:; connect-src 'self' https:;" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: https:; connect-src 'self' https:;" />
   <meta name="description" content="হালকা বাংলা নিউজ, GPS অটো-ডিটেক্ট আবহাওয়া এবং ট্রেন্ডিং AI ও GitHub আপডেট — প্রতি ৩ ঘণ্টায় আপডেট।" />
   <title>দৈনিক ব্রিফ — আবহাওয়া, খবর ও টেক আপডেট</title>
   <link rel="icon" type="image/png" href="./icon-192.png" />
@@ -20,7 +20,7 @@
         <img src="./icon-192.png" alt="দৈনিক ব্রিফ আইকন" class="h-9 w-9 rounded-xl shadow-sm shrink-0" />
         <div class="min-w-0">
           <h1 class="text-lg font-bold tracking-tight truncate leading-tight">দৈনিক ব্রিফ</h1>
-          <p id="header-date" class="text-[11px] text-slate-500 dark:text-slate-400 truncate">শনিবার, ১৯ ডিসেম্বর ২০২৬</p>
+          <p id="header-date" class="text-[11px] text-slate-500 dark:text-slate-400 truncate"></p>
         </div>
       </div>
 
@@ -171,7 +171,6 @@
           <h2 class="text-base font-bold">টেক আপডেট — AI ও GitHub ট্রেন্ডিং</h2>
           <p class="text-xs text-slate-500 dark:text-slate-400">শীর্ষ ট্রেন্ডিং AI নিউজ ও ওপেন-সোর্স রিপোজিটরি</p>
         </div>
-        <span class="px-2 py-0.5 text-[10px] font-semibold rounded-full bg-indigo-50 text-indigo-700 dark:bg-indigo-950/60 dark:text-indigo-300">ডিসেম্বর ২০২৬</span>
       </div>
 
       <section aria-label="ট্রেন্ডিং GitHub রিপোজিটরি" class="space-y-3">
@@ -207,7 +206,7 @@
     </div>
 
     <footer class="pt-4 pb-8 text-center text-[11px] text-slate-400 dark:text-slate-500 space-y-1">
-      <p id="last-updated">সর্বশেষ আপডেট: শনিবার, ১৯ ডিসেম্বর ২০২৬</p>
+      <p id="last-updated"></p>
       <p>লাইভ আবহাওয়া: Open-Meteo (GPS অটো-ডিটেক্ট) · GitHub ট্রেন্ডিং: GitHub API</p>
     </footer>
   </main>
