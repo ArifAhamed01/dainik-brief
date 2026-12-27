@@ -1,0 +1,78 @@
+{
+  "date": "2026-12-28",
+  "headline": "Face-3D-skill: এই প্রজেক্টটি ফোন ভিডিও থেকে বাস্তবসম্মত 3D মুখ তৈরি করে, যা AI-এর মাধ্যমে সহজে ভিজ্যুয়াল কন্টেন্ট তৈরির নতুন দিগন্ত খুলে দিচ্ছে।",
+  "items": [
+    {
+      "name": "face-3d-skill",
+      "what": "কিছু ফোন ভিডিও ব্যবহার করে এটি আপনার মুখকে একটি বাস্তবসম্মত, নড়াচড়া করা 3D মাথায় রূপান্তরিত করে, যা সরাসরি ব্রাউজার এবং Blender-এ দেখা যায়।",
+      "why": "আপনি সহজেই নিজের মুখের 3D মডেল তৈরি করতে পারবেন।",
+      "url": "https://github.com/f/face-3d-skill",
+      "source": "GitHub"
+    },
+    {
+      "name": "mohalla-motion",
+      "what": "একটি গান এবং ধারণা দিলে এটি low-poly বা voxel স্টাইলে একটি 3D গল্পের রিল তৈরি করে, যেখানে গল্প লেখা, Blender-এ শট তৈরি এবং বিটের সাথে কাটা হয়।",
+      "why": "আপনি সহজেই আপনার ধারণা থেকে একটি সম্পূর্ণ 3D ভিজ্যুয়াল গল্প তৈরি করতে পারবেন।",
+      "url": "https://github.com/SirjanSingh/mohalla-motion",
+      "source": "GitHub"
+    },
+    {
+      "name": "garage",
+      "what": "AI এজেন্টদের দ্বারা তৈরি এই টুলটি গাড়ির 3D মেরামত গাইড সরবরাহ করে, যেখানে ফোন দিয়ে গাড়ি স্ক্যান করলেই এজেন্ট সেটি যোগ করে নেয়।",
+      "why": "আপনি আপনার গাড়ির মেরামতের জন্য সহজে এবং স্বয়ংক্রিয়ভাবে নির্দেশিকা পেতে পারবেন।",
+      "url": "https://github.com/iprotsiuk/garage",
+      "source": "GitHub"
+    },
+    {
+      "name": "awesome-video-skills",
+      "what": "এই ভিডিও দক্ষতাটি Claude Code ব্যবহার করে চলচ্চিত্র, এক্সপ্লেইনার এবং শর্টস তৈরি করতে সাহায্য করে, যেখানে মোশন ডিজাইন, কণ্ঠস্বর এবং সঙ্গীত যুক্ত থাকে।",
+      "why": "আপনি আপনার কম্পিউটার থেকে বিনামূল্যে এবং সহজে পেশাদার মানের ভিডিও তৈরি করতে পারবেন।",
+      "url": "https://github.com/awesome-video-skills/awesome-video-skills",
+      "source": "GitHub"
+    },
+    {
+      "name": "Pixel-perfect pixel art games using OpenAI and Claude Code",
+      "what": "OpenAI এবং Claude Code ব্যবহার করে নিখুঁত পিক্সেল আর্ট গেম তৈরি করা সম্ভব, যার জন্য একটি রুম বিল্ডার এবং গেম ইঞ্জিন টেমপ্লেট রয়েছে।",
+      "why": "আপনি কোডিং জ্ঞান ছাড়াই পিক্সেল আর্ট গেম তৈরি করার সুযোগ পাবেন।",
+      "url": "https://codepen.io/editor/guiprav2/pen/01a2b5e9-d689-7318-9e5f-e03dd7c19011?orientation=left&panel=false&show=preview",
+      "source": "Hacker News"
+    },
+    {
+      "name": "meeting-room",
+      "what": "এই উইন্ডোজ অ্যাপ্লিকেশনটি Claude, Codex এবং Gemini-কে একসাথে একটি মিটিং রুমে নিয়ে আসে, যেখানে আপনি একবার প্রশ্ন করলে তারা প্রত্যেকে উত্তর দিয়ে আলোচনা করে ভোট দেয়।",
+      "why": "আপনি একাধিক AI মডেলের মতামত এক জায়গায় এনে সিদ্ধান্ত নিতে পারবেন।",
+      "url": "https://github.com/donsinhat/meeting-room",
+      "source": "GitHub"
+    },
+    {
+      "name": "and-then-but",
+      "what": "এই এজেন্ট দক্ষতাটি AI দ্বারা লেখা গল্প, ভিডিও এবং প্রচারে একটি সত্যিকারের প্লট যুক্ত করে, যা 'but' এবং 'therefore'-এর মতো গভীরতা যোগ করে।",
+      "why": "আপনি আপনার AI-জেনারেটেড কন্টেন্টকে আরও বিশ্বাসযোগ্য এবং আকর্ষণীয় করে তুলতে পারবেন।",
+      "url": "https://github.com/noahmorriz/and-then-but",
+      "source": "GitHub"
+    }
+  ],
+  "sources": [
+    {
+      "name": "Reddit r/ClaudeCode",
+      "ok": false,
+      "note": "robots.txt অনুমতি দেয় না"
+    },
+    {
+      "name": "Claude Builds",
+      "ok": true
+    },
+    {
+      "name": "Claude Creations",
+      "ok": true
+    },
+    {
+      "name": "Hacker News",
+      "ok": true
+    },
+    {
+      "name": "GitHub",
+      "ok": true
+    }
+  ]
+}
