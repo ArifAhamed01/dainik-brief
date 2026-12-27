@@ -1,4 +1,4 @@
-// Auto-updated by GitHub Actions on 2026-12-27 06:13 UTC
+// Auto-updated by GitHub Actions on 2026-12-27 13:46 UTC
 
 window.CATEGORY_NEWS = {
   "বাংলাদেশ": [
@@ -6,25 +6,25 @@ window.CATEGORY_NEWS = {
       "scope": "local",
       "source": "BBC বাংলা",
       "time": "",
-      "title": "শেখ হাসিনাসহ সাজাপ্রাপ্ত আওয়ামী লীগ নেতারা সীমান্ত দিয়ে দেশে ঢুকলেই গ্রেফতার: চিফ প্রসিকিউটর",
-      "summary": "বাংলাদেশে আন্তর্জাতিক অপরাধ ট্রাইব্যুনালের (আইসিটি) চিফ প্রসিকিউটর মো. আমিনুল ইসলাম আজ রোববার যশোরের বেনাপোল সীমান্ত পরিদর্শনের পর সাংবাদিকদের বলেছেন, শেখ…",
+      "title": "ময়মনসিংহের মুক্তাগাছা থানায় হামলা, যশোরে গুলিতে পুলিশ সদস্যের মৃত্যু",
+      "summary": "ময়মনসিংহের মুক্তাগাছা থানায় হামলা চালিয়েছেন কার্যক্রম নিষিদ্ধ আওয়ামী লীগের স্থানীয় নেতাকর্মীরা। কর্মকর্তারা জানিয়েছেন, এসময় পুলিশের অন্তত দু'টি পিকআপ ভ্যানে…",
       "url": "https://www.bbc.co.uk/bengali/live/c85yye3wr2klt?at_medium=RSS&at_campaign=rss"
     },
     {
       "scope": "local",
       "source": "প্রথম আলো",
       "time": "২৭ ডিসেম্বর",
-      "title": "‘পাকিস্তান’ শুনেই ধরে নিলেন আমাদের টাকা নেই, গোল্ডকে পাল্টা প্রশ্ন মুলতান মালিকের",
-      "summary": "আইপিএলের সঙ্গে পাল্লা দিতে গিয়ে পিএসএলে তারকা ক্রিকেটারদের যে অঙ্কের চুক্তি প্রস্তাব করা হচ্ছে, পাকিস্তান তা কোথা থেকে জোগাবে, সে প্রশ্ন তুলেছিলেন গোল্ড।",
-      "url": "https://www.prothomalo.com/sports/cricket/nrjahj3gb0"
+      "title": "বিইউএফটিতে নবম আইইওএম বাংলাদেশ আন্তর্জাতিক সম্মেলন",
+      "summary": "‘৯ম আইইওএম বাংলাদেশ আন্তর্জাতিক সম্মেলন ২০২৬’ সম্মেলনে বাংলাদেশসহ বিভিন্ন দেশের শিক্ষাবিদ, গবেষক, শিল্পোদ্যোক্তা ও পেশাজীবীরা অংশ নেন শিল্প প্রকৌশল ও পরিচালন…",
+      "url": "https://www.prothomalo.com/education/campus/up962i6mgt"
     },
     {
       "scope": "local",
       "source": "ঢাকা পোস্ট",
       "time": "২৭ ডিসেম্বর",
-      "title": "সোমবার শুরু হচ্ছে প্রাথমিক বৃত্তি পরীক্ষা, চলবে ৪ দিন",
+      "title": "আধিপত্যবাদ প্রতিরোধ দিবসে শাহবাগে এনসিপির অবস্থান কর্মসূচি",
       "summary": "",
-      "url": "https://www.dhakapost.com/education/508338"
+      "url": "https://www.dhakapost.com/politics/508473"
     },
     {
       "scope": "local",
@@ -38,41 +38,41 @@ window.CATEGORY_NEWS = {
       "scope": "local",
       "source": "প্রথম আলো",
       "time": "২৭ ডিসেম্বর",
-      "title": "এআই–চালিত সাইবার হামলা: ব্যাংকিং খাতে নতুন বিপদ",
-      "summary": "স্মার্টফোনে কেনাকাটা, অনলাইন ব্যাংকিং, রাইড বুকিং কিংবা সামাজিক যোগাযোগমাধ্যম—প্রযুক্তি এখন আমাদের দৈনন্দিন যাপনের অবিচ্ছেদ্য অংশ। কৃত্রিম বুদ্ধিমত্তা এসব…",
-      "url": "https://www.haal.fashion/lifestyle/vnrbj09pf8"
+      "title": "সোহেল খানের সঙ্গে শেষ দিনের শুটিংয়ের স্মৃতিচারণা করলেন মুকিত জাকারিয়া",
+      "summary": "অতিথি: মুকিত জাকারিয়া সঞ্চালনা: নীল হুরেজাহান",
+      "url": "https://www.prothomalo.com/video/cafelive/hdlu0u0968"
     },
     {
       "scope": "local",
       "source": "ঢাকা পোস্ট",
       "time": "২৭ ডিসেম্বর",
-      "title": "ইসির পরামর্শ ছাড়া ডিসি-এসপি-ইউএনওদের বদলি করা যাবে না",
+      "title": "ডামুড্যার সাবেক ভাইস চেয়ারম্যানকে মারধরের পর ডিবির হাতে তুলে দিল যুবদল",
       "summary": "",
-      "url": "https://www.dhakapost.com/national/508337"
+      "url": "https://www.dhakapost.com/national/508472"
     },
     {
       "scope": "local",
       "source": "BBC বাংলা",
       "time": "২৭ ডিসেম্বর",
-      "title": "ইসরায়েলের হামলায় হেজবুল্লাহর শীর্ষ সামরিক কমান্ডার নিহত",
-      "summary": "চলতি মাসে বেনিয়ামিন নেতানিয়াহুর স্থলাভিষিক্ত হয়ে গাদি আইজেনকোট প্রধানমন্ত্রী হওয়ার পর হেজবুল্লাহর ওপর এটিই ইসরায়েলের সবচেয়ে বড় ধরনের হামলা।",
-      "url": "https://www.bbc.com/bengali/articles/cwddd6d16ev7o?at_medium=RSS&at_campaign=rss"
+      "title": "ইসরায়েলি গুপ্তহত্যার আশঙ্কায় হামাস প্রধানকে সুরক্ষা দিচ্ছে তুরস্ক, জানালেন ফিলিস্তিনি কর্মকর্তা",
+      "summary": "ফিলিস্তিনি ওই কর্মকর্তা দাবি করেছেন, তুরস্ক খলিল আল-হায়াকে জানিয়েছে যে তারা এমন গোপন বার্তা শনাক্ত করেছে, যা সেখানে হামাস নেতাদের হত্যা করার একটি ইসরায়েলি…",
+      "url": "https://www.bbc.com/bengali/articles/c81ddgpwd35ro?at_medium=RSS&at_campaign=rss"
     },
     {
       "scope": "local",
       "source": "প্রথম আলো",
       "time": "২৭ ডিসেম্বর",
-      "title": "নোয়াখালীতে ওবায়দুল কাদেরের ভাইয়ের বাড়ির ফটকে আগুন, ভাঙচুর",
-      "summary": "মোটরসাইকেল নিয়ে একদল তরুণ ও যুবক বসুরহাট পৌরসভার বিভিন্ন এলাকায় মহড়া দেন। একপর্যায়ে তাঁরা রাত সাড়ে ১১টার দিকে শাহদাত হোসেনের বাড়ির ফটকে আগুন দেন।",
-      "url": "https://www.prothomalo.com/bangladesh/3nghq8yu5z"
+      "title": "প্রাইভেট কারে তল্লাশি করে দুই শতাধিক দা পেলেন বিএনপি নেতা–কর্মীরা, পরে অগ্নিসংযোগ",
+      "summary": "ময়মনসিংহের ভালুকায় বিএনপি ও অঙ্গসংগঠনের নেতা-কর্মীদের বসানো চেকপোস্টে তল্লাশির সময় একটি প্রাইভেট কার থেকে দুই শতাধিক দা উদ্ধার করা হয়েছে। এ সময় গাড়িতে থাকা…",
+      "url": "https://www.prothomalo.com/bangladesh/district/9a5bgy0neq"
     },
     {
       "scope": "local",
       "source": "ঢাকা পোস্ট",
       "time": "২৭ ডিসেম্বর",
-      "title": "এসিআই মোটরসে চাকরি, ভাতা-বিমাসহ রয়েছে প্রভিডেন্ট ফান্ড",
+      "title": "দিনব্যাপী বিজয় দিবস আরচ্যারি প্রতিযোগিতা অনুষ্ঠিত",
       "summary": "",
-      "url": "https://www.dhakapost.com/jobs-career/508336"
+      "url": "https://www.dhakapost.com/sports/508471"
     },
     {
       "scope": "local",
@@ -86,17 +86,17 @@ window.CATEGORY_NEWS = {
       "scope": "local",
       "source": "প্রথম আলো",
       "time": "২৭ ডিসেম্বর",
-      "title": "রিয়াদে হুতিদের ক্ষেপণাস্ত্রের ধ্বংসাবশেষ পড়ে দুই নারী নিহত, বাংলাদেশিসহ আহত ২৪",
-      "summary": "আল–জাজিরার প্রতিবেদনের তথ্য, গত অক্টোবর মাসের পর রিয়াদে হুতিদের হামলায় গতকালই প্রথম কারও নিহত হওয়ার খবর জানা গেল।",
-      "url": "https://www.prothomalo.com/world/middle-east/va99s9772a"
+      "title": "ইউটিউবে এআই ভিডিও, আয় বন্ধ অনেক চ্যানেলের",
+      "summary": "এআই দিয়ে তৈরি একই ধরনের ভিডিও বারবার প্রকাশ করে আয় করা নির্মাতাদের আয়ের সুযোগ বন্ধ করে দিচ্ছে ইউটিউব।",
+      "url": "https://www.prothomalo.com/technology/artificial-intelligence/ijj9k678hn"
     },
     {
       "scope": "local",
       "source": "ঢাকা পোস্ট",
       "time": "২৭ ডিসেম্বর",
-      "title": "নতুন বছর হবে শ্রেক, স্পাইডার-ম্যান আর সুপারম্যানদের",
+      "title": "গুটিকয়েক ঠিকাদারের হাত থেকে বের হচ্ছে সরকারি কাজ, কমছে জামানতের হার",
       "summary": "",
-      "url": "https://www.dhakapost.com/entertainment/508335"
+      "url": "https://www.dhakapost.com/economy/508470"
     }
   ],
   "আন্তর্জাতিক": [
@@ -104,7 +104,7 @@ window.CATEGORY_NEWS = {
       "scope": "world",
       "source": "BBC World",
       "time": "২৭ ডিসেম্বর",
-      "title": "Hezbollah's top military commander killed in Israeli air strike",
+      "title": "Funeral taking place for Hezbollah commander killed in Israeli strike",
       "summary": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
       "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss"
     },
@@ -112,15 +112,31 @@ window.CATEGORY_NEWS = {
       "scope": "world",
       "source": "Al Jazeera",
       "time": "২৭ ডিসেম্বর",
-      "title": "US ambassador says Cuba is the ‘most isolated’ it has ever been",
-      "summary": "US Ambassador to the UN Mike Waltz said Cuba is ‘the most diplomatically isolated it has ever been’.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/us-ambassador-says-cuba-is-the-most-isolated-it-has-ever-been?traffic_source=rss"
+      "title": "Israeli forces bombard several areas of southern Syria",
+      "summary": "Israeli shelling puts a pumping station that supplies 15,000 people with water out of service.",
+      "url": "https://www.aljazeera.com/news/2026/12/27/israeli-forces-bombard-several-areas-of-southern-syria?traffic_source=rss"
     },
     {
       "scope": "world",
       "source": "BBC World",
       "time": "২৭ ডিসেম্বর",
-      "title": "Scores injured as Pro-Netanyahu protesters clash with Israeli police",
+      "title": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
+      "summary": "UN ambassador Mike Waltz's remarks come as speculation grows that the US is considering taking military action against its Caribbean neighbour.",
+      "url": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "scope": "world",
+      "source": "Al Jazeera",
+      "time": "২৭ ডিসেম্বর",
+      "title": "Iraq’s PM walks a ‘tightrope’ in escalating Kataib Hezbollah standoff",
+      "summary": "Arrests and Kataib Hezbollah threats leave Iraq's PM walking a tightrope between disarmament and conflict.",
+      "url": "https://www.aljazeera.com/news/2026/12/27/iraqs-pm-walks-a-tightrope-in-escalating-kataib-hezbollah-standoff?traffic_source=rss"
+    },
+    {
+      "scope": "world",
+      "source": "BBC World",
+      "time": "২৭ ডিসেম্বর",
+      "title": "Scores injured as pro-Netanyahu protesters clash with Israeli police",
       "summary": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway.",
       "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss"
     },
@@ -128,63 +144,47 @@ window.CATEGORY_NEWS = {
       "scope": "world",
       "source": "Al Jazeera",
       "time": "২৭ ডিসেম্বর",
-      "title": "Israel releases footage of deadly airstrike in southern Syria",
-      "summary": "Israel’s military released footage on Sunday of an airstrike it says killed an individual in southern Syria.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/israel-releases-footage-of-deadly-airstrike-in-southern-syria?traffic_source=rss"
+      "title": "Hezbollah commander’s killing thrusts Lebanon into new round of uncertainty",
+      "summary": "Protests and Israeli attacks have left Lebanon in a place of uncertainty about what happens next.",
+      "url": "https://www.aljazeera.com/features/2026/12/27/hezbollah-commanders-killing-thrusts-lebanon-into-new-round-of-uncertainty?traffic_source=rss"
     },
     {
       "scope": "world",
       "source": "BBC World",
-      "time": "২৬ ডিসেম্বর",
-      "title": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
-      "summary": "His warning comes after one person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odesa.",
-      "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss"
+      "time": "২৭ ডিসেম্বর",
+      "title": "Two women killed by intercepted Houthi missile debris in Riyadh, officials say",
+      "summary": "The deaths are the first in the Saudi capital as a consequence of fighting with the Iran-backed rebel group since October.",
+      "url": "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o?at_medium=RSS&at_campaign=rss"
     },
     {
       "scope": "world",
       "source": "Al Jazeera",
       "time": "২৭ ডিসেম্বর",
-      "title": "Serbia heads to presidential polls in shadow of deadly factory blasts",
-      "summary": "Student-backed candidate leads Serbia’s presidential race after deadly factory blasts disrupted campaigning.",
-      "url": "https://www.aljazeera.com/news/2026/12/27/serbia-heads-to-presidential-polls-in-shadow-of-deadly-factory-blasts?traffic_source=rss"
+      "title": "Manchester United vs Nottingham Forest LIVE: Premier League",
+      "summary": "Follow updates, build-up and team news coverage from our live text commentary stream as Bruno Fernandes headlines.",
+      "url": "https://www.aljazeera.com/sports/liveblog/2026/12/27/manchester-united-vs-nottingham-forest-live-premier-league?traffic_source=rss"
     },
     {
       "scope": "world",
       "source": "BBC World",
-      "time": "২৬ ডিসেম্বর",
-      "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
-      "summary": "Finland's defence minister said it took the \"suspected territorial violation\" seriously and an investigation has been launched.",
-      "url": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss"
+      "time": "২৭ ডিসেম্বর",
+      "title": "El Niño-linked heatwave in Bolivia kills 13, president says",
+      "summary": "President Rodrigo Paz says he's \"deeply saddened\" by the deaths, as temperatures reached 40C.",
+      "url": "https://www.bbc.co.uk/news/articles/c3y0085rxvlko?at_medium=RSS&at_campaign=rss"
     },
     {
       "scope": "world",
       "source": "Al Jazeera",
       "time": "২৭ ডিসেম্বর",
-      "title": "Protesters tear down posters of Shah Rukh Khan’s latest film",
-      "summary": "Protesters tore down posters for Bollywood star Shah Rukh Khan’s latest film ‘King’ over a controversial fight scene.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/protesters-tear-down-posters-of-shah-rukh-khans-latest-film?traffic_source=rss"
+      "title": "Afghan foreign minister says Pakistan’s demands ‘unacceptable’",
+      "summary": "Foreign Minister Amir Khan Muttaqi welcomes mediation in Afghanistan-Pakistan conflict, seeks better US ties.",
+      "url": "https://www.aljazeera.com/news/2026/12/27/afghan-foreign-minister-says-pakistans-demands-unacceptable?traffic_source=rss"
     },
     {
       "scope": "world",
       "source": "BBC World",
       "time": "২৭ ডিসেম্বর",
-      "title": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
-      "summary": "The official claims Turkey told Khalil al-Hayya they had tracked secret messages indicating an Israeli plot to kill Hamas leaders there.",
-      "url": "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "scope": "world",
-      "source": "Al Jazeera",
-      "time": "২৭ ডিসেম্বর",
-      "title": "Israeli strike targeting Hezbollah commander threatens “fragile” truce",
-      "summary": "An Israeli strike targeting Hezbollah commander Bilal Abu Issa threatens to break Lebanon’s fragile truce.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/israeli-strike-targeting-hezbollah-commander-threatens-fragile-truce-2?traffic_source=rss"
-    },
-    {
-      "scope": "world",
-      "source": "BBC World",
-      "time": "২৭ ডিসেম্বর",
-      "title": "Beirut suspends all flights as protests block roads again after Christmas pause",
+      "title": "Beirut flights to resume after street protests stopped air travel",
       "summary": "Travellers were forced to drag luggage on foot amid worst showdown between Hezbollah and the government in years.",
       "url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss"
     },
@@ -192,12 +192,28 @@ window.CATEGORY_NEWS = {
       "scope": "world",
       "source": "Al Jazeera",
       "time": "২৭ ডিসেম্বর",
-      "title": "Targeted Israeli strike kills Hezbollah’s chief of staff near Beirut",
-      "summary": "The attack on Bilal Abu Issa was 'to remove an immediate threat', Israel's military says.",
-      "url": "https://www.aljazeera.com/news/2026/12/27/israel-says-hezbollahs-chief-of-staff-targeted-in-strike-near-beirut?traffic_source=rss"
+      "title": "Why have US lawmakers warned Trump over attacking Cuba?",
+      "summary": "Trump's threat draws backlash as lawmakers warn of potential unconstitutional actions without Congress approval.",
+      "url": "https://www.aljazeera.com/news/2026/12/27/why-have-us-lawmakers-warned-trump-over-attacking-cuba?traffic_source=rss"
     }
   ],
   "অর্থনীতি": [
+    {
+      "scope": "world",
+      "source": "BBC Business",
+      "time": "২৭ ডিসেম্বর",
+      "title": "Rail passengers urged not to travel as 'extremely busy' services expected",
+      "summary": "Services are expected to be \"exceptionally busy\", rail authorities have said.",
+      "url": "https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "scope": "local",
+      "source": "The Daily Star",
+      "time": "২৭ ডিসেম্বর",
+      "title": "Sheltech, Dutch-Bangla Bank launch co-branded cards",
+      "summary": "Sheltech Group and Dutch-Bangla Bank introduce co-branded debit and credit cards under a new payroll banking agreement.",
+      "url": "https://www.thedailystar.net/business/organisation-news/press-releases/news/sheltech-dutch-bangla-bank-launch-co-branded-cards-4371031"
+    },
     {
       "scope": "world",
       "source": "BBC Business",
@@ -210,9 +226,9 @@ window.CATEGORY_NEWS = {
       "scope": "local",
       "source": "The Daily Star",
       "time": "২৭ ডিসেম্বর",
-      "title": "NCC Bank, OneTrueValue partner to expand green financing for SMEs",
-      "summary": "NCC Bank PLC has signed a partnership agreement with OneTrueValue, an investment management and advisory firm formed as a joint venture between One to Watch…",
-      "url": "https://www.thedailystar.net/business/organisation-news/news/ncc-bank-onetruevalue-partner-expand-green-financing-smes-4370416"
+      "title": "Step Footwear celebrates 12th anniversary",
+      "summary": "Step Footwear marks 12 years in Bangladesh with an anniversary celebration and actress Nusraat Faria as brand ambassador.",
+      "url": "https://www.thedailystar.net/business/organisation-news/press-releases/news/step-footwear-celebrates-12th-anniversary-4371016"
     },
     {
       "scope": "world",
@@ -226,9 +242,9 @@ window.CATEGORY_NEWS = {
       "scope": "local",
       "source": "The Daily Star",
       "time": "২৭ ডিসেম্বর",
-      "title": "SBAC Bank holds induction programme for management trainee officers",
-      "summary": "SBAC Bank PLC organised an induction programme for its newly appointed management trainee officers (MTOs) and officers on probation at the bank’s head office…",
-      "url": "https://www.thedailystar.net/business/organisation-news/news/sbac-bank-holds-induction-programme-management-trainee-officers-4370411"
+      "title": "Dollar crosses Tk 125 in interbank trade for the first time",
+      "summary": "The weighted average exchange rate in interbank transactions rose to Tk 125.34 today from Tk 124.91 the previous day",
+      "url": "https://www.thedailystar.net/business/news/dollar-crosses-tk-125-interbank-trade-first-time-4370991"
     },
     {
       "scope": "world",
@@ -242,9 +258,9 @@ window.CATEGORY_NEWS = {
       "scope": "local",
       "source": "The Daily Star",
       "time": "২৭ ডিসেম্বর",
-      "title": "Prime Bank advances disability-inclusive banking with ADB support",
-      "summary": "Prime Bank PLC has completed “From Access to Empowerment: Advancing Banking for Persons with Disabilities”, a financial inclusion initiative supported by the…",
-      "url": "https://www.thedailystar.net/business/organisation-news/news/prime-bank-advances-disability-inclusive-banking-adb-support-4370406"
+      "title": "Asset showcases housing projects, services at REHAB Fair 2026",
+      "summary": "Asset Developments showcases residential projects, affordable housing options and property services at REHAB Fair 2026 in Bangladesh.",
+      "url": "https://www.thedailystar.net/business/organisation-news/press-releases/news/asset-showcases-housing-projects-services-rehab-fair-2026-4370976"
     },
     {
       "scope": "world",
@@ -258,25 +274,9 @@ window.CATEGORY_NEWS = {
       "scope": "local",
       "source": "The Daily Star",
       "time": "২৭ ডিসেম্বর",
-      "title": "Dollar heads for best year since 2022",
-      "summary": "The US dollar slipped ​against the euro in thin holiday trading on Thursday but the index remained on course for its ‌strongest year since 2022, buoyed by…",
-      "url": "https://www.thedailystar.net/business/global-economy/news/dollar-heads-best-year-2022-4370401"
-    },
-    {
-      "scope": "world",
-      "source": "BBC Business",
-      "time": "২৪ ডিসেম্বর",
-      "title": "Sale of Meta smart glasses banned in Netherlands",
-      "summary": "Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections.",
-      "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "scope": "local",
-      "source": "The Daily Star",
-      "time": "২৭ ডিসেম্বর",
-      "title": "Ctg port remains secure, operational amid cyber risks, CPA official says",
-      "summary": "Chattogram port, the country’s main seaport, continues to operate its digital services securely and without disruption despite rising global cyberattack risks,…",
-      "url": "https://www.thedailystar.net/business/economy/news/ctg-port-remains-secure-operational-amid-cyber-risks-cpa-official-says-4370396"
+      "title": "Old-age allowance rises, but buys 9% less than five years ago: SANEM",
+      "summary": "Tk 700 today is worth about Tk 453 at FY22 prices",
+      "url": "https://www.thedailystar.net/business/news/old-age-allowance-rises-buys-9-less-five-years-ago-sanem-4370896"
     },
     {
       "scope": "world",
@@ -290,12 +290,60 @@ window.CATEGORY_NEWS = {
       "scope": "local",
       "source": "The Daily Star",
       "time": "২৭ ডিসেম্বর",
-      "title": "India summons Samsung executives over alleged TV tax evasion",
-      "summary": "Indian authorities have summoned senior Samsung executives, including Southwest Asia CEO J.B. Park, ‌as part of their investigation into alleged tax evasion by…",
-      "url": "https://www.thedailystar.net/business/global-economy/news/india-summons-samsung-executives-over-alleged-tv-tax-evasion-4370391"
+      "title": "Step Footwear celebrates its 12th anniversary",
+      "summary": "Abdus Sattar, chairman of the company, inaugurated the celebration, according to a press release.",
+      "url": "https://www.thedailystar.net/business/organisation-news/news/step-footwear-celebrates-its-12th-anniversary-4370841"
     }
   ],
   "খেলাধুলা": [
+    {
+      "scope": "world",
+      "source": "BBC Sport",
+      "time": "২৭ ডিসেম্বর",
+      "title": "Another 'huge mistake' - even Maresca says Donnarumma may need rest",
+      "summary": "Manchester City boss Enzo Maresca concedes goalkeeper Gianluigi Donnarumma may need a rest after making another error against Newcastle.",
+      "url": "https://www.bbc.co.uk/sport/articles/cv366e94dpn1o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "scope": "local",
+      "source": "The Daily Star",
+      "time": "২৭ ডিসেম্বর",
+      "title": "Ostad Fazlu Tigers edge Lions to win Victory Day hockey title",
+      "summary": "Ostad Fazlu Tigers clinched the 2026 Victory Day Hockey Tournament title after beating Ostad Fazlu Lions in a sudden-death shootout at the hockey turf of…",
+      "url": "https://www.thedailystar.net/sports/more-sports/news/ostad-fazlu-tigers-edge-lions-win-victory-day-hockey-title-4371026"
+    },
+    {
+      "scope": "world",
+      "source": "BBC Sport",
+      "time": "২৭ ডিসেম্বর",
+      "title": "The basketball player who has a whole tribe watching him",
+      "summary": "RaeQuan Battle was the first member of his tribe to play college basketball and, now a pro, is trying to help other Native Americans make the rare move into…",
+      "url": "https://www.bbc.co.uk/sport/basketball/articles/cq8e0erdlez2o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "scope": "local",
+      "source": "The Daily Star",
+      "time": "২৭ ডিসেম্বর",
+      "title": "BHF partners London club to scout Bangladeshi-origin hockey talents",
+      "summary": "Following the inclusion of expatriate footballers Hamza Choudhury and Shamit Shome in the national team, Bangladesh Hockey Federation (BHF) is looking to tap…",
+      "url": "https://www.thedailystar.net/sports/more-sports/news/bhf-partners-london-club-scout-bangladeshi-origin-hockey-talents-4371011"
+    },
+    {
+      "scope": "world",
+      "source": "BBC Sport",
+      "time": "২৭ ডিসেম্বর",
+      "title": "'She's world class' - Greaves' stock continues to rise",
+      "summary": "Beau Greaves' run to the PDC World Championship third round means she is provisionally in the world's top 64 - BBC Sport takes a look at her journey.",
+      "url": "https://www.bbc.co.uk/sport/darts/articles/c8lyywrkxzz3o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "scope": "local",
+      "source": "The Daily Star",
+      "time": "২৭ ডিসেম্বর",
+      "title": "Ravindra rewriting history for left-arm spinners in Australia",
+      "summary": "Ravindra claimed 4-14 at the Melbourne Cricket Ground on Sunday, ripping through Australia's lower order to help dismiss the hosts for 228 in the first innings…",
+      "url": "https://www.thedailystar.net/sports/cricket/news/ravindra-rewriting-history-left-arm-spinners-australia-4370986"
+    },
     {
       "scope": "world",
       "source": "BBC Sport",
@@ -308,9 +356,9 @@ window.CATEGORY_NEWS = {
       "scope": "local",
       "source": "The Daily Star",
       "time": "২৭ ডিসেম্বর",
-      "title": "‘Reaching 50 goals isn’t normal’: Raphinha on chasing Messi’s La Liga record",
-      "summary": "Messi set the extraordinary benchmark during the 2011-12 campaign, scoring 50 goals in just 37 league appearances. Now, Raphinha is scoring at an even quicker…",
-      "url": "https://www.thedailystar.net/sports/football/news/reaching-50-goals-isnt-normal-raphinha-chasing-messis-la-liga-record-4370756"
+      "title": "‘My family’s safety comes first’: Kohli slams fans for frightening children, urges privacy",
+      "summary": "Kohli, 38, is one of India's biggest sporting stars and was travelling with his Bollywood actress wife Anushka Sharma and their two young children in the…",
+      "url": "https://www.thedailystar.net/sports/cricket/news/my-familys-safety-comes-first-kohli-slams-fans-frightening-children-urges-privacy-4370926"
     },
     {
       "scope": "world",
@@ -324,9 +372,9 @@ window.CATEGORY_NEWS = {
       "scope": "local",
       "source": "The Daily Star",
       "time": "২৭ ডিসেম্বর",
-      "title": "Christmas sacrifice worth it if United escape drop: Pochettino",
-      "summary": "Manchester United manager Mauricio Pochettino said a Christmas spent away from his family and friends will be worth the \"sacrifice\" if he can turn around the…",
-      "url": "https://www.thedailystar.net/sports/football/news/christmas-sacrifice-worth-it-if-united-escape-drop-pochettino-4370716"
+      "title": "'Felt like the backyard': LeBron and Bronny's first duel enters NBA folklore",
+      "summary": "The occasion added another landmark to a story that had already broken new ground. In October 2024, LeBron and Bronny became the first father-son duo to share…",
+      "url": "https://www.thedailystar.net/sports/more-sports/news/felt-the-backyard-lebron-and-bronnys-first-duel-enters-nba-folklore-4370866"
     },
     {
       "scope": "world",
@@ -340,57 +388,9 @@ window.CATEGORY_NEWS = {
       "scope": "local",
       "source": "The Daily Star",
       "time": "২৭ ডিসেম্বর",
-      "title": "Iraola fumes over Gomez row after Liverpool draw",
-      "summary": "Andoni Iraola claimed referee Darren England and his assistants would find a way to \"justify their decisions\" after Liverpool were held to a controversial 1-1…",
-      "url": "https://www.thedailystar.net/sports/football/news/iraola-fumes-over-gomez-row-after-liverpool-draw-4370706"
-    },
-    {
-      "scope": "world",
-      "source": "BBC Sport",
-      "time": "২৭ ডিসেম্বর",
-      "title": "Gruev howler condemns Leeds to defeat at Villa",
-      "summary": "Ilia Gruev's calamitous own goal helps Aston Villa to a 2-0 win over Leeds United at Villa Park, as Unai Emery's side leapfrog their opponents into fifth place…",
-      "url": "https://www.bbc.co.uk/sport/football/videos/c65y1wwpkdyno?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "scope": "local",
-      "source": "The Daily Star",
-      "time": "২৭ ডিসেম্বর",
-      "title": "What to watch on TV today (27 Dec, 2026)",
-      "summary": "Get all the sporting schedule around the world.",
-      "url": "https://www.thedailystar.net/sports/more-sports/news/what-watch-tv-today-27-dec-2026-4370721"
-    },
-    {
-      "scope": "world",
-      "source": "BBC Sport",
-      "time": "২৭ ডিসেম্বর",
-      "title": "Early Maddison strike gives Spurs narrow win over Bournemouth",
-      "summary": "James Maddison scores in back-to-back games as Tottenham leapfrog Bournemouth into 11th in the Premier League, as Marco Rose's side extend their winless run to…",
-      "url": "https://www.bbc.co.uk/sport/football/videos/c8p3vlllnx72o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "scope": "local",
-      "source": "The Daily Star",
-      "time": "২৭ ডিসেম্বর",
-      "title": "Cummins hits 58 as Australia all out for 228 in third New Zealand Test",
-      "summary": "Pat Cummins scored a gritty 58 to keep Australia in the hunt as they were bowled out for 228 by New Zealand after lunch on day two of the third Test in…",
-      "url": "https://www.thedailystar.net/sports/cricket/news/australia-all-out-228-third-new-zealand-test-4370701"
-    },
-    {
-      "scope": "world",
-      "source": "BBC Sport",
-      "time": "২৭ ডিসেম্বর",
-      "title": "Sunderland win at Everton as pressure mounts on Moyes",
-      "summary": "Sunderland earn a 2-0 away win over Everton to move four points clear of the relegation zone, as David Moyes' side suffer a third successive defeat in the…",
-      "url": "https://www.bbc.co.uk/sport/football/videos/c5j9m447w2vpo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "scope": "local",
-      "source": "The Daily Star",
-      "time": "২৭ ডিসেম্বর",
-      "title": "'Can't continue to concede silly goals': Donnarumma to be 'rested' after latest howler",
-      "summary": "Manchester City manager Enzo Maresca hinted that goalkeeper Gianluigi Donnarumma will be taken out of the firing line after his latest error in a 2-1 win over…",
-      "url": "https://www.thedailystar.net/sports/football/news/cant-continue-concede-silly-goals-donnarumma-be-rested-after-latest-howler-4370681"
+      "title": "Three late strikes keep Australia in the hunt in Melbourne",
+      "summary": "At stumps, the visitors were 109-3 with Rachin Ravindra on 23 and nightwatchman Michael Rae not out on five as they chase the hosts' first innings 228.",
+      "url": "https://www.thedailystar.net/sports/cricket/news/three-late-strikes-keep-australia-the-hunt-melbourne-4370821"
     }
   ],
   "প্রযুক্তি ও এআই": [
@@ -497,9 +497,16 @@ window.FALLBACK_GITHUB_REPOS = [
   {
     "name": "mrnote-ai/MRNote",
     "lang": "TypeScript",
-    "stars": "4.5k",
+    "stars": "4.6k",
     "desc": "There can be more than Notion, Miro and Microsoft Office. MRNote is a next-gen AI workspace that brings writing, drawing, planning and real ",
     "url": "https://github.com/mrnote-ai/MRNote"
+  },
+  {
+    "name": "PycKamil/skyfall",
+    "lang": "Swift",
+    "stars": "3.1k",
+    "desc": "A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understands your screen and proposes actions without sending d",
+    "url": "https://github.com/PycKamil/skyfall"
   },
   {
     "name": "erkamyaman/sleepytoken",
@@ -532,21 +539,21 @@ window.FALLBACK_GITHUB_REPOS = [
   {
     "name": "gmidave/ai-motion-studio",
     "lang": "Shell",
-    "stars": "642",
+    "stars": "653",
     "desc": "all-in-one AI motion graphics & 3D studio toolkit; 38 open-source video, 3D, CAD, voice & audio tools wired for coding agents. By @GMIDave",
     "url": "https://github.com/gmidave/ai-motion-studio"
   },
   {
     "name": "DicSeek/gemlatch",
     "lang": "Rust",
-    "stars": "555",
+    "stars": "557",
     "desc": "Save 80%-90% main-agent quota with Gemini Web — 0 tokens waiting, up to 8 parallel workers, official MCP, single Rust binary | 省80%-90%主力额度、",
     "url": "https://github.com/DicSeek/gemlatch"
   },
   {
     "name": "aels/redcat",
     "lang": "Python",
-    "stars": "398",
+    "stars": "400",
     "desc": "Hypothesis-driven red-team plugin for AI agents, with deterministic routing, evidence gates, and a curated security-skill library. For autho",
     "url": "https://github.com/aels/redcat"
   },
@@ -556,12 +563,5 @@ window.FALLBACK_GITHUB_REPOS = [
     "stars": "396",
     "desc": "A 0.94M-parameter chess transformer that plays without search: 74.6% on DeepMind's puzzle benchmark",
     "url": "https://github.com/d3xvn/pawn"
-  },
-  {
-    "name": "banbanzhige/zeqi",
-    "lang": "Java",
-    "stars": "313",
-    "desc": "择栖 ZeQi · 面向普通人的免费本地 AI 求职决策工作台｜聚合 Boss直聘 / 智联 / 猎聘 / 51job / 央国企 / 广西人才网 / 外聘网，打破市场信息不对称，查真实薪资与技能需求、量化筛岗推荐、自动蹲好岗即时推送抢先机，零代码零提示词一站搞定 AI 背调、专",
-    "url": "https://github.com/banbanzhige/zeqi"
   }
 ];
