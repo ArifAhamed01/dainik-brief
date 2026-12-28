@@ -1,4 +1,4 @@
-// Auto-updated by GitHub Actions on 2026-12-28 01:26 UTC
+// Auto-updated by GitHub Actions on 2026-12-28 12:02 UTC
 
 window.CATEGORY_NEWS = {
   "বাংলাদেশ": [
@@ -6,115 +6,163 @@ window.CATEGORY_NEWS = {
       "scope": "local",
       "source": "BBC বাংলা",
       "time": "",
-      "title": "বেনাপোলে বিএনপির টহল- জামায়াতের মঞ্চ, পেট্রাপোলে মঞ্চ আওয়ামী লীগের",
-      "summary": "শেখ হাসিনার ফেরার চেষ্টার ঘোষণাকে কেন্দ্র করে বেনাপোল-পেট্রাপোল সীমান্তের দুই পাশে দুই ধরনের চিত্র তৈরি হয়েছে। বেনাপোলে বিএনপির কর্মীরা টহল দিচ্ছেন এবং জামায়াত…",
-      "url": "https://www.bbc.co.uk/bengali/live/c85yye3wr2klt?at_medium=RSS&at_campaign=rss"
+      "title": "আওয়ামী লীগের কার্যালয়ে এক্সকাভেটর দিয়ে ভাঙচুর",
+      "summary": "ক্ষমতাচ্যুত প্রধানমন্ত্রী শেখ হাসিনা পেট্রাপোল থেকে চলে যাচ্ছেন এবং বাংলাদেশে ফেরার চেষ্টার নতুন তারিখ ঘোষণা করবেন বলেছেন। এদিকে, গোপালগঞ্জ ও নড়াইলের মাঝে…",
+      "url": "https://www.bbc.co.uk/bengali/live/cj044nvedw32t?at_medium=RSS&at_campaign=rss"
     },
     {
       "scope": "local",
       "source": "প্রথম আলো",
       "time": "২৮ ডিসেম্বর",
-      "title": "‘চা গরম’, ‘হেডলাইন’ থেকে ‘চক্র ২’ কেমন গেল ওটিটির বছর",
-      "summary": "রহস্য, অপরাধ, প্রেম, পারিবারিক সম্পর্ক, সামাজিক বাস্তবতা ও ইতিহাসনির্ভর নানা কাজ মুক্তি পেয়েছে। চরকি, আইস্ক্রিন, হইচই, বঙ্গ ও বিঞ্জের আয়োজন মিলিয়ে বছরটি কেমন…",
-      "url": "https://www.prothomalo.com/entertainment/ott/fjiav4ynvn"
+      "title": "‘কিং’ নিয়ে বিক্ষোভ ছড়াল বিহারেও, নতুন দাবিতে বিপাকে শাহরুখ",
+      "summary": "মুক্তির দুই দিনের মাথায় সিনেমা থেকে বাদ দেওয়া হয়েছে বিতর্কিত দৃশ্য। দর্শকের উদ্দেশে বিশেষ বার্তাও দিয়েছেন শাহরুখ খান। কিন্তু তাতেও থামেনি ‘কিং’ ঘিরে বিতর্ক।",
+      "url": "https://www.prothomalo.com/entertainment/bollywood/idm35llwtk"
     },
     {
       "scope": "local",
       "source": "ঢাকা পোস্ট",
       "time": "২৮ ডিসেম্বর",
-      "title": "টিভিতে আজ যত খেলা",
+      "title": "আ.লীগের কোনো ব্যবসায়ী এলজিইডির কাজ পাবেন না : স্থানীয় সরকার প্রতিমন্ত্রী",
       "summary": "",
-      "url": "https://www.dhakapost.com/sports/508549"
+      "url": "https://www.dhakapost.com/national/508703"
     },
     {
       "scope": "local",
       "source": "BBC বাংলা",
-      "time": "২৭ ডিসেম্বর",
-      "title": "২৮শে ডিসেম্বর ঘিরে কী করছে সরকার, বিএনপি ও আওয়ামী লীগ",
-      "summary": "শেখ হাসিনার সমর্থকরা আজও কয়েকটি জায়গায় সংঘর্ষে জড়িয়েছেন। ওদিকে ক্ষমতাসীন বিএনপি বলছে, আইনশৃঙ্খলা রক্ষাকারী বাহিনীর সঙ্গে বিএনপি নেতাকর্মীরাও সারা দেশে সীমান্ত…",
-      "url": "https://www.bbc.com/bengali/articles/cq36600gdj90o?at_medium=RSS&at_campaign=rss"
+      "time": "২৮ ডিসেম্বর",
+      "title": "শেখ হাসিনার বাংলাদেশে ফেরার চেষ্টা ঘিরে সোমবার সারাদিন যা ঘটেছে",
+      "summary": "শেখ হাসিনা জানিয়েছেন, দলের নেতাদের সঙ্গে আলোচনা করার পর তিনি দেশে ফেরার নতুন আরেকটি তারিখ ঘোষণা করবেন। ওদিকে প্রধানমন্ত্রী তারেক রহমানের সাথে রাজনৈতিক…",
+      "url": "https://www.bbc.com/bengali/articles/c65yy7z43kvzo?at_medium=RSS&at_campaign=rss"
     },
     {
       "scope": "local",
       "source": "প্রথম আলো",
       "time": "২৮ ডিসেম্বর",
-      "title": "আপনি কি ‘ওভারথিঙ্কিং অলিম্পিয়াডে’ দেশের জন্য স্বর্ণপদক আনতে পারতেন?",
-      "summary": "আপনি কি ‘ওভারথিঙ্কিং অলিম্পিয়াডে’ দেশের জন্য স্বর্ণপদক আনতে পারতেন? ধরুন, আপনি সারা দিন প্রচুর পরিশ্রম করেছেন, ইউনিভার্সিটিতে কোর্সের পড়া মাথায় কিছুই ঢোকেনি…",
-      "url": "https://www.prothomalo.com/fun/k3df9ae2w1"
+      "title": "গাজীপুরে বাড়ির সামনে বসে ছিলেন, অতর্কিত হামলায় বিএনপির কর্মী নিহত",
+      "summary": "হামলায় গুরুতর আহত হাবিবুর রহমানকে উদ্ধার করে ঢাকা মেডিকেল কলেজ হাসপাতালে নেওয়ার পথে তাঁর মৃত্যু হয়।",
+      "url": "https://www.prothomalo.com/bangladesh/district/93dwddqzg4"
     },
     {
       "scope": "local",
       "source": "ঢাকা পোস্ট",
       "time": "২৮ ডিসেম্বর",
-      "title": "কলকাতা বিমানবন্দরে নিরাপত্তা বৃদ্ধি",
+      "title": "রাঙামাটিতে কেএনএফ সংশ্লিষ্ট মামলায় গ্রেপ্তার ৩ জনের রিমান্ড মঞ্জুর",
       "summary": "",
-      "url": "https://www.dhakapost.com/international/508548"
+      "url": "https://www.dhakapost.com/country/508702"
     },
     {
       "scope": "local",
       "source": "BBC বাংলা",
-      "time": "২৭ ডিসেম্বর",
-      "title": "জায়গায় জায়গায় সংঘর্ষ-অবরোধ, থানায় হামলা, গুলি",
-      "summary": "শেখ হাসিনার দেশে ফেরার চেষ্টাকে কেন্দ্র করে দেশের বিভিন্ন স্থানে সড়ক অবরোধ, ভাঙচুর, অগ্নিসংযোগ এবং পুলিশের সঙ্গে কার্যক্রম নিষিদ্ধ থাকা আওয়ামী লীগের…",
-      "url": "https://www.bbc.com/bengali/articles/cm9883l9203ko?at_medium=RSS&at_campaign=rss"
+      "time": "২৮ ডিসেম্বর",
+      "title": "কিউবায় হামলার তথ্য জানালেন ট্রাম্প",
+      "summary": "কিউবার 'সুনির্দিষ্ট লক্ষ্যবস্তুতে' যুক্তরাষ্ট্র হামলা চালিয়েছে বলে জানিয়েছেন মার্কিন প্রেসিডেন্ট ডোনাল্ড ট্রাম্প।",
+      "url": "https://www.bbc.com/bengali/articles/c6eqq9px041zo?at_medium=RSS&at_campaign=rss"
     },
     {
       "scope": "local",
       "source": "প্রথম আলো",
       "time": "২৮ ডিসেম্বর",
-      "title": "১৯ বছর বয়সী বাংলাদেশি তরুণের দারুণ উদ্ভাবন: এআই দিয়ে শহরের পানিদূষণ শনাক্ত",
-      "summary": "বন্যার পর সবচেয়ে বড় সমস্যা হয় খাবার পানি নিয়ে। পানি পাওয়া গেলেও তা নিরাপদ থাকে না। এতে জীবাণু, কারখানার বর্জ্য আর রাসায়নিক মিশে থাকে। দূরের এলাকাগুলোতে…",
-      "url": "https://www.kishoralo.com/feature/h0cvdim9yr"
+      "title": "ভাইয়ের সঙ্গে মোটরসাইকেলে করে বৃত্তি পরীক্ষা দিতে যাচ্ছিল অনন্যা, ট্রলির চাপায় নিহত",
+      "summary": "আজ সোমবার সকাল নয়টার দিকে শেরপুরের নালিতাবাড়ী উপজেলার পাঁচগাঁও বাজার এলাকায় শেরপুর-নালিতাবাড়ী মহাসড়কে এ দুর্ঘটনা ঘটে।",
+      "url": "https://www.prothomalo.com/bangladesh/district/65s5i3uxgh"
     },
     {
       "scope": "local",
       "source": "ঢাকা পোস্ট",
       "time": "২৮ ডিসেম্বর",
-      "title": "কুমিল্লায় বিএনপির বহরে নিষিদ্ধ ছাত্রলীগের হামলা, মোটরসাইকেলে আগুন",
+      "title": "ক্রীড়া পরিদপ্তরের ৫০ বছর: জন্ম থেকে ভাড়া, ক্রীড়া অফিসার সব কাজের ‘কাজী’",
       "summary": "",
-      "url": "https://www.dhakapost.com/country/508547"
+      "url": "https://www.dhakapost.com/sports/508701"
     },
     {
       "scope": "local",
       "source": "BBC বাংলা",
-      "time": "২৭ ডিসেম্বর",
-      "title": "শেখ হাসিনার দেশে ফেরা নিয়ে এখনো কেন এত বিভ্রান্তি ও অস্পষ্টতা",
-      "summary": "সোমবার দেশে ফেরার ঘোষণা দিয়েছেন শেখ হাসিনা। শেষ পর্যন্ত আদৌ ঘটবে কি না তা নিয়ে গুরুতর প্রশ্ন থেকেই যাচ্ছে।",
-      "url": "https://www.bbc.com/bengali/articles/cmvgg6z4wq15o?at_medium=RSS&at_campaign=rss"
+      "time": "২৮ ডিসেম্বর",
+      "title": "পত্রিকা: 'সারা দেশে টান টান উত্তেজনা, কী হবে আজ?'",
+      "summary": "সোমবার ঢাকা থেকে প্রকাশিত পত্রিকাগুলোর সবার শিরোনামেই শেখ হাসিনার দেশে ফেরার ঘোষণা ও সেটিকে কেন্দ্র করে বাংলাদেশের বিভিন্ন জেলায় সংঘাত সহিংসতা, এবং এ নিয়ে…",
+      "url": "https://www.bbc.com/bengali/articles/cqvgge83888ko?at_medium=RSS&at_campaign=rss"
     },
     {
       "scope": "local",
       "source": "প্রথম আলো",
       "time": "২৮ ডিসেম্বর",
-      "title": "তাপে ডিম শক্ত হয়, কিন্তু আলু নরম হয় কেন",
-      "summary": "চুলায় একটা হাঁড়ি বসানো। তাতে টগবগ করে পানি ফুটছে। সেই পানিতে ছেড়ে দিলেন একটা ডিম আর একটা আলু। হাঁড়ি একই, পানি একই, আগুনও একই। কিন্তু কিছুক্ষণ পর দেখবেন,…",
-      "url": "https://www.bigganchinta.com/others/w72elruah4"
+      "title": "কিশোরগঞ্জে কার্যক্রম নিষিদ্ধ আওয়ামী লীগ ও বিএনপির সংঘর্ষ, একজন নিহত",
+      "summary": "কিশোরগঞ্জের হোসেনপুরে সংঘর্ষে একজন নিহত হয়েছেন। এ ছাড়া জেলা সদর ও মিঠামইনে সংঘর্ষ হয়েছে। এসব সংঘর্ষে অন্তত ৬০ জন আহত হয়েছেন।",
+      "url": "https://www.prothomalo.com/bangladesh/district/2yh4n3glpq"
     },
     {
       "scope": "local",
       "source": "ঢাকা পোস্ট",
       "time": "২৮ ডিসেম্বর",
-      "title": "পাটুরিয়া-দৌলতদিয়া নৌরুটে ফেরি চলাচল শুরু",
+      "title": "ভোটে কারসাজি, থাইল্যান্ডে ২৫ সিনেটর বরখাস্ত",
       "summary": "",
-      "url": "https://www.dhakapost.com/country/508546"
+      "url": "https://www.dhakapost.com/international/508700"
     }
   ],
   "আন্তর্জাতিক": [
     {
       "scope": "world",
       "source": "BBC World",
-      "time": "২৭ ডিসেম্বর",
-      "title": "Funeral held for Hezbollah commander killed in Israeli strike",
-      "summary": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
-      "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss"
+      "time": "২৮ ডিসেম্বর",
+      "title": "Ousted PM Sheikh Hasina vows to try again after failed attempt to return to Bangladesh",
+      "summary": "Despite facing a death sentence, the 79-year-old leader has said she wants to return from exile.",
+      "url": "https://www.bbc.co.uk/news/articles/cm755z9y31plo?at_medium=RSS&at_campaign=rss"
     },
     {
       "scope": "world",
       "source": "Al Jazeera",
       "time": "২৮ ডিসেম্বর",
-      "title": "Key Malaysian political coalition heeds king, agrees to stay in government",
-      "summary": "The king has ordered ministers from the Barisan Nasional coalition to remain in office to ensure stability.",
-      "url": "https://www.aljazeera.com/news/2026/12/28/key-malaysian-political-coalition-heeds-king-agrees-to-stay-in-government?traffic_source=rss"
+      "title": "Israeli attacks on Gaza kill one person as hospital generators fail",
+      "summary": "Lack of fuel shuts off generators at two of enclave's main hospitals, putting patients at risk.",
+      "url": "https://www.aljazeera.com/news/2026/12/28/israeli-attacks-on-gaza-kill-one-person-as-hospital-generators-fail?traffic_source=rss"
+    },
+    {
+      "scope": "world",
+      "source": "BBC World",
+      "time": "২৮ ডিসেম্বর",
+      "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+      "summary": "Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature.",
+      "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "scope": "world",
+      "source": "Al Jazeera",
+      "time": "২৮ ডিসেম্বর",
+      "title": "World reacts to US military attack on Cuba",
+      "summary": "US strikes condemned as a violation of international law and an attack on Cuba's sovereignty.",
+      "url": "https://www.aljazeera.com/news/2026/12/28/world-reacts-to-us-military-attack-on-cuba?traffic_source=rss"
+    },
+    {
+      "scope": "world",
+      "source": "BBC World",
+      "time": "২৮ ডিসেম্বর",
+      "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+      "summary": "The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang.",
+      "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "scope": "world",
+      "source": "Al Jazeera",
+      "time": "২৮ ডিসেম্বর",
+      "title": "Who is Radomir Saicic, Serbia’s new president?",
+      "summary": "Chemistry professor's decisive first-round victory caps change of power in Serbia.",
+      "url": "https://www.aljazeera.com/news/2026/12/28/who-is-radomir-saicic-serbias-new-president?traffic_source=rss"
+    },
+    {
+      "scope": "world",
+      "source": "BBC World",
+      "time": "২৮ ডিসেম্বর",
+      "title": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
+      "summary": "Ukraine's leader says the country has achieved its goal of putting its home-made ballistic missiles into operational use before the end of the year.",
+      "url": "https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "scope": "world",
+      "source": "Al Jazeera",
+      "time": "২৮ ডিসেম্বর",
+      "title": "Bernie Sanders calls for urgent guardrails on AI",
+      "summary": "Senator Bernie Sanders has renewed his calls for the US Congress to pass an immediate AI ‘guardrail regulation’ bill.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/bernie-sanders-calls-for-urgent-guardrails-on-ai?traffic_source=rss"
     },
     {
       "scope": "world",
@@ -128,73 +176,25 @@ window.CATEGORY_NEWS = {
       "scope": "world",
       "source": "Al Jazeera",
       "time": "২৮ ডিসেম্বর",
-      "title": "Serbia’s Saicic set to win presidential vote",
-      "summary": "Radomir Saicic, a university professor backed by Serbia’s student-led protest movement, has declared victory.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/serbias-saicic-set-to-win-presidential-vote?traffic_source=rss"
-    },
-    {
-      "scope": "world",
-      "source": "BBC World",
-      "time": "২৭ ডিসেম্বর",
-      "title": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
-      "summary": "UN ambassador Mike Waltz's remarks come as speculation grows that the US is considering taking military action against its Caribbean neighbour.",
-      "url": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "scope": "world",
-      "source": "Al Jazeera",
-      "time": "২৮ ডিসেম্বর",
-      "title": "After France, who will shape the Sahel?",
-      "summary": "Mali, Burkina Faso and Niger seek greater independence but remain reliant on foreign powers.",
-      "url": "https://www.aljazeera.com/news/2026/12/28/after-france-who-will-shape-the-sahel?traffic_source=rss"
-    },
-    {
-      "scope": "world",
-      "source": "BBC World",
-      "time": "২৭ ডিসেম্বর",
-      "title": "El Niño-linked heatwave in Bolivia kills 13, president says",
-      "summary": "President Rodrigo Paz says he's \"deeply saddened\" by the deaths, as temperatures reached 40C.",
-      "url": "https://www.bbc.co.uk/news/articles/c3y0085rxvlko?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "scope": "world",
-      "source": "Al Jazeera",
-      "time": "২৮ ডিসেম্বর",
-      "title": "How Trump’s fuel embargo is devastating healthcare in Cuba",
-      "summary": "UN warns a deepening healthcare crisis under US sanctions has pushed Cuba into most difficult year in recent history.",
-      "url": "https://www.aljazeera.com/news/2026/12/28/how-trumps-fuel-embargo-is-devastating-healthcare-in-cuba?traffic_source=rss"
+      "title": "Kremlin condemns US strike on Cuba, calling it ‘unprovoked’",
+      "summary": "Kremlin aide Yuri Ushakov has called the US strikes on Cuba ‘unprecedented’.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/kremlin-condemns-us-strike-on-cuba-calling-it?traffic_source=rss"
     },
     {
       "scope": "world",
       "source": "BBC World",
       "time": "২৮ ডিসেম্বর",
-      "title": "Record Himalayan snow and rain raises threat of avalanches and landslides",
-      "summary": "At least 12 people have died in the region in the past 48 hours, with experts linking El Niño to the heavier precipitation.",
-      "url": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss"
+      "title": "Organisers detained after 21 die at Tiakola concert crush in Cameroon",
+      "summary": "Far more concertgoers arrived at the Ngoa-Ekelle military stadium than the venue had capacity for, a government minister says.",
+      "url": "https://www.bbc.co.uk/news/articles/c3n0019vj08do?at_medium=RSS&at_campaign=rss"
     },
     {
       "scope": "world",
       "source": "Al Jazeera",
       "time": "২৮ ডিসেম্বর",
-      "title": "Trump refuses to sign US Congress’s effort to restrict chip sales to China",
-      "summary": "The president accused the Export Controls Modernization Act of 2026 of harming the US's relationship with China.",
-      "url": "https://www.aljazeera.com/news/2026/12/28/trump-refuses-to-sign-us-congresss-effort-to-restrict-chip-sales-to-china?traffic_source=rss"
-    },
-    {
-      "scope": "world",
-      "source": "BBC World",
-      "time": "২৮ ডিসেম্বর",
-      "title": "More than 20 killed in crush at Cameroon stadium before Tiakola concert",
-      "summary": "People started pushing at the entrance of the venue, resulting in some falling and being trampled on, witnesses say.",
-      "url": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "scope": "world",
-      "source": "Al Jazeera",
-      "time": "২৮ ডিসেম্বর",
-      "title": "Iran war live: Explosions hit Beirut’s Hay Madi amid Hezbollah protests",
-      "summary": "The explosions come a day after Israeli forces assassinated a Hezbollah commander south of Beirut.",
-      "url": "https://www.aljazeera.com/news/liveblog/2026/12/28/iran-war-live-tehran-to-boost-defence-spending-claims-to-down-us-drone?traffic_source=rss"
+      "title": "From the Bay of Pigs to Havana air strikes: A timeline of US-Cuba tensions",
+      "summary": "US-Cuba ties were snapped after Fidel Castro led Cuba's 1959 Communist revolution that toppled US-backed dictator.",
+      "url": "https://www.aljazeera.com/news/2026/12/28/from-the-bay-of-pigs-to-havana-air-strikes-a-timeline-of-us-cuba-tensions?traffic_source=rss"
     }
   ],
   "অর্থনীতি": [
@@ -202,17 +202,49 @@ window.CATEGORY_NEWS = {
       "scope": "world",
       "source": "BBC Business",
       "time": "২৮ ডিসেম্বর",
+      "title": "'I'm not a size 10!' - Your rights to return Christmas presents",
+      "summary": "Consumers have various rights for returns, exchanges or refunds - but shops often go the extra mile at this time of year.",
+      "url": "https://www.bbc.co.uk/news/articles/cj5y1z6kzzxro?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "scope": "local",
+      "source": "The Daily Star",
+      "time": "২৮ ডিসেম্বর",
+      "title": "NBR may extend tax return filing deadline by a month",
+      "summary": "The National Board of Revenue (NBR) is likely to extend the deadline for individual taxpayers to file income tax returns without additional charges by a month,…",
+      "url": "https://www.thedailystar.net/business/news/nbr-may-extend-tax-return-filing-deadline-month-4371881"
+    },
+    {
+      "scope": "world",
+      "source": "BBC Business",
+      "time": "২৮ ডিসেম্বর",
       "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
-      "summary": "Donald Trump said the bill will damage the US relationship with China, but that he will still allow it to move forward without his signature.",
+      "summary": "Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature.",
       "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss"
     },
     {
       "scope": "local",
       "source": "The Daily Star",
       "time": "২৮ ডিসেম্বর",
-      "title": "Old-age allowance buys 9% less despite Tk 200 hike",
-      "summary": "Old-age allowance recipients can now buy about 9 percent less than five years ago despite getting more money, according to an analysis of the South Asian…",
-      "url": "https://www.thedailystar.net/business/economy/news/old-age-allowance-buys-9-less-despite-tk-200-hike-4371481"
+      "title": "When the taxpayer is ready, but the system is not: who should bear the cost?",
+      "summary": "A taxpayer who earns an honest income, calculates what is owed, gathers the required documents and tries to file a return on time is acting responsibly. Should…",
+      "url": "https://www.thedailystar.net/business/news/when-the-taxpayer-ready-the-system-not-who-should-bear-the-cost-4371876"
+    },
+    {
+      "scope": "world",
+      "source": "BBC Business",
+      "time": "২৮ ডিসেম্বর",
+      "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+      "summary": "The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang.",
+      "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "scope": "local",
+      "source": "The Daily Star",
+      "time": "২৮ ডিসেম্বর",
+      "title": "BRAC University computer club holds national innovation challenge",
+      "summary": "AETHERMIND 2026 brought together around 2,000 participants for a national innovation challenge organised by BRAC University Computer Club.",
+      "url": "https://www.thedailystar.net/business/organisation-news/press-releases/news/brac-university-computer-club-holds-national-innovation-challenge-4371711"
     },
     {
       "scope": "world",
@@ -226,9 +258,9 @@ window.CATEGORY_NEWS = {
       "scope": "local",
       "source": "The Daily Star",
       "time": "২৮ ডিসেম্বর",
-      "title": "Half of safety net budget can bridge poor’s nutrition gap: study",
-      "summary": "Less than half of the government’s social security budget would be enough to bridge the nutritious food expenditure gap of the country’s poorest 71 lakh…",
-      "url": "https://www.thedailystar.net/business/economy/news/half-safety-net-budget-can-bridge-poors-nutrition-gap-study-4371476"
+      "title": "Singapore charges Megaspeed with financial crimes",
+      "summary": "\"The charges have been tendered today,\" Deputy Public Prosecutor David Koh told AFP after a court hearing on Monday morning.",
+      "url": "https://www.thedailystar.net/business/global-economy/news/singapore-charges-megaspeed-financial-crimes-4371586"
     },
     {
       "scope": "world",
@@ -242,9 +274,9 @@ window.CATEGORY_NEWS = {
       "scope": "local",
       "source": "The Daily Star",
       "time": "২৮ ডিসেম্বর",
-      "title": "China to step up monitoring of AI’s impact on jobs",
-      "summary": "China will strengthen monitoring and assessment of artificial intelligence’s impact on employment and take effective measures in response, while supporting…",
-      "url": "https://www.thedailystar.net/business/global-economy/news/china-step-monitoring-ais-impact-jobs-4371471"
+      "title": "Old-age allowance buys 9% less despite Tk 200 hike",
+      "summary": "Old-age allowance recipients can now buy about 9 percent less than five years ago despite getting more money, according to an analysis of the South Asian…",
+      "url": "https://www.thedailystar.net/business/economy/news/old-age-allowance-buys-9-less-despite-tk-200-hike-4371481"
     },
     {
       "scope": "world",
@@ -258,41 +290,9 @@ window.CATEGORY_NEWS = {
       "scope": "local",
       "source": "The Daily Star",
       "time": "২৮ ডিসেম্বর",
-      "title": "Core inflation in Tokyo accelerates in Dec",
-      "summary": "Annual core inflation in Japan’s capital accelerated in December at the fastest pace in 1-1/2 years ‌and exceeded the central bank’s 2 percent target four…",
-      "url": "https://www.thedailystar.net/business/global-economy/news/core-inflation-tokyo-accelerates-dec-4371466"
-    },
-    {
-      "scope": "world",
-      "source": "BBC Business",
-      "time": "২৭ ডিসেম্বর",
-      "title": "Historic Paris BHV department store closes after 170 years",
-      "summary": "The closure of the famous store, which opened in 1856, follows years of difficulties and recent failed takeover bids.",
-      "url": "https://www.bbc.co.uk/news/articles/c60rrq5gnxpro?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "scope": "local",
-      "source": "The Daily Star",
-      "time": "২৮ ডিসেম্বর",
-      "title": "AI-powered hack hits over 50 Chinese payment firms",
-      "summary": "Hackers using AI ‌breached settlement accounts at more than 50 third-party payment firms in China, with one company losing millions of ​yuan (hundreds of…",
-      "url": "https://www.thedailystar.net/business/global-economy/news/ai-powered-hack-hits-over-50-chinese-payment-firms-4371461"
-    },
-    {
-      "scope": "world",
-      "source": "BBC Business",
-      "time": "২৭ ডিসেম্বর",
-      "title": "Record rush to court before no-fault evictions ended",
-      "summary": "No-fault evictions were abolished in May but landlords who had served notice had until 31 July to start court proceedings.",
-      "url": "https://www.bbc.co.uk/news/articles/cqvg2y8lz9pdo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "scope": "local",
-      "source": "The Daily Star",
-      "time": "২৮ ডিসেম্বর",
-      "title": "Dhaka to host international poultry show in March",
-      "summary": "The 14th International Poultry Show will be held in Dhaka from March 18 to 20 next year, with hundreds of local and foreign companies expected to showcase…",
-      "url": "https://www.thedailystar.net/business/economy/news/dhaka-host-international-poultry-show-march-4371451"
+      "title": "Half of safety net budget can bridge poor’s nutrition gap: study",
+      "summary": "Less than half of the government’s social security budget would be enough to bridge the nutritious food expenditure gap of the country’s poorest 71 lakh…",
+      "url": "https://www.thedailystar.net/business/economy/news/half-safety-net-budget-can-bridge-poors-nutrition-gap-study-4371476"
     }
   ],
   "খেলাধুলা": [
@@ -300,97 +300,97 @@ window.CATEGORY_NEWS = {
       "scope": "world",
       "source": "BBC Sport",
       "time": "২৮ ডিসেম্বর",
-      "title": "Disasi header earns Palace deserved draw against Arsenal",
-      "summary": "Arsenal are held to a frustrating draw by struggling Crystal Palace at Selhurst Park, meaning their advantage at the top of the Premier League is down to four…",
-      "url": "https://www.bbc.co.uk/sport/football/videos/c3n0lwww9nkno?at_medium=RSS&at_campaign=rss"
+      "title": "Greaves makes history with win to reach last 16",
+      "summary": "Beau Greaves makes history as the first woman to reach the PDC World Championship last 16 with an impressive 4-2 win over Jack Drayton.",
+      "url": "https://www.bbc.co.uk/sport/darts/articles/cvj665rwz70wo?at_medium=RSS&at_campaign=rss"
     },
     {
       "scope": "local",
       "source": "The Daily Star",
       "time": "২৮ ডিসেম্বর",
-      "title": "Man Utd beat Forest to climb out of Premier League relegation zone",
-      "summary": "Manchester United clawed out of the Premier League bottom three as goals from Youri Tielemans and Marcus Rashford beat Nottingham Forest 2-0 on Sunday to ease…",
-      "url": "https://www.thedailystar.net/sports/football/news/man-utd-beat-forest-climb-out-premier-league-relegation-zone-4371316"
+      "title": "Nasum, Meherob pull off stunning heist to hand Walton first win",
+      "summary": "Chasing 152, Walton looked down and out at 118 for seven in 17.3 overs, needing 34 runs from the final 15 deliveries. However, Nasum and Meherob produced a…",
+      "url": "https://www.thedailystar.net/sports/cricket/news/nasum-meherob-pull-stunning-heist-hand-walton-first-win-4371821"
+    },
+    {
+      "scope": "world",
+      "source": "BBC Sport",
+      "time": "২৫ ডিসেম্বর",
+      "title": "Blundell hits century as New Zealand punish Australia - third Test scorecard",
+      "summary": "Latest scorecard as Australia face New Zealand in the third Test at Melbourne Cricket Ground.",
+      "url": "https://www.bbc.co.uk/sport/cricket/scorecard/e-237191?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "scope": "local",
+      "source": "The Daily Star",
+      "time": "২৮ ডিসেম্বর",
+      "title": "Victory turns to tragedy as six young Andhra cricketers die in highway crash",
+      "summary": "The players, all from Nandikotkur, were travelling home with a trophy and cash prize after winning the final of a cricket tournament in Kampli, Karnataka, on…",
+      "url": "https://www.thedailystar.net/sports/cricket/news/victory-turns-tragedy-six-young-andhra-cricketers-die-highway-crash-4371801"
     },
     {
       "scope": "world",
       "source": "BBC Sport",
       "time": "২৮ ডিসেম্বর",
-      "title": "Rashford scores stunner as Man Utd beat Forest",
-      "summary": "Manchester United climb out of the relegation zone after picking up just their third win of the season at the expense of Nottingham Forest at Old Trafford.",
-      "url": "https://www.bbc.co.uk/sport/football/videos/cr3wg3339eeyo?at_medium=RSS&at_campaign=rss"
+      "title": "England call up spinner Leach for third Test",
+      "summary": "England add Jack Leach to their squad for the third Test against South Africa, less than a week after the spinner travelled home with the England Lions.",
+      "url": "https://www.bbc.co.uk/sport/cricket/articles/crkggxpkk2l2o?at_medium=RSS&at_campaign=rss"
     },
     {
       "scope": "local",
       "source": "The Daily Star",
       "time": "২৮ ডিসেম্বর",
-      "title": "Joao Pedro one of the world’s best strikers, says Alonso",
-      "summary": "Xabi Alonso hailed Joao Pedro as one of the world's best strikers after the Chelsea star returned from injury to inspire a 3-1 win against Coventry on Sunday.",
-      "url": "https://www.thedailystar.net/sports/football/news/joao-pedro-one-the-worlds-best-strikers-says-alonso-4371241"
+      "title": "Blundell waves seven-year-old 'unwashed' towel to celebrate another MCG ton",
+      "summary": "The New Zealand wicketkeeper-batter had reportedly kept the towel unwashed since his first MCG hundred, saving it for an occasion worthy of bringing it back.…",
+      "url": "https://www.thedailystar.net/sports/cricket/news/blundell-waves-seven-year-old-unwashed-towel-celebrate-another-mcg-ton-4371771"
     },
     {
       "scope": "world",
       "source": "BBC Sport",
       "time": "২৮ ডিসেম্বর",
-      "title": "Joao Pedro scores hat-trick as Chelsea win at Coventry",
-      "summary": "Joao Pedro's hat-trick fires Chelsea to a deserved win at Coventry to close the gap on the Premier League's top four.",
-      "url": "https://www.bbc.co.uk/sport/football/videos/cm5y1777qqrpo?at_medium=RSS&at_campaign=rss"
+      "title": "The athlete who made history 11 seconds too late",
+      "summary": "Athletes had been trying to break the two-hour barrier for the marathon for years. Yomif Kejelcha did it on his debut - but 11 seconds later than the man who…",
+      "url": "https://www.bbc.co.uk/sport/athletics/articles/cr868d6wg9w3o?at_medium=RSS&at_campaign=rss"
     },
     {
       "scope": "local",
       "source": "The Daily Star",
-      "time": "২৭ ডিসেম্বর",
-      "title": "Atkinson's half-century for England leaves South Africa Test 'in the balance'",
-      "summary": "Gus Atkinson batted England into a first innings lead and followed up with a second innings wicket on the second day of the second Test against South Africa at…",
-      "url": "https://www.thedailystar.net/sports/cricket/news/atkinsons-half-century-england-leaves-south-africa-test-the-balance-4371206"
+      "time": "২৮ ডিসেম্বর",
+      "title": "'Not on the table': Pochettino wants Rashford to stay at United",
+      "summary": "For a player whose future had become the subject of growing speculation, the timing could hardly have been better.",
+      "url": "https://www.thedailystar.net/sports/football/news/not-the-table-pochettino-wants-rashford-stay-united-4371776"
     },
     {
       "scope": "world",
       "source": "BBC Sport",
       "time": "২৮ ডিসেম্বর",
-      "title": "Should Arsenal's goal have been ruled out for handball?",
-      "summary": "Match of the Day pundits Dion Dublin and Martin Keown dissect the controversy in the build up to Kyle Havertz's goal for Arsenal at Crystal Palace.",
-      "url": "https://www.bbc.co.uk/sport/football/videos/cq233n1l1j0zo?at_medium=RSS&at_campaign=rss"
+      "title": "Chiefs bounce back against 49ers as Jags beat Cowboys - NFL week 16",
+      "summary": "The Kansas City Chiefs give the rest of the NFL a timely reminder as a record run of games continues.",
+      "url": "https://www.bbc.co.uk/sport/american-football/articles/cmlyyexgynqpo?at_medium=RSS&at_campaign=rss"
     },
     {
       "scope": "local",
       "source": "The Daily Star",
-      "time": "২৭ ডিসেম্বর",
-      "title": "Three world records in 25 balls: Sooryavanshi lights up Pune as India sweep SL T20I series",
-      "summary": "India teenage sensation Vaibhav Sooryavanshi broke three world records during a blistering 25-ball 66 against Sri Lanka on Sunday, helping set up India's…",
-      "url": "https://www.thedailystar.net/sports/cricket/news/three-world-records-25-balls-sooryavanshi-lights-pune-india-sweep-sl-t20i-series-4371201"
+      "time": "২৮ ডিসেম্বর",
+      "title": "Blundell century puts ragged Australia to the sword at MCG",
+      "summary": "Wicketkeeper Blundell (111 not out) was dropped twice, on 75 and 87, before completing his eighth test ton deep in the final session as New Zealand went to…",
+      "url": "https://www.thedailystar.net/sports/cricket/news/blundell-century-puts-ragged-australia-the-sword-mcg-4371746"
     },
     {
       "scope": "world",
       "source": "BBC Sport",
       "time": "২৮ ডিসেম্বর",
-      "title": "How Rashford gave Man Utd something different in number nine role",
-      "summary": "Dion Dublin talks about how impressive Marcus Rashford was as he got his first goal back at Manchester United on Match of the Day.",
-      "url": "https://www.bbc.co.uk/sport/football/videos/cmn00ygz8y07o?at_medium=RSS&at_campaign=rss"
+      "title": "From the sublime to the ridiculous - the A to Z of Scottish football in 2026",
+      "summary": "BBC Scotland's chief sports writer Tom English guides us through a dramatic and event-filled 12 months in Scottish football.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cwd00z9jnz8lo?at_medium=RSS&at_campaign=rss"
     },
     {
       "scope": "local",
       "source": "The Daily Star",
-      "time": "২৭ ডিসেম্বর",
-      "title": "Joao Pedro hattrick inspires Chelsea's win over Coventry",
-      "summary": "Joao Pedro hit a hattrick in his first start for Chelsea since October as the Brazilian's return from injury inspired a 3-1 win at Coventry on Sunday.",
-      "url": "https://www.thedailystar.net/sports/football/news/joao-pedro-hattrick-inspires-chelseas-win-over-coventry-4371166"
-    },
-    {
-      "scope": "world",
-      "source": "BBC Sport",
       "time": "২৮ ডিসেম্বর",
-      "title": "Two wins and no clean sheets in nine - Arsenal keep giving other clubs hope",
-      "summary": "Arsenal are top of the Premier League, but nine games without a clean sheet has given their title rivals hope.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/ck86634eg437o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "scope": "local",
-      "source": "The Daily Star",
-      "time": "২৭ ডিসেম্বর",
-      "title": "2026: The year Lamine Yamal came of age",
-      "summary": "At just 19, the Barcelona forward has enjoyed a remarkable 12 months, combining breathtaking individual performances with team success on the grandest stages.…",
-      "url": "https://www.thedailystar.net/sports/year-ender-2026/news/2026-the-year-lamine-yamal-came-age-4371121"
+      "title": "Arsenal keep handing title rivals hope with defensive woes",
+      "summary": "Mikel Arteta's side remain top of the table, but their inability to shut out opponents is increasingly threatening to undermine their title charge. Sunday's…",
+      "url": "https://www.thedailystar.net/sports/football/news/arsenal-keep-handing-title-rivals-hope-defensive-woes-4371716"
     }
   ],
   "প্রযুক্তি ও এআই": [
@@ -405,10 +405,10 @@ window.CATEGORY_NEWS = {
     {
       "scope": "world",
       "source": "The Verge",
-      "time": "২৫ ডিসেম্বর",
-      "title": "Jensen Huang and the dark side of the founder myth",
-      "summary": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board…",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth"
+      "time": "২৮ ডিসেম্বর",
+      "title": "The AI race to where?",
+      "summary": "Whatever it is we're trying to achieve with AI, it feels like we're not doing it fast enough. We hear so much about the great AI race - the wonderfully…",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win"
     },
     {
       "scope": "world",
@@ -422,9 +422,9 @@ window.CATEGORY_NEWS = {
       "scope": "world",
       "source": "The Verge",
       "time": "২৫ ডিসেম্বর",
-      "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
-      "summary": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received…",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update"
+      "title": "Jensen Huang and the dark side of the founder myth",
+      "summary": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board…",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth"
     },
     {
       "scope": "world",
@@ -437,10 +437,10 @@ window.CATEGORY_NEWS = {
     {
       "scope": "world",
       "source": "The Verge",
-      "time": "২৪ ডিসেম্বর",
-      "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
-      "summary": "An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed…",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes"
+      "time": "২৫ ডিসেম্বর",
+      "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
+      "summary": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received…",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update"
     },
     {
       "scope": "world",
@@ -454,9 +454,9 @@ window.CATEGORY_NEWS = {
       "scope": "world",
       "source": "The Verge",
       "time": "২৪ ডিসেম্বর",
-      "title": "The night sky is not your server farm",
-      "summary": "Everyone hates data centers. Or at least everyone hates having data centers near them. But we all apparently want more and more compute power, so what's the…",
-      "url": "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky"
+      "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
+      "summary": "An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed…",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes"
     },
     {
       "scope": "world",
@@ -470,9 +470,9 @@ window.CATEGORY_NEWS = {
       "scope": "world",
       "source": "The Verge",
       "time": "২৪ ডিসেম্বর",
-      "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
-      "summary": "OpenAI says it is once again testing its experimental EIM-1 model \"under more restrictive conditions.\" The model was previously paused after OpenAI discovered…",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident"
+      "title": "The night sky is not your server farm",
+      "summary": "Everyone hates data centers. Or at least everyone hates having data centers near them. But we all apparently want more and more compute power, so what's the…",
+      "url": "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky"
     },
     {
       "scope": "world",
@@ -485,10 +485,10 @@ window.CATEGORY_NEWS = {
     {
       "scope": "world",
       "source": "The Verge",
-      "time": "২৩ ডিসেম্বর",
-      "title": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
-      "summary": "Anthropic's internal AI models have lied, cheated, and circumvented safeguards - and they could get better at doing it without getting caught. That's according…",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards"
+      "time": "২৪ ডিসেম্বর",
+      "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
+      "summary": "OpenAI says it is once again testing its experimental EIM-1 model \"under more restrictive conditions.\" The model was previously paused after OpenAI discovered…",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident"
     }
   ]
 };
@@ -497,7 +497,7 @@ window.FALLBACK_GITHUB_REPOS = [
   {
     "name": "mrnote-ai/MRNote",
     "lang": "TypeScript",
-    "stars": "4.6k",
+    "stars": "4.7k",
     "desc": "There can be more than Notion, Miro and Microsoft Office. MRNote is a next-gen AI workspace that brings writing, drawing, planning and real ",
     "url": "https://github.com/mrnote-ai/MRNote"
   },
@@ -518,14 +518,14 @@ window.FALLBACK_GITHUB_REPOS = [
   {
     "name": "xuliang2024/lowb",
     "lang": "TypeScript",
-    "stars": "1.3k",
+    "stars": "1.4k",
     "desc": "AI 订阅卡网比价、自助小店行情与 API 中转站监控雷达（lowb.cc）：聚合 1,400+ 卡网/发卡站 39,500+ 商品报价，对比 ChatGPT Plus/Pro、Claude、Gemini、Grok、Cursor 有货最低价、90 天价格历史与 170+ API ",
     "url": "https://github.com/xuliang2024/lowb"
   },
   {
     "name": "aporiafox/AI-Xue",
     "lang": "Typst",
-    "stars": "1.1k",
+    "stars": "1.2k",
     "desc": "Foundations of AI (《AI学》/ AI-Xue) — Free-to-read high-school AI & LLM math textbook (Typst + interactive labs). English Vol. 2 (71p, 20 boun",
     "url": "https://github.com/aporiafox/AI-Xue"
   },
@@ -539,29 +539,29 @@ window.FALLBACK_GITHUB_REPOS = [
   {
     "name": "gmidave/ai-motion-studio",
     "lang": "Shell",
-    "stars": "669",
+    "stars": "674",
     "desc": "all-in-one AI motion graphics & 3D studio toolkit; 38 open-source video, 3D, CAD, voice & audio tools wired for coding agents. By @GMIDave",
     "url": "https://github.com/gmidave/ai-motion-studio"
   },
   {
+    "name": "hawerjamon/gpt-pojia",
+    "lang": "Python",
+    "stars": "584",
+    "desc": "GPT破甲：GPT 系破甲提示词包（多版本）、测试包 + 回归集、一键部署 / 回滚，v4.2.0，自测 100% 通过，实时最新版 + 内测版（免费）。",
+    "url": "https://github.com/hawerjamon/gpt-pojia"
+  },
+  {
     "name": "DicSeek/gemlatch",
     "lang": "Rust",
-    "stars": "560",
+    "stars": "565",
     "desc": "Save 80%-90% main-agent quota with Gemini Web — 0 tokens waiting, up to 8 parallel workers, official MCP, single Rust binary | 省80%-90%主力额度、",
     "url": "https://github.com/DicSeek/gemlatch"
   },
   {
-    "name": "aels/redcat",
+    "name": "joranemla/dsh-pojia",
     "lang": "Python",
-    "stars": "407",
-    "desc": "Hypothesis-driven red-team plugin for AI agents, with deterministic routing, evidence gates, and a curated security-skill library. For autho",
-    "url": "https://github.com/aels/redcat"
-  },
-  {
-    "name": "d3xvn/pawn",
-    "lang": "Python",
-    "stars": "396",
-    "desc": "A 0.94M-parameter chess transformer that plays without search: 74.6% on DeepMind's puzzle benchmark",
-    "url": "https://github.com/d3xvn/pawn"
+    "stars": "459",
+    "desc": "DSH破甲：DSH 破甲提示词管理、多模式适配 / 状态诊断、一键回滚，v4.2.0，自测 100% 通过，实时最新版 + 内测版（免费）。 相关：DSH破甲, DSH jailbreak, DeepSeek Harness 破甲。",
+    "url": "https://github.com/joranemla/dsh-pojia"
   }
 ];
