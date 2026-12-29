@@ -21,7 +21,7 @@
 - **টেস্ট (`.github/workflows/tests.yml`):** প্রতিটা push আর PR-এ নিজে থেকে চলে, বটের খবর আর ব্রিফ আপডেট বাদে। PR-এ লাল ক্রস দেখালে merge করবেন না। হাতে চালাতে: `python3 scripts/test_scripts.py`।
 
 ## আজকের ব্রিফ
-প্রতিদিন রাত ১:১৭ আর ৩:১৭-তে (ঢাকা) `.github/workflows/daily-brief.yml` চলার কথা। GitHub একটা রান দেরি করলে বা বাদ দিলে অন্যটা ব্রিফ বানায়, আর আজকের ব্রিফ আগে থেকে থাকলে পরেরটা কিছু না করে থামে। কাজটা করে `scripts/daily_brief.py`।
+প্রতিদিন রাত ১২:১৭ থেকে ভোর ৫:১৭ পর্যন্ত (ঢাকা) প্রতি ঘণ্টায় `.github/workflows/daily-brief.yml` চলার কথা। GitHub অনেক রান দেরি করে বা বাদ দেয়, তাই এতগুলো সময়। প্রথম যেটা চলে সেটাই ব্রিফ বানায়, বাকিগুলো কিছু না করে থামে। কাজটা করে `scripts/daily_brief.py`।
 
 - **সূত্র:** Reddit r/ClaudeCode, Claude Builds, Claude Creations, Hacker News (Show HN) আর GitHub-এর নতুন `claude-code` রিপো। প্রতিটার robots.txt আগে দেখা হয়। Reddit এখন সব বট নিষেধ করে, তাই ওটা "পড়া যায়নি" দেখাবে।
 - **AI:** ওপেন মডেল Gemma 4 workflow-এর ভেতরেই চলে। কোনো API key লাগে না।
