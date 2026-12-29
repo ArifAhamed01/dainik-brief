@@ -158,6 +158,19 @@ const computeWeatherAdvice = (w) => {
   return { hasRain, maxRain, rainWindowText, umbrella, clothing };
 };
 
+// The free weather server turns some requests away for a moment, so a failed one is tried once more.
+const fetchWeatherJson = async (url, waitMs = 5000) => {
+  const load = async () => {
+    const res = await fetch(url, { signal: AbortSignal.timeout?.(10000) });
+    if (!res.ok) throw new Error('Weather error');
+    return res.json();
+  };
+  try { return await load(); } catch {
+    await new Promise((done) => setTimeout(done, waitMs));
+    return load();
+  }
+};
+
 const renderWeather = () => {
   const w = state.weather;
   if (!w) return;
@@ -410,9 +423,7 @@ const switchPage = (page) => {
 
 const fetchOpenMeteo = async (lat, lon, label, badge = 'ঢাকা (ডিফল্ট)') => {
   const url = `https://api.open-meteo.com/v1/forecast?latitude=${lat}&longitude=${lon}&current=temperature_2m,relative_humidity_2m,apparent_temperature,weather_code,wind_speed_10m&hourly=temperature_2m,precipitation_probability,weather_code&daily=temperature_2m_max,temperature_2m_min,sunrise,sunset&timezone=auto&forecast_days=2`;
-  const res = await fetch(url, { signal: AbortSignal.timeout?.(10000) });
-  if (!res.ok) throw new Error('Weather error');
-  const data = await res.json();
+  const data = await fetchWeatherJson(url);
   const cur = data.current;
   const daily = data.daily;
   const info = wmoToInfo(cur.weather_code);

@@ -187,14 +187,30 @@ class DailyBriefTest(unittest.TestCase):
 
 
 
-class WeatherAdviceTest(unittest.TestCase):
-    def advice(self, hours, **now):
-        """hours: (hour, temperature, rain %) from now on. Runs the part of app.js above the page code."""
+class WeatherTest(unittest.TestCase):
+    def run_js(self, script):
+        """Runs the part of app.js above the page code, then script, and returns the JSON it prints."""
         app = (Path(__file__).parent.parent / "app.js").read_text(encoding="utf-8").split("const renderWeather =")[0]
+        return json.loads(subprocess.run(["node", "-"], input=f"var window = {{}};{app}\n{script}",
+                                         capture_output=True, text=True, check=True).stdout)
+
+    def advice(self, hours, **now):
+        """hours: (hour, temperature, rain %) from now on."""
         weather = {"currentTemp": 22, "feelsLike": 22, "highTemp": 27, "lowTemp": 20, "windKmh": 3, **now,
                    "hourly": [{"hour": h, "temp": t, "rain": r} for h, t, r in hours]}
-        script = f"var window = {{}};{app}\nconsole.log(JSON.stringify(computeWeatherAdvice({json.dumps(weather)})))"
-        return json.loads(subprocess.run(["node", "-"], input=script, capture_output=True, text=True, check=True).stdout)
+        return self.run_js(f"console.log(JSON.stringify(computeWeatherAdvice({json.dumps(weather)})))")
+
+    def test_weather_is_asked_for_a_second_time_only(self):
+        for answers, expected in ([200], ["ok", 1]), ([429, 200], ["ok", 2]), (["down", 200], ["ok", 2]), ([429, 429, 200], ["failed", 2]):
+            self.assertEqual(self.run_js("""
+              let calls = 0;
+              globalThis.fetch = async () => {
+                const a = %s[calls++];
+                if (a === 'down') throw new TypeError('network');
+                return { ok: a === 200, json: async () => 'ok' };
+              };
+              fetchWeatherJson('https://w.x', 1).catch(() => 'failed').then((r) => console.log(JSON.stringify([r, calls])));
+            """ % json.dumps(answers)), expected)
 
     def test_clothing_counts_the_coming_night(self):
         self.assertEqual(self.advice([(19, 22, 0), (5, 10, 0)])["clothing"]["level"], "heavy")
