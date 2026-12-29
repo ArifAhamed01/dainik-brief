@@ -1,0 +1,78 @@
+{
+  "date": "2026-12-29",
+  "headline": "nori CLI হলো একটি শক্তিশালী টুল যা আপনাকে বিভিন্ন AI এজেন্টের ওপর নির্ভরশীলতা থেকে মুক্তি দেয় এবং তাদের সমন্বয় করে।",
+  "items": [
+    {
+      "name": "We built this TUI to avoid Claude Code lock-in (or codex agy Grok etc.)",
+      "what": "nori CLI একটি open source Rust প্রজেক্ট, যা বিভিন্ন AI এজেন্টকে পরিচালনা করতে পারে। এটি Claude, Codex, Grok সহ যেকোনো এজেন্টকে সমন্বয় করতে সক্ষম।",
+      "why": "এই টুলটি আপনাকে কোনো একটি নির্দিষ্ট AI মডেলের ওপর নির্ভরশীলতা থেকে রক্ষা করবে।",
+      "url": "https://noricli.dev",
+      "source": "Hacker News"
+    },
+    {
+      "name": "bloodwall",
+      "what": "bloodwall হলো একটি স্থানীয় বাইনারি যা আপনার কোডিং এজেন্ট এবং মডেলের মধ্যে ফায়ারওয়াল হিসেবে কাজ করে। এটি গোপন তথ্য মুছে ফেলা, ক্রেডেনশিয়াল রক্ষা এবং খরচ নিয়ন্ত্রণ করে।",
+      "why": "এটি আপনার কোডিং প্রক্রিয়ায় গোপনীয়তা এবং সুরক্ষার সর্বোচ্চ স্তর নিশ্চিত করবে।",
+      "url": "https://github.com/yanstd888/bloodwall",
+      "source": "GitHub"
+    },
+    {
+      "name": "agents_office",
+      "what": "agents_office হলো একটি লাইভ 3D ভার্চুয়াল অফিস যেখানে Claude Code, Antigravity ও Codex AI এজেন্টরা বাস্তব ডেস্কের সামনে কাজ করে। তারা অনুমোদনের জন্য হাত নাড়তে পারে এবং রোবট থেকে কফি নিতে পারে।",
+      "why": "এটি AI এজেন্টদের কাজের প্রক্রিয়াকে একটি দৃশ্যমান এবং ইন্টারেক্টিভ উপায়ে প্রদর্শন করে।",
+      "url": "https://github.com/iskandarputra/agents_office",
+      "source": "GitHub"
+    },
+    {
+      "name": "ethical-genealogy-agent-kit",
+      "what": "ethical-genealogy-agent-kit হলো একটি ওপেন-সোর্স কিট যা নৈতিক AI বংশগতি গবেষণার জন্য ডিজাইন করা হয়েছে। এতে বিভিন্ন আর্কাইভের জন্য সার্চ, হস্তাক্ষর পর্যালোচনা এবং গোপনীয়তা রক্ষাকারী ব্যবস্থা রয়েছে।",
+      "why": "এটি নৈতিক AI গবেষণার ক্ষেত্রে গভীর এবং সুরক্ষিত অনুসন্ধান সুবিধা প্রদান করে।",
+      "url": "https://github.com/starl3xx/ethical-genealogy-agent-kit",
+      "source": "GitHub"
+    },
+    {
+      "name": "Hamlet",
+      "what": "Hamlet হলো আপনার নিজের কম্পিউটারে থাকা ছোট একটি কোডিং এজেন্ট দল, যা Claude Code এবং Codex ব্যবহার করে পাশাপাশি কোড তৈরি করে। আপনি লাইভ প্রিভিউতে মন্তব্য করতে পারেন এবং শুধুমাত্র যাচাইকৃত কোডই চূড়ান্ত হয়।",
+      "why": "এটি আপনাকে AI-জেনারেটেড কোডের ওপর সরাসরি নিয়ন্ত্রণ এবং নিরীক্ষণের সুযোগ দেয়।",
+      "url": "https://github.com/serpfire/Hamlet",
+      "source": "GitHub"
+    },
+    {
+      "name": "seo-quality-rater",
+      "what": "seo-quality-rater হলো এমন একটি দক্ষতা যা Claude Code এবং Codex ব্যবহার করে কোনো পেজ প্রকাশ করার আগে Google-এর Search Quality Rater Guidelines (E-E-A-T, Needs Met) অনুযায়ী পরীক্ষা করে।",
+      "why": "এটি নিশ্চিত করে যে আপনি প্রকাশ করার আগে আপনার কন্টেন্ট সার্চ ইঞ্জিন মানদণ্ড পূরণ করছে কিনা।",
+      "url": "https://github.com/alexsorokoletov/seo-quality-rater",
+      "source": "GitHub"
+    },
+    {
+      "name": "pptbench",
+      "what": "pptbench হলো AI যুগের জন্য একটি PPT ওয়ার্কবেঞ্চ, যা HTML PPT ডিজাইন সিস্টেম লাইব্রেরি, ভিজ্যুয়াল এডিটর এবং সম্পাদনাযোগ্য অ্যানিমেটেড PPTX এক্সপোর্ট সুবিধা দেয়।",
+      "why": "এটি AI ব্যবহার করে সহজে এবং কার্যকরভাবে পেশাদার প্রেজেন্টেশন তৈরি করতে সাহায্য করে।",
+      "url": "https://github.com/xintu1314/pptbench",
+      "source": "GitHub"
+    }
+  ],
+  "sources": [
+    {
+      "name": "Reddit r/ClaudeCode",
+      "ok": false,
+      "note": "robots.txt অনুমতি দেয় না"
+    },
+    {
+      "name": "Claude Builds",
+      "ok": true
+    },
+    {
+      "name": "Claude Creations",
+      "ok": true
+    },
+    {
+      "name": "Hacker News",
+      "ok": true
+    },
+    {
+      "name": "GitHub",
+      "ok": true
+    }
+  ]
+}
