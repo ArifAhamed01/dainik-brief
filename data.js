@@ -1,7 +1,79 @@
-// Auto-updated by GitHub Actions on 2026-12-29 23:49 UTC
+// Auto-updated by GitHub Actions on 2026-12-30 06:57 UTC
 
 window.CATEGORY_NEWS = {
   "বাংলাদেশ": [
+    {
+      "scope": "local",
+      "source": "BBC বাংলা",
+      "time": "৩০ ডিসেম্বর",
+      "title": "জাতিসংঘের বৈঠকে চীন-রাশিয়ার তোপের মুখে যুক্তরাষ্ট্র",
+      "summary": "কিউবায় যুক্তরাষ্ট্রের সামরিক হামলার প্রেক্ষিতে মঙ্গলবার অনুষ্ঠিত জাতিসংঘ নিরাপত্তা পরিষদের জরুরি বৈঠকে মহাসচিব আন্তোনিও গুতেরেস ছাড়াও নিরাপত্তা পরিষদের ১৫টি…",
+      "url": "https://www.bbc.com/bengali/articles/cmy55ndr372wo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "scope": "local",
+      "source": "প্রথম আলো",
+      "time": "৩০ ডিসেম্বর",
+      "title": "মাকে মারধর করছিলেন বড় ভাই, ছোট ভাইয়ের ছুরিকাঘাতে গেল প্রাণ",
+      "summary": "পুলিশ জানায়, নিহত সিরাজুল মাদকাসক্ত। গতকাল মাদক সেবনের জন্য তিনি মায়ের কাছে টাকা চান। মা টাকা দিতে রাজি না হওয়ায় তাঁকে মারধর করেন।",
+      "url": "https://www.prothomalo.com/bangladesh/district/ns0359qkgq"
+    },
+    {
+      "scope": "local",
+      "source": "ঢাকা পোস্ট",
+      "time": "৩০ ডিসেম্বর",
+      "title": "২০২৬ সালে মদিনার কুবা মসজিদে ৪ কোটি ৫০ লাখ মুসল্লি",
+      "summary": "",
+      "url": "https://www.dhakapost.com/religion/509130"
+    },
+    {
+      "scope": "local",
+      "source": "BBC বাংলা",
+      "time": "৩০ ডিসেম্বর",
+      "title": "পত্রিকা: 'শেখ হাসিনার দেশে ফেরার ঘোষণায় ঝরল ৪২ প্রাণ'",
+      "summary": "শেখ হাসিনা দেশে ফেরার ঘোষণা দেয়ার পর থেকে সোমবার পর্যন্ত ৪২ দিনে দেশে নিহত হয়েছেন ৪২ জন, জননিরাপত্তা নিশ্চিতে সারা দেশে শুরু হয়েছে 'যৌথ অপারেশন', আজ খালেদা…",
+      "url": "https://www.bbc.com/bengali/articles/cmwyyd2gxw1no?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "scope": "local",
+      "source": "প্রথম আলো",
+      "time": "৩০ ডিসেম্বর",
+      "title": "ইরান যুদ্ধের লজ্জা ঢাকতেই কিউবায় ট্রাম্পের বোমা হামলা",
+      "summary": "ডোনাল্ড ট্রাম্প এক ব্যর্থ প্রেসিডেন্ট, যিনি একের পর এক ব্যর্থ যুদ্ধে জড়িয়ে পড়েছেন। কংগ্রেসের নিয়ন্ত্রণ হারাতে আর মাত্র কয়েক দিন বাকি। তাঁর আন্দোলন ভেতরে–ভেতরে…",
+      "url": "https://www.prothomalo.com/opinion/84ktqkvctg"
+    },
+    {
+      "scope": "local",
+      "source": "ঢাকা পোস্ট",
+      "time": "৩০ ডিসেম্বর",
+      "title": "জনস্বাস্থ্য প্রকৌশলের পানি ও স্যানিটেশন প্রকল্পে অনিয়ম, দুদকের অভিযান",
+      "summary": "",
+      "url": "https://www.dhakapost.com/national/509129"
+    },
+    {
+      "scope": "local",
+      "source": "BBC বাংলা",
+      "time": "৩০ ডিসেম্বর",
+      "title": "গৃহবধূ থেকে যেভাবে বাংলাদেশের ইতিহাসে অন্যতম নেতা হয়ে উঠেছিলেন খালেদা জিয়া",
+      "summary": "বয়স ও অসুস্থতার কারণে দীর্ঘ সময় নিস্ক্রিয় থাকলেও পাঁচই অগাষ্ট পরবর্তী সময়ে দেশে সক্রিয় রাজনৈতিক দলগুলাের কাছে খালেদা জিয়া একক অভিভাবক হয়ে উঠেছিলেন। বাংলাদেশের…",
+      "url": "https://www.bbc.com/bengali/articles/cd9zqj82073o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "scope": "local",
+      "source": "প্রথম আলো",
+      "time": "৩০ ডিসেম্বর",
+      "title": "নারায়ণগঞ্জে কারখানার বয়লার বিস্ফোরণ, কিশোরসহ তিন শ্রমিক দগ্ধ",
+      "summary": "নারায়ণগঞ্জের আড়াইহাজার উপজেলার একটি সাইজিং মিলে বয়লার বিস্ফোরণে ১৭ বছর বয়সী এক কিশোরসহ তিন শ্রমিক দগ্ধ হয়েছেন। তাঁদের মধ্যে দুজনের অবস্থা আশঙ্কাজনক।",
+      "url": "https://www.prothomalo.com/bangladesh/district/xnlmdtynla"
+    },
+    {
+      "scope": "local",
+      "source": "ঢাকা পোস্ট",
+      "time": "৩০ ডিসেম্বর",
+      "title": "কিউবায় যুক্তরাষ্ট্রের অভিযানকে সমর্থন জানালেন ফিদেলের মেয়ে",
+      "summary": "",
+      "url": "https://www.dhakapost.com/international/509128"
+    },
     {
       "scope": "local",
       "source": "BBC বাংলা",
@@ -14,89 +86,17 @@ window.CATEGORY_NEWS = {
       "scope": "local",
       "source": "প্রথম আলো",
       "time": "৩০ ডিসেম্বর",
-      "title": "সম্পর্ক ছিন্নের পর কিউবার প্রেসিডেন্ট বললেন, যুক্তরাষ্ট্র তাঁর দেশকে ‘নিশ্চিহ্ন’ করতে চায়",
-      "summary": "কিউবার প্রেসিডেন্ট বলেছেন, ‘আগ্রাসনের পর কিউবা যুক্তরাষ্ট্রের সঙ্গে সংলাপ চেয়েছে—এ কথা মিথ্যা। চাপ বা ভয়ভীতির মুখে কিউবা কখনো সংলাপে বসে না।’",
-      "url": "https://www.prothomalo.com/world/azwwsu528m"
+      "title": "উপবৃত্তি প্রদান কার্যক্রমের উদ্বোধন করলেন প্রধানমন্ত্রী",
+      "summary": "উদ্বোধন শেষে সরকারপ্রধান ভার্চ্যুয়ালি দেশের বিভিন্ন জেলার শিক্ষার্থীদের সঙ্গে কথা বলেন। মোবাইলে উপবৃত্তি–সংক্রান্ত কী বার্তা পৌঁছেছে, তা তিনি শুনতে চান অনেক…",
+      "url": "https://www.prothomalo.com/bangladesh/77sz4iv353"
     },
     {
       "scope": "local",
       "source": "ঢাকা পোস্ট",
       "time": "৩০ ডিসেম্বর",
-      "title": "দুবাইয়ে বিজয় উৎসব ও আনন্দ ভ্রমণ, খালেদা জিয়ার জন্য বিশেষ দোয়া",
+      "title": "বিশেষ এক্সিটে আবেদনের সময় বাড়ছে না, তবে ফেব্রুয়ারি পর্যন্ত মিলবে পরিশোধের সুযোগ",
       "summary": "",
-      "url": "https://www.dhakapost.com/probash/509051"
-    },
-    {
-      "scope": "local",
-      "source": "BBC বাংলা",
-      "time": "২৯ ডিসেম্বর",
-      "title": "শেখ হাসিনাকে নিয়ে ভারত এতো বড় জুয়া কেন খেলতে গেল?",
-      "summary": "২৮শে ডিসেম্বর পুরোপুরি স্পষ্ট হয়ে গেল শেখ হাসিনার দেশে ফেরার ঘোষণায় ভারতের শুধু সায়ই ছিল না – তারা এ পদক্ষেপে সব ধরনের সক্রিয় সমর্থনও জুগিয়েছে। এখন প্রশ্ন হলো,…",
-      "url": "https://www.bbc.com/bengali/articles/cq7778nrj60go?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "scope": "local",
-      "source": "প্রথম আলো",
-      "time": "৩০ ডিসেম্বর",
-      "title": "দেশের ৭৫ কারাগারে সতর্কতা, দ্বিগুণ কারারক্ষী মোতায়েনের নির্দেশ",
-      "summary": "কারাগারের ভেতরে নিরাপত্তা জোরদারে দ্বিগুণ কারারক্ষী মোতায়েনের নির্দেশ দেওয়া হয়েছে। পাশাপাশি সন্দেহজনক ওয়ার্ডগুলোতে দাঙ্গা মোকাবিলায় দায়িত্বপ্রাপ্ত সদস্যদের…",
-      "url": "https://www.prothomalo.com/bangladesh/t1xl5gdzck"
-    },
-    {
-      "scope": "local",
-      "source": "ঢাকা পোস্ট",
-      "time": "৩০ ডিসেম্বর",
-      "title": "পুলিশের মনোবল ভাঙতেই বাবলাকে হত্যা করা হয়েছে : প্রতিমন্ত্রী ফরিদুল",
-      "summary": "",
-      "url": "https://www.dhakapost.com/country/509050"
-    },
-    {
-      "scope": "local",
-      "source": "BBC বাংলা",
-      "time": "২৯ ডিসেম্বর",
-      "title": "তুরস্ক থেকে কোন ধরনের সামরিক হেলিকপ্টার কিনছে বাংলাদেশ?",
-      "summary": "তুরস্কের কাছ থেকে টি-১২৯ (T129 ATAK) অ্যাটাক হেলিকপ্টার কেনার চুক্তি করেছে বাংলাদেশ, যেই হেলিকপ্টার তুর্কি সশস্ত্র বাহিনীর অ্যাটাক হেলিকপ্টারের প্রয়োজনীয়তা…",
-      "url": "https://www.bbc.com/bengali/articles/c6kggz3ympx1o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "scope": "local",
-      "source": "প্রথম আলো",
-      "time": "৩০ ডিসেম্বর",
-      "title": "প্রতিবন্ধকতা সরিয়ে চার জেলায় সড়ক যোগাযোগ সচল করেছে বিজিবি",
-      "summary": "কার্যক্রম নিষিদ্ধ আওয়ামী লীগের ডাকা কর্মসূচিকে ঘিরে সৃষ্ট জনদুর্ভোগ লাঘবে গোপালগঞ্জ, মাদারীপুর, শরীয়তপুর ও বাগেরহাটের বিভিন্ন এলাকায় দায়িত্ব পালন করছে বর্ডার…",
-      "url": "https://www.prothomalo.com/bangladesh/122o9xnxo0"
-    },
-    {
-      "scope": "local",
-      "source": "ঢাকা পোস্ট",
-      "time": "৩০ ডিসেম্বর",
-      "title": "ছোট শিশুদের ক্লাসরুম ওপর তলায় রাখলেই ৩০ হাজার দিরহাম জরিমানা",
-      "summary": "",
-      "url": "https://www.dhakapost.com/probash/509049"
-    },
-    {
-      "scope": "local",
-      "source": "BBC বাংলা",
-      "time": "২৯ ডিসেম্বর",
-      "title": "বেনাপোল ও গোপালগঞ্জের পরিস্থিতি এখন কেমন?",
-      "summary": "বাংলাদেশে ক্ষমতাচ্যুত সাবেক প্রধানমন্ত্রী শেখ হাসিনার দেশে ফেরার চেষ্টা ঘিরে সংঘাত, অবরোধ ও হতাহতের ঘটনার পরদিন গোপালগঞ্জ এবং বেনাপোলের পরিস্থিতি কী? পদ্মা…",
-      "url": "https://www.bbc.com/bengali/articles/c6grr2x08zejo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "scope": "local",
-      "source": "প্রথম আলো",
-      "time": "৩০ ডিসেম্বর",
-      "title": "দুর্যোগে গর্ভকালীন জরুরি সেবা পান না প্রায় ৮০ শতাংশ নারী: গবেষণা",
-      "summary": "জলবায়ু পরিবর্তনজনিত প্রভাব ও প্রাকৃতিক দুর্যোগের ঝুঁকিতে থাকা দেশের ছয়টি জেলায় পরিচালিত এক গবেষণায় এ চিত্র উঠে এসেছে।",
-      "url": "https://www.prothomalo.com/bangladesh/txdg8q7ps2"
-    },
-    {
-      "scope": "local",
-      "source": "ঢাকা পোস্ট",
-      "time": "৩০ ডিসেম্বর",
-      "title": "সমালোচনা করুন, তবে তথ্য-প্রমাণ দিয়ে : হাসনাতকে সালাহউদ্দিনপুত্র",
-      "summary": "",
-      "url": "https://www.dhakapost.com/country/509048"
+      "url": "https://www.dhakapost.com/economy/509127"
     }
   ],
   "আন্তর্জাতিক": [
@@ -104,17 +104,33 @@ window.CATEGORY_NEWS = {
       "scope": "world",
       "source": "BBC World",
       "time": "৩০ ডিসেম্বর",
-      "title": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
-      "summary": "UN Secretary General António Guterres accused the US of breaching international law with the strike.",
+      "title": "Trump suggests Iran could have supplied weaponry to Cuba after US faces criticism at UN",
+      "summary": "The US president has sought to justify Monday's strike on Cuba, which the UN chief says violated international law.",
       "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss"
     },
     {
       "scope": "world",
       "source": "Al Jazeera",
       "time": "৩০ ডিসেম্বর",
-      "title": "Iran warns Seoul over expanding naval operations near Strait of Hormuz",
-      "summary": "South Korea's parliament voted to extend its naval unit's mandate to waters south of Oman to aid ship transits.",
-      "url": "https://www.aljazeera.com/news/2026/12/29/iran-warns-seoul-over-expanding-naval-operations-near-strait-of-hormuz?traffic_source=rss"
+      "title": "Bryson DeChambeau forfeits bankruptcy claims against troubled LIV Golf",
+      "summary": "LIV Golf, launched with the financial muscle of PIF, filed for bankruptcy protection in New Jersey in September.",
+      "url": "https://www.aljazeera.com/sports/2026/12/30/bryson-dechambeau-forfeiting-bankruptcy-claims-liv-golf-saudi-arabia?traffic_source=rss"
+    },
+    {
+      "scope": "world",
+      "source": "BBC World",
+      "time": "৩০ ডিসেম্বর",
+      "title": "Cuba backlash puts distance between US and European allies",
+      "summary": "The BBC's Tom Bateman explains how the emergency UN meeting seemed to put distance between US and its European allies.",
+      "url": "https://www.bbc.co.uk/news/videos/cvgll0pk1pzzo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "scope": "world",
+      "source": "Al Jazeera",
+      "time": "৩০ ডিসেম্বর",
+      "title": "Residents in India’s Lakshadweep protest as cargo curbs empty shop shelves",
+      "summary": "BJP-appointed administrator imposes regulations mandating additional clearance for boats carrying goods to the islands.",
+      "url": "https://www.aljazeera.com/news/2026/12/30/residents-in-indias-lakshadweep-protest-as-cargo-curbs-empty-shop-shelves?traffic_source=rss"
     },
     {
       "scope": "world",
@@ -128,73 +144,57 @@ window.CATEGORY_NEWS = {
       "scope": "world",
       "source": "Al Jazeera",
       "time": "৩০ ডিসেম্বর",
-      "title": "Zelenskyy warns Russia planning significant New Year’s Eve missile attack",
-      "summary": "Ukraine says Moscow has about 70 missiles ready before a New Year truce as Kyiv urges residents to stock up on water.",
-      "url": "https://www.aljazeera.com/news/2026/12/29/zelenskyy-warns-russia-planning-massive-new-years-eve-missile-strike?traffic_source=rss"
+      "title": "Google says hackers stole code from Gemini AI models",
+      "summary": "Tech giant's announcement prompts calls for greater clarity about nature of the breach.",
+      "url": "https://www.aljazeera.com/economy/2026/12/30/google-says-hackers-stole-code-from-gemini-ai-models?traffic_source=rss"
     },
     {
       "scope": "world",
       "source": "BBC World",
-      "time": "২৯ ডিসেম্বর",
-      "title": "Democrats push war powers measure after Trump's strikes on Cuba",
-      "summary": "Top Democrats say they are unsatisfied with the Trump administration's justification for the strikes and threatened to curb military funding.",
-      "url": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&at_campaign=rss"
+      "time": "৩০ ডিসেম্বর",
+      "title": "Google says cutting-edge AI code stolen in Christmas hack",
+      "summary": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.",
+      "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss"
     },
     {
       "scope": "world",
       "source": "Al Jazeera",
       "time": "৩০ ডিসেম্বর",
-      "title": "Palestinian-American father held in Israel’s Ofer prison without charge",
-      "summary": "Israeli forces arrested Palestinian-American Hatem Mohtaseb after he visited family in Jerusalem.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/palestinian-american-father-held-in-israels-ofer-prison-without-charge?traffic_source=rss"
+      "title": "Sudan’s year of war in numbers: Drones, displacement and hunger",
+      "summary": "Drones cause the most confirmed civilian deaths in 2026 as food costs nearly quadruple and 33.7 million people need aid.",
+      "url": "https://www.aljazeera.com/news/2026/12/30/sudans-year-of-war-in-numbers-drones-displacement-and-hunger?traffic_source=rss"
     },
     {
       "scope": "world",
       "source": "BBC World",
-      "time": "২৯ ডিসেম্বর",
-      "title": "One dead and five injured after California Sikh temple shooting",
-      "summary": "Police say Sunday's incident appears to have been isolated and there is currently nothing to indicate the Sikh community was intentionally targeted.",
-      "url": "https://www.bbc.co.uk/news/articles/c63ee4ne5k4wo?at_medium=RSS&at_campaign=rss"
+      "time": "৩০ ডিসেম্বর",
+      "title": "Adoption rights campaigner Philomena Lee dies",
+      "summary": "Her search for the son she was forced to give up for adoption inspired the Oscar-nominated film Philomena and lead to real-world change.",
+      "url": "https://www.bbc.co.uk/news/articles/cme33450xl04o?at_medium=RSS&at_campaign=rss"
     },
     {
       "scope": "world",
       "source": "Al Jazeera",
       "time": "৩০ ডিসেম্বর",
-      "title": "Could Havana invoke Cuba’s ‘War of the Whole People’ doctrine?",
-      "summary": "After US strikes on Havana, a doctrine that treats every citizen as a defender is back at the centre of Cuban policy.",
-      "url": "https://www.aljazeera.com/news/2026/12/29/could-havana-invoke-cubas-war-of-the-whole-people-doctrine?traffic_source=rss"
+      "title": "Anthony Davis heading to Warriors in blockbuster Wizards trade – reports",
+      "summary": "Wizards star Davis, 33, is a five-time All-NBA selection and one of the most ⁠dominant big men in the game.",
+      "url": "https://www.aljazeera.com/sports/2026/12/30/anthony-davis-golden-state-warriors-trade-washington-wizards-nba?traffic_source=rss"
     },
     {
       "scope": "world",
       "source": "BBC World",
-      "time": "২৯ ডিসেম্বর",
-      "title": "Eleven-year-old becomes Mongolia's top Buddhist leader",
-      "summary": "The Dalai Lama publicly recognised the child as the latest in the Bogd lineage in 2023.",
-      "url": "https://www.bbc.co.uk/news/articles/cm0rrz0pxwe2o?at_medium=RSS&at_campaign=rss"
+      "time": "৩০ ডিসেম্বর",
+      "title": "The end of the world? Why some experts are worried - and others aren't",
+      "summary": "2026 saw apocalyptic predictions about the end of the world. What are the real threats?",
+      "url": "https://www.bbc.co.uk/news/articles/cw300l7240gdo?at_medium=RSS&at_campaign=rss"
     },
     {
       "scope": "world",
       "source": "Al Jazeera",
       "time": "৩০ ডিসেম্বর",
-      "title": "Hezbollah supporters block Beirut roads over push to disarm group",
-      "summary": "Hezbollah supporters blocked Beirut roads with burning tyres as soldiers carrying riot shields deployed nearby.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/hezbollah-supporters-block-beirut-roads-over-push-to-disarm-group?traffic_source=rss"
-    },
-    {
-      "scope": "world",
-      "source": "BBC World",
-      "time": "২৯ ডিসেম্বর",
-      "title": "Pope welcomes Chow Chow puppy Max to Vatican",
-      "summary": "The six-month-old puppy has been spotted travelling with Pope Leo after being given to him as a gift.",
-      "url": "https://www.bbc.co.uk/news/articles/cq7778nxlre4o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "scope": "world",
-      "source": "Al Jazeera",
-      "time": "৩০ ডিসেম্বর",
-      "title": "Driver rescued alive after four days buried under snow in Kashmir",
-      "summary": "A driver in Indian-administered Drass has been rescued alive after spending four days trapped beneath avalanche debris.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/driver-rescued-alive-after-four-days-buried-under-snow-in-kashmir?traffic_source=rss"
+      "title": "US strikes Cuba live: Trump says Rubio holding talks with Cuban leaders",
+      "summary": "Cuba denies holding talks with the US and rejects Trump's claims that it has been developing offensive weapons.",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/30/us-strikes-cuba-live-trump-says-rubio-in-talks-with-cuban-leaders?traffic_source=rss"
     }
   ],
   "অর্থনীতি": [
@@ -217,10 +217,10 @@ window.CATEGORY_NEWS = {
     {
       "scope": "world",
       "source": "BBC Business",
-      "time": "২৮ ডিসেম্বর",
-      "title": "'I'm not a size 10!' - Your rights to return Christmas presents",
-      "summary": "Consumers have various rights for returns, exchanges or refunds - but shops often go the extra mile at this time of year.",
-      "url": "https://www.bbc.co.uk/news/articles/cj5y1z6kzzxro?at_medium=RSS&at_campaign=rss"
+      "time": "৩০ ডিসেম্বর",
+      "title": "Google says cutting-edge AI code stolen in Christmas hack",
+      "summary": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.",
+      "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss"
     },
     {
       "scope": "local",
@@ -233,10 +233,10 @@ window.CATEGORY_NEWS = {
     {
       "scope": "world",
       "source": "BBC Business",
-      "time": "২৮ ডিসেম্বর",
-      "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
-      "summary": "Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature.",
-      "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss"
+      "time": "৩০ ডিসেম্বর",
+      "title": "India's biggest corporate feuds that went public in 2026",
+      "summary": "Two of India's most respected conglomerates, the Tata and TVS groups, are navigating well-publicised boardroom disputes.",
+      "url": "https://www.bbc.co.uk/news/articles/cqdr11k4ge82o?at_medium=RSS&at_campaign=rss"
     },
     {
       "scope": "local",
@@ -250,9 +250,9 @@ window.CATEGORY_NEWS = {
       "scope": "world",
       "source": "BBC Business",
       "time": "২৮ ডিসেম্বর",
-      "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
-      "summary": "The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang.",
-      "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss"
+      "title": "'I'm not a size 10!' - Your rights to return Christmas presents",
+      "summary": "Consumers have various rights for returns, exchanges or refunds - but shops often go the extra mile at this time of year.",
+      "url": "https://www.bbc.co.uk/news/articles/cj5y1z6kzzxro?at_medium=RSS&at_campaign=rss"
     },
     {
       "scope": "local",
@@ -266,9 +266,9 @@ window.CATEGORY_NEWS = {
       "scope": "world",
       "source": "BBC Business",
       "time": "২৮ ডিসেম্বর",
-      "title": "Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services",
-      "summary": "Rail authorities have warned of \"severe disruption\" on popular routes in northern England and into Scotland.",
-      "url": "https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo?at_medium=RSS&at_campaign=rss"
+      "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+      "summary": "Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature.",
+      "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss"
     },
     {
       "scope": "local",
@@ -281,10 +281,10 @@ window.CATEGORY_NEWS = {
     {
       "scope": "world",
       "source": "BBC Business",
-      "time": "২৭ ডিসেম্বর",
-      "title": "Boxing Day sales footfall down 11% year on year",
-      "summary": "Figures from MRI Software show footfall across all UK retail destinations was 11% below last year's level.",
-      "url": "https://www.bbc.co.uk/news/articles/cvy00939y8ydo?at_medium=RSS&at_campaign=rss"
+      "time": "২৮ ডিসেম্বর",
+      "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+      "summary": "The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang.",
+      "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss"
     },
     {
       "scope": "local",
@@ -300,22 +300,6 @@ window.CATEGORY_NEWS = {
       "scope": "world",
       "source": "BBC Sport",
       "time": "৩০ ডিসেম্বর",
-      "title": "'Passports out for Farke' - why Leeds fans are dreaming of Europe",
-      "summary": "Leeds United are up to fourth in the Premier League, their best position at this stage of a season since 2002.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cqrkkn8jzlgpo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "scope": "local",
-      "source": "The Daily Star",
-      "time": "৩০ ডিসেম্বর",
-      "title": "Maresca drops Donnarumma as City stumble in Everton stalemate",
-      "summary": "Manchester City blew the chance to apply pressure to Arsenal in the Premier League race after a 0-0 draw at struggling Everton on Tuesday as third-placed…",
-      "url": "https://www.thedailystar.net/sports/football/news/maresca-drops-donnarumma-city-stumble-everton-stalemate-4373286"
-    },
-    {
-      "scope": "world",
-      "source": "BBC Sport",
-      "time": "৩০ ডিসেম্বর",
       "title": "Rulli justifies Donnarumma call but Man City fail to put pressure on Arsenal",
       "summary": "Geronimo Rulli justified Manchester City manager Enzo Maresca's decision to drop number one Gianluigi Donnarumma by keeping a clean sheet in Tuesday's goalless…",
       "url": "https://www.bbc.co.uk/sport/football/articles/cw2334r01velo?at_medium=RSS&at_campaign=rss"
@@ -324,9 +308,41 @@ window.CATEGORY_NEWS = {
       "scope": "local",
       "source": "The Daily Star",
       "time": "৩০ ডিসেম্বর",
-      "title": "Balogun row had 'negative impact' on USA World Cup chances: Pochettino",
-      "summary": "Mauricio Pochettino believes the furore caused by the suspension of striker Folarin Balogun's ban was partly to blame for the United States' meek World Cup…",
-      "url": "https://www.thedailystar.net/sports/football/news/balogun-row-had-negative-impact-usa-world-cup-chances-pochettino-4373261"
+      "title": "Djokovic, Musetti meet for USD 6m paycheck",
+      "summary": "Novak Djokovic boosted his hopes of scooping the $6 million prize at the Six Kings Slam exhibition tournament in Saudi Arabia after beating world number one…",
+      "url": "https://www.thedailystar.net/sports/more-sports/tennis/news/djokovic-musetti-meet-usd-6m-paycheck-4373431"
+    },
+    {
+      "scope": "world",
+      "source": "BBC Sport",
+      "time": "৩০ ডিসেম্বর",
+      "title": "Cross ends Greaves' dream run as Littler marches on",
+      "summary": "Rob Cross produces stunning display to end Beau Greaves' World Darts Championship run as Luke Littler makes the quarter-finals and Michael van Gerwen suffers a…",
+      "url": "https://www.bbc.co.uk/sport/darts/articles/c9zrrnp8zl7yo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "scope": "local",
+      "source": "The Daily Star",
+      "time": "৩০ ডিসেম্বর",
+      "title": "Bangladesh's year without a sporting hero",
+      "summary": "The uncomfortable verdict on 2026 is that Bangladesh had athletes worth watching and moments worth celebrating, but no sustained performance capable of…",
+      "url": "https://www.thedailystar.net/sports/year-ender-2026/news/bangladeshs-year-without-sporting-hero-4373391"
+    },
+    {
+      "scope": "world",
+      "source": "BBC Sport",
+      "time": "৩০ ডিসেম্বর",
+      "title": "'Passports out for Farke' - why Leeds fans are dreaming of Europe",
+      "summary": "Leeds United are up to fourth in the Premier League, their best position at this stage of a season since 2002.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cqrkkn8jzlgpo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "scope": "local",
+      "source": "The Daily Star",
+      "time": "৩০ ডিসেম্বর",
+      "title": "Football was my medicine in a dangerous neighbourhood: Lautaro Martínez",
+      "summary": "The Argentina and Inter Milan captain believes the sport continues to save lives, just as it did for him growing up in Bahía Blanca, where he saw friends being…",
+      "url": "https://www.thedailystar.net/sports/football/news/football-was-my-medicine-dangerous-neighbourhood-lautaro-martinez-4373386"
     },
     {
       "scope": "world",
@@ -340,9 +356,9 @@ window.CATEGORY_NEWS = {
       "scope": "local",
       "source": "The Daily Star",
       "time": "৩০ ডিসেম্বর",
-      "title": "Pochettino urges Man Utd to build on positive momentum",
-      "summary": "Manchester United manager Mauricio Pochettino has urged his players to build on the confidence boost of victory over Nottingham Forest by pulling further clear…",
-      "url": "https://www.thedailystar.net/sports/football/news/pochettino-urges-man-utd-build-positive-momentum-4373116"
+      "title": "New Zealand denied historic series win against Australia by rain",
+      "summary": "New Zealand opener Devon Conway was run out during a fiery opening spell from the bowlers Wednesday as the tourists chased 201 to win the third Test and a…",
+      "url": "https://www.thedailystar.net/sports/cricket/news/new-zealand-denied-historic-series-win-against-australia-rain-4373376"
     },
     {
       "scope": "world",
@@ -356,25 +372,9 @@ window.CATEGORY_NEWS = {
       "scope": "local",
       "source": "The Daily Star",
       "time": "৩০ ডিসেম্বর",
-      "title": "‘Massive improvement’: Bavuma hails Proteas' turnaround",
-      "summary": "South African captain Temba Bavuma said South Africa will take \"confidence and momentum\" into the deciding third Test in Cape Town after his side bounced back…",
-      "url": "https://www.thedailystar.net/sports/cricket/news/massive-improvement-bavuma-hails-proteas-turnaround-4373086"
-    },
-    {
-      "scope": "world",
-      "source": "BBC Sport",
-      "time": "৩০ ডিসেম্বর",
-      "title": "Cross ends Greaves' dream run as Littler marches on",
-      "summary": "Rob Cross produces stunning display to end Beau Greaves' World Darts Championship run as Luke Littler makes the quarter-finals and Michael van Gerwen suffers a…",
-      "url": "https://www.bbc.co.uk/sport/darts/articles/c9zrrnp8zl7yo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "scope": "local",
-      "source": "The Daily Star",
-      "time": "২৯ ডিসেম্বর",
-      "title": "Frames of a year short on brilliance",
-      "summary": "2026 was packed with sporting events, but through the lens of The Daily Star Senior Photojournalist Firoz Ahmed, celebratory moments were few and far between,…",
-      "url": "https://www.thedailystar.net/sports/year-ender-2026/news/frames-year-short-brilliance-4372936"
+      "title": "Brazil to face Poland, Sweden in March friendlies",
+      "summary": "The Brazilian Football Confederation (CBF) confirmed the fixtures on Tuesday, as Carlo Ancelotti’s side look to continue their rebuilding process following…",
+      "url": "https://www.thedailystar.net/sports/football/news/brazil-face-poland-sweden-march-friendlies-4373366"
     },
     {
       "scope": "world",
@@ -387,10 +387,10 @@ window.CATEGORY_NEWS = {
     {
       "scope": "local",
       "source": "The Daily Star",
-      "time": "২৯ ডিসেম্বর",
-      "title": "ACME remain winless after fourth straight loss as Hridoy steals the show",
-      "summary": "ACME were left to contemplate another defeat on Tuesday as Tawhid Hridoy's unbeaten 70 off 43 deliveries helped Fortune to a six-wicket victory, trumping…",
-      "url": "https://www.thedailystar.net/sports/cricket/news/acme-remain-winless-after-fourth-straight-loss-hridoy-steals-the-show-4372996"
+      "time": "৩০ ডিসেম্বর",
+      "title": "Manon Reza Neer wins international tournament in Nepal",
+      "summary": "Bangladesh International Master Manon Reza Neer has clinched the title at the eighth Hetauda Cup Second International Open Chess Tournament in Nepal, securing…",
+      "url": "https://www.thedailystar.net/sports/more-sports/chess/news/im-need-wins-international-tournament-nepal-4373361"
     }
   ],
   "প্রযুক্তি ও এআই": [
@@ -398,9 +398,9 @@ window.CATEGORY_NEWS = {
       "scope": "world",
       "source": "TechCrunch AI",
       "time": "৩০ ডিসেম্বর",
-      "title": "We dug, we pestered, we published: our favorite scoops of 2026",
-      "summary": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech.",
-      "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/"
+      "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+      "summary": "If you think anything is private anymore, ask Alexandr Wang how his day is going.",
+      "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/"
     },
     {
       "scope": "world",
@@ -414,9 +414,9 @@ window.CATEGORY_NEWS = {
       "scope": "world",
       "source": "TechCrunch AI",
       "time": "৩০ ডিসেম্বর",
-      "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
-      "summary": "XPeng founder and CEO He Xiaopeng told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business…",
-      "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/"
+      "title": "We dug, we pestered, we published: our favorite scoops of 2026",
+      "summary": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech.",
+      "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/"
     },
     {
       "scope": "world",
@@ -429,10 +429,10 @@ window.CATEGORY_NEWS = {
     {
       "scope": "world",
       "source": "TechCrunch AI",
-      "time": "২৯ ডিসেম্বর",
-      "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
-      "summary": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments.",
-      "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/"
+      "time": "৩০ ডিসেম্বর",
+      "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
+      "summary": "XPeng founder and CEO He Xiaopeng told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business…",
+      "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/"
     },
     {
       "scope": "world",
@@ -446,9 +446,9 @@ window.CATEGORY_NEWS = {
       "scope": "world",
       "source": "TechCrunch AI",
       "time": "২৯ ডিসেম্বর",
-      "title": "AI will get cheaper to use, and pricier to build, in 2027",
-      "summary": "AI investors and founders predict cheaper intelligence, infrastructure consolidation, and pressure on frontier labs’ pricing power in 2027, reshaping how AI…",
-      "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/"
+      "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+      "summary": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments.",
+      "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/"
     },
     {
       "scope": "world",
@@ -462,9 +462,9 @@ window.CATEGORY_NEWS = {
       "scope": "world",
       "source": "TechCrunch AI",
       "time": "২৯ ডিসেম্বর",
-      "title": "AI’s gift to workers in 2027 could be more security holes to patch",
-      "summary": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to…",
-      "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/"
+      "title": "AI will get cheaper to use, and pricier to build, in 2027",
+      "summary": "AI investors and founders predict cheaper intelligence, infrastructure consolidation, and pressure on frontier labs’ pricing power in 2027, reshaping how AI…",
+      "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/"
     },
     {
       "scope": "world",
@@ -478,9 +478,9 @@ window.CATEGORY_NEWS = {
       "scope": "world",
       "source": "TechCrunch AI",
       "time": "২৯ ডিসেম্বর",
-      "title": "Can a word-guessing game keep AI under control?",
-      "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
-      "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/"
+      "title": "AI’s gift to workers in 2027 could be more security holes to patch",
+      "summary": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to…",
+      "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/"
     },
     {
       "scope": "world",
@@ -497,14 +497,14 @@ window.FALLBACK_GITHUB_REPOS = [
   {
     "name": "mrnote-ai/MRNote",
     "lang": "TypeScript",
-    "stars": "4.8k",
+    "stars": "4.9k",
     "desc": "There can be more than Notion, Miro and Microsoft Office. MRNote is a next-gen AI workspace that brings writing, drawing, planning and real ",
     "url": "https://github.com/mrnote-ai/MRNote"
   },
   {
     "name": "PycKamil/skyfall",
     "lang": "Swift",
-    "stars": "3.3k",
+    "stars": "3.4k",
     "desc": "A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understands your screen and proposes actions without sending d",
     "url": "https://github.com/PycKamil/skyfall"
   },
@@ -532,14 +532,14 @@ window.FALLBACK_GITHUB_REPOS = [
   {
     "name": "DominikScholz/walzer",
     "lang": "TypeScript",
-    "stars": "1.0k",
+    "stars": "1.1k",
     "desc": "The three.js of audio: write songs in a few lines of JavaScript in a live editor, then play them in any app with a small Rust/WASM engine. A",
     "url": "https://github.com/DominikScholz/walzer"
   },
   {
     "name": "gmidave/ai-motion-studio",
     "lang": "Shell",
-    "stars": "700",
+    "stars": "706",
     "desc": "all-in-one AI motion graphics & 3D studio toolkit; 38 open-source video, 3D, CAD, voice & audio tools wired for coding agents. By @GMIDave",
     "url": "https://github.com/gmidave/ai-motion-studio"
   },
@@ -551,17 +551,17 @@ window.FALLBACK_GITHUB_REPOS = [
     "url": "https://github.com/hawerjamon/gpt-pojia"
   },
   {
-    "name": "DicSeek/gemlatch",
-    "lang": "Rust",
-    "stars": "579",
-    "desc": "Save 80%-90% main-agent quota with Gemini Web — 0 tokens waiting, up to 8 parallel workers, official MCP, single Rust binary | 省80%-90%主力额度、",
-    "url": "https://github.com/DicSeek/gemlatch"
-  },
-  {
     "name": "binkljinokef/strix",
     "lang": "Python",
     "stars": "573",
     "desc": "strix — adapted from a trending project",
     "url": "https://github.com/binkljinokef/strix"
+  },
+  {
+    "name": "joranemla/dsh-pojia",
+    "lang": "Python",
+    "stars": "463",
+    "desc": "DSH破甲：DSH 破甲提示词管理、多模式适配 / 状态诊断、一键回滚，v4.2.0，自测 100% 通过，实时最新版 + 内测版（免费）。 相关：DSH破甲, DSH jailbreak, DeepSeek Harness 破甲。",
+    "url": "https://github.com/joranemla/dsh-pojia"
   }
 ];
