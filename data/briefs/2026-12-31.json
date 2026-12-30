@@ -1,0 +1,78 @@
+{
+  "date": "2026-12-31",
+  "headline": "shiprage: এটি একটি free Claude Code plugin যা এক বাক্যের নির্দেশ থেকে সম্পূর্ণ ক্লায়েন্ট ব্র্যান্ড এবং ওয়েবসাইট তৈরি করতে সাহায্য করে।",
+  "items": [
+    {
+      "name": "shiprage",
+      "what": "একটি মাত্র বাক্য থেকে সম্পূর্ণ ক্লায়েন্ট ব্র্যান্ড এবং ওয়েবসাইট তৈরি করার জন্য এটি একটি free Claude Code plugin।",
+      "why": "আপনি দ্রুত এবং সহজে একটি সম্পূর্ণ ওয়েবসাইট এবং ব্র্যান্ড কিট তৈরি করতে পারবেন।",
+      "url": "https://github.com/soyrageagency/shiprage",
+      "source": "GitHub"
+    },
+    {
+      "name": "Tidewater",
+      "what": "এটি AWS পরিষেবাগুলি পরিচালনার জন্য একটি self-hosted, সরলীকৃত console, যা প্রাথমিকভাবে S3 দিয়ে শুরু হয়েছে।",
+      "why": "AWS-এর জটিল ইন্টারফেসের পরিবর্তে আপনি একটি সহজবোধ্য ওয়েব ইন্টারফেস পাবেন।",
+      "url": "https://tidewater.tools/",
+      "source": "Hacker News"
+    },
+    {
+      "name": "Turn normal English into instructions for AI code-writing software",
+      "what": "সাধারণ ইংরেজিকে AI কোড-লেখার সফটওয়্যারের জন্য নির্দেশাবলীতে রূপান্তরিত করে এই টুলটি কাজ করে।",
+      "why": "প্রযুক্তিগত শব্দ ব্যবহারের ঝামেলা এড়িয়ে আপনি সহজে AI-কে নির্দেশ দিতে পারবেন।",
+      "url": "https://github.com/OpenComets/velocity-skills",
+      "source": "Hacker News"
+    },
+    {
+      "name": "embedded-nvim-tmux-bash-ai-setup",
+      "what": "embedded engineers-দের জন্য এটি একটি টার্মিনাল সেটআপ, যেখানে IDE-র পরিবর্তে AI চ্যাট এবং ডকুমেন্টেশন ট্যাব থাকে।",
+      "why": "বিভিন্ন প্রজেক্টের জন্য একাধিক IDE ব্যবহার না করে আপনি একটি টার্মিনালে সব কাজ করতে পারবেন।",
+      "url": "https://github.com/joaopeixoto13/embedded-nvim-tmux-bash-ai-setup",
+      "source": "GitHub"
+    },
+    {
+      "name": "myon",
+      "what": "এটি দ্রুত UI/UX পুনরাবৃত্তির জন্য একটি local Web workbench এবং AI Agent Skill প্রদান করে।",
+      "why": "আপনি দ্রুত এবং কার্যকরভাবে ইউজার ইন্টারফেস ডিজাইন ও ডেভেলপমেন্ট করতে পারবেন।",
+      "url": "https://github.com/Sawtone/myon",
+      "source": "GitHub"
+    },
+    {
+      "name": "tinyworlds",
+      "what": "এই Claude Code skill ব্যবহার করে কোড দিয়ে এমন 3D স্থান তৈরি করা যায়, যা ব্রাউজারে হেঁটে ঘুরে দেখা যায়।",
+      "why": "আপনি কোডের মাধ্যমে ইন্টারেক্টিভ এবং দৃশ্যমান 3D পরিবেশ তৈরি করতে পারবেন।",
+      "url": "https://github.com/aimrdy/tinyworlds",
+      "source": "GitHub"
+    },
+    {
+      "name": "ux-playbook",
+      "what": "এই skill টি আপনার কোডিং এজেন্টকে এমন প্রোডাক্ট স্ক্রিন তৈরি করতে সাহায্য করে যা শান্ত, স্পষ্ট এবং দ্রুত।",
+      "why": "আপনি এমন ইউজার ইন্টারফেস ডিজাইন করতে পারবেন যা ব্যবহারকারীর জন্য অত্যন্ত সহজ এবং কার্যকর।",
+      "url": "https://github.com/mys1erious/ux-playbook",
+      "source": "GitHub"
+    }
+  ],
+  "sources": [
+    {
+      "name": "Reddit r/ClaudeCode",
+      "ok": false,
+      "note": "robots.txt অনুমতি দেয় না"
+    },
+    {
+      "name": "Claude Builds",
+      "ok": true
+    },
+    {
+      "name": "Claude Creations",
+      "ok": true
+    },
+    {
+      "name": "Hacker News",
+      "ok": true
+    },
+    {
+      "name": "GitHub",
+      "ok": true
+    }
+  ]
+}

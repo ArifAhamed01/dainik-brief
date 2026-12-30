@@ -1,54 +1,54 @@
 {
-  "date": "2026-12-30",
-  "headline": "AntiTox Code VS Code extension আপনার কোডিং পরিবেশে সরাসরি AI এজেন্টদের সুবিধা এনে দেয়, যা আপনার ডেভেলপমেন্ট ফ্লোকে এক নতুন স্তরে নিয়ে যায়।",
+  "date": "2026-12-31",
+  "headline": "shiprage: এটি একটি free Claude Code plugin যা এক বাক্যের নির্দেশ থেকে সম্পূর্ণ ক্লায়েন্ট ব্র্যান্ড এবং ওয়েবসাইট তৈরি করতে সাহায্য করে।",
   "items": [
     {
-      "name": "AntiTox Code VS Code extension is live",
-      "what": "VS Code এক্সটেনশন হিসেবে AntiTox Code, Claude Code এবং Codex-কে আপনার এডিটরে এনে দেয়। এটি রিয়েল Linux টার্মিনাল সহ কাজ করে এবং বিভিন্ন প্ল্যাটফর্মে উপলব্ধ।",
-      "why": "আপনি আপনার কোডিং প্রক্রিয়ার মধ্যেই সরাসরি AI এজেন্টদের সুবিধা নিতে পারবেন।",
-      "url": "https://github.com/Spidertox-Labs/Antitox-vscode-extension",
-      "source": "Hacker News"
-    },
-    {
-      "name": "Self-hosted archive for all your AI chats",
-      "what": "সমস্ত AI চ্যাটগুলোর জন্য একটি সেলফ-হোস্টেড আর্কাইভ তৈরি করা হয়েছে, যা দ্রুত অনুসন্ধানযোগ্য। এটি Anthropic (Claude Code সহ) এবং OpenAI (+Codex)-এর মতো বিভিন্ন প্ল্যাটফর্মের ডেটা সমর্থন করে।",
-      "why": "আপনি আপনার কথোপকথনগুলোর ডেটা পোর্টাবিলিটি নিশ্চিত করতে এবং সেগুলো সহজে খুঁজে বের করতে পারবেন।",
-      "url": "https://github.com/ameesme/fiche",
-      "source": "Hacker News"
-    },
-    {
-      "name": "Substate",
-      "what": "Substate হলো একটি CLI টুল যা এজেন্টদের রিয়েল-টাইম রিঅ্যাকটিভ স্টেট দিয়ে দ্রুত কাজ করতে সাহায্য করে। এটি ওভারল্যাপিং এডিট হলে এজেন্টদের তাৎক্ষণিক অবহিত করে।",
-      "why": "আপনি একাধিক সমান্তরাল এজেন্ট ব্যবহার করার সময় তাদের মধ্যে সমন্বয় সাধন করতে পারবেন।",
-      "url": "https://substate.dev/",
-      "source": "Hacker News"
-    },
-    {
-      "name": "Thencee Handoffs",
-      "what": "Thencee Handoffs এজেন্ট সেশনগুলো সহকর্মী বা অন্যান্য এজেন্টের সাথে শেয়ার করার সুযোগ দেয়। এটি ডিজাইনের সূক্ষ্মতাগুলো বজায় রেখে কাজ করতে সাহায্য করে।",
-      "why": "আপনি আপনার ডিজাইন ও ফিচার লেভেলের সিদ্ধান্তগুলো ডেভেলপার টিমের সাথে সঠিকভাবে শেয়ার করতে পারবেন।",
-      "url": "https://github.com/quaylabshq/thencee",
-      "source": "Hacker News"
-    },
-    {
-      "name": "Homemade",
-      "what": "Homemade একটি সাশ্রয়ী ক্লাউড কম্পিউটিং প্ল্যাটফর্ম, যা AI এজেন্টদের জন্য স্যান্ডবক্স তৈরি করতে দেয়। এটি প্রতিটি git branch-কে ক্লাউডে নিজস্ব VM দিতে পারে।",
-      "why": "আপনি প্রতিটি কোড ব্রাঞ্চের জন্য আলাদা ভার্চুয়াল মেশিন তৈরি করে প্রিভিউ URL পেতে পারবেন।",
-      "url": "https://www.homemade.dev/",
-      "source": "Hacker News"
-    },
-    {
-      "name": "fabrika",
-      "what": "Fabrika একটি ডার্ক ফ্যাক্টরি যা কোডিং এজেন্টদের জন্য একটি ট্রাস্ট সিস্টেম হিসেবে কাজ করে। এজেন্টরা কোড লিখে তার কার্যকারিতা প্রমাণ করতে পারে।",
-      "why": "আপনি নিশ্চিত হতে পারবেন যে এজেন্টরা যে কোড তৈরি করছে, তা সঠিকভাবে কাজ করছে।",
-      "url": "https://github.com/smixs/fabrika",
+      "name": "shiprage",
+      "what": "একটি মাত্র বাক্য থেকে সম্পূর্ণ ক্লায়েন্ট ব্র্যান্ড এবং ওয়েবসাইট তৈরি করার জন্য এটি একটি free Claude Code plugin।",
+      "why": "আপনি দ্রুত এবং সহজে একটি সম্পূর্ণ ওয়েবসাইট এবং ব্র্যান্ড কিট তৈরি করতে পারবেন।",
+      "url": "https://github.com/soyrageagency/shiprage",
       "source": "GitHub"
     },
     {
-      "name": "ai-product-engineering-skills",
-      "what": "এটি Claude Code ব্যবহার করে প্রথম ক্লায়েন্ট কল থেকে প্রোডাকশন পর্যন্ত AI পণ্য তৈরির জন্য প্রয়োজনীয় দক্ষতা সরবরাহ করে। এতে ডিসকভারি, ইভালুয়েশন এবং ডেটা পাইপলাইন অন্তর্ভুক্ত।",
-      "why": "আপনি AI পণ্য তৈরির সম্পূর্ণ প্রক্রিয়াটি স্বয়ংক্রিয়ভাবে পরিচালনা করতে পারবেন।",
-      "url": "https://github.com/cessbub/ai-product-engineering-skills",
+      "name": "Tidewater",
+      "what": "এটি AWS পরিষেবাগুলি পরিচালনার জন্য একটি self-hosted, সরলীকৃত console, যা প্রাথমিকভাবে S3 দিয়ে শুরু হয়েছে।",
+      "why": "AWS-এর জটিল ইন্টারফেসের পরিবর্তে আপনি একটি সহজবোধ্য ওয়েব ইন্টারফেস পাবেন।",
+      "url": "https://tidewater.tools/",
+      "source": "Hacker News"
+    },
+    {
+      "name": "Turn normal English into instructions for AI code-writing software",
+      "what": "সাধারণ ইংরেজিকে AI কোড-লেখার সফটওয়্যারের জন্য নির্দেশাবলীতে রূপান্তরিত করে এই টুলটি কাজ করে।",
+      "why": "প্রযুক্তিগত শব্দ ব্যবহারের ঝামেলা এড়িয়ে আপনি সহজে AI-কে নির্দেশ দিতে পারবেন।",
+      "url": "https://github.com/OpenComets/velocity-skills",
+      "source": "Hacker News"
+    },
+    {
+      "name": "embedded-nvim-tmux-bash-ai-setup",
+      "what": "embedded engineers-দের জন্য এটি একটি টার্মিনাল সেটআপ, যেখানে IDE-র পরিবর্তে AI চ্যাট এবং ডকুমেন্টেশন ট্যাব থাকে।",
+      "why": "বিভিন্ন প্রজেক্টের জন্য একাধিক IDE ব্যবহার না করে আপনি একটি টার্মিনালে সব কাজ করতে পারবেন।",
+      "url": "https://github.com/joaopeixoto13/embedded-nvim-tmux-bash-ai-setup",
+      "source": "GitHub"
+    },
+    {
+      "name": "myon",
+      "what": "এটি দ্রুত UI/UX পুনরাবৃত্তির জন্য একটি local Web workbench এবং AI Agent Skill প্রদান করে।",
+      "why": "আপনি দ্রুত এবং কার্যকরভাবে ইউজার ইন্টারফেস ডিজাইন ও ডেভেলপমেন্ট করতে পারবেন।",
+      "url": "https://github.com/Sawtone/myon",
+      "source": "GitHub"
+    },
+    {
+      "name": "tinyworlds",
+      "what": "এই Claude Code skill ব্যবহার করে কোড দিয়ে এমন 3D স্থান তৈরি করা যায়, যা ব্রাউজারে হেঁটে ঘুরে দেখা যায়।",
+      "why": "আপনি কোডের মাধ্যমে ইন্টারেক্টিভ এবং দৃশ্যমান 3D পরিবেশ তৈরি করতে পারবেন।",
+      "url": "https://github.com/aimrdy/tinyworlds",
+      "source": "GitHub"
+    },
+    {
+      "name": "ux-playbook",
+      "what": "এই skill টি আপনার কোডিং এজেন্টকে এমন প্রোডাক্ট স্ক্রিন তৈরি করতে সাহায্য করে যা শান্ত, স্পষ্ট এবং দ্রুত।",
+      "why": "আপনি এমন ইউজার ইন্টারফেস ডিজাইন করতে পারবেন যা ব্যবহারকারীর জন্য অত্যন্ত সহজ এবং কার্যকর।",
+      "url": "https://github.com/mys1erious/ux-playbook",
       "source": "GitHub"
     }
   ],
