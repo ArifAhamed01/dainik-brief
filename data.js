@@ -1,7 +1,31 @@
-// Auto-updated by GitHub Actions on 2026-12-31 06:59 UTC
+// Auto-updated by GitHub Actions on 2026-12-31 17:25 UTC
 
 window.CATEGORY_NEWS = {
   "বাংলাদেশ": [
+    {
+      "scope": "local",
+      "source": "BBC বাংলা",
+      "time": "",
+      "title": "আতশবাজি, ঘণ্টা, ড্রোন শো: বর্ণিল আয়োজনে নতুন বছরকে বরণ করছে বিশ্ব",
+      "summary": "বিশ্বের বিভিন্ন অঞ্চল ইংরেজি নতুন বছর ২০২৭ সালকে স্বাগত জানাচ্ছে নানা আয়োজনে। অন্যান্য অঞ্চলের তুলনায় বেশ কয়েক ঘণ্টা আগে নতুন বছরকে স্বাগত জানিয়েছেন প্রশান্ত…",
+      "url": "https://www.bbc.co.uk/bengali/live/cm622xl2j9l4t?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "scope": "local",
+      "source": "প্রথম আলো",
+      "time": "৩১ ডিসেম্বর",
+      "title": "প্রপদের কার্যালয় দখল ঘিরে মারামারি: ঢাবিতে ছাত্রশক্তি ও বাম ছাত্রসংগঠনগুলোর পাল্টাপাল্টি বিক্ষোভ মিছিল",
+      "summary": "ঢাকা বিশ্ববিদ্যালয় (ঢাবি) ক্যাম্পাসে প্রায় তিন দশক ধরে ক্রিয়াশীল সহযোগিতা ও প্রকাশনাধর্মী সংগঠন প্রগতির পরিব্রাজক দলের (প্রপদ) কার্যালয় দখল ঘিরে দুই দফায়…",
+      "url": "https://www.prothomalo.com/bangladesh/capital/j6bevpete7"
+    },
+    {
+      "scope": "local",
+      "source": "ঢাকা পোস্ট",
+      "time": "৩১ ডিসেম্বর",
+      "title": "সিলেটের তামাবিল সীমান্তে অনুপ্রবেশ, বিজিবির হাতে বিএসএফ সদস্য আটক",
+      "summary": "",
+      "url": "https://www.dhakapost.com/country/509553"
+    },
     {
       "scope": "local",
       "source": "BBC বাংলা",
@@ -14,89 +38,65 @@ window.CATEGORY_NEWS = {
       "scope": "local",
       "source": "প্রথম আলো",
       "time": "৩১ ডিসেম্বর",
-      "title": "মনোবলে ধাক্কা, অনিশ্চয়তায় কার্যক্রম নিষিদ্ধ আ.লীগের নেতা–কর্মীরা",
-      "summary": "শেখ হাসিনা ফিরবেন, এমন আশ্বাসে মাঠে নেমেছিলেন অনেকে। এখন গ্রেপ্তারের আশঙ্কায় আবার আত্মগোপনে। ভবিষ্যতে কর্মীদের মাঠে নামানো নিয়েও সংশয়। বিস্তারিত অডিও…",
-      "url": "https://www.prothomalo.com/video/bangladesh/72deryyfey"
+      "title": "২৮ ডিসেম্বর শুধু শেখ হাসিনাকে পুশ ইন নয়, এটা ছিল বাংলাদেশ দখলের পরিকল্পনা",
+      "summary": "কুমিল্লার দেবীদ্বার উপজেলা পরিষদ চত্বরের কেন্দ্রীয় শহীদ মিনারে এক সমাবেশে প্রধান অতিথির বক্তব্যে নাহিদ ইসলাম এ কথা বলেন।",
+      "url": "https://www.prothomalo.com/bangladesh/district/l21o1q91s3"
     },
     {
       "scope": "local",
       "source": "ঢাকা পোস্ট",
       "time": "৩১ ডিসেম্বর",
-      "title": "ইটভাটার পাশ থেকে অটোচালকের মরদেহ উদ্ধার",
+      "title": "যশোর ও নড়াইলের ডিসিকে সরিয়ে দিলো সরকার",
       "summary": "",
-      "url": "https://www.dhakapost.com/country/509376"
+      "url": "https://www.dhakapost.com/national/509552"
     },
     {
       "scope": "local",
       "source": "BBC বাংলা",
       "time": "৩১ ডিসেম্বর",
-      "title": "ইউক্রেন-রাশিয়ার মধ্যে দ্বিতীয় দফায় ৪৮ ঘণ্টার যুদ্ধবিরতি কার্যকর",
-      "summary": "রাশিয়া এবং ইউক্রেনের মধ্যে দ্বিতীয় দফায় যুদ্ধবিরতি কার্যকর হয়েছে এবং এটি পহেলা জানুয়ারি সন্ধ্যা পর্যন্ত চলবে। যদিও এই যুদ্ধবিরতিগুলো কতটা সুফল দিতে পারবে,…",
-      "url": "https://www.bbc.com/bengali/articles/cmg441rl10zzo?at_medium=RSS&at_campaign=rss"
+      "title": "সেনা মোতায়েন, অভিযান: গোপালগঞ্জসহ দক্ষিণাঞ্চলের পরিস্থিতি এখন কেমন?",
+      "summary": "বাংলাদেশের ক্ষমতাচ্যুত সাবেক প্রধানমন্ত্রী শেখ হাসিনার দেশে ফেরার চেষ্টা ঘিরে কয়েক দিনের সংঘাতের পর বাংলাদেশের দক্ষিণ ও দক্ষিণাঞ্চলের জেলাগুলোতে এখন কী অবস্থা,…",
+      "url": "https://www.bbc.com/bengali/articles/cqkggxzlnr86o?at_medium=RSS&at_campaign=rss"
     },
     {
       "scope": "local",
       "source": "প্রথম আলো",
       "time": "৩১ ডিসেম্বর",
-      "title": "‘ভেঙে পড়েছি, সব ছেড়ে দিতে চেয়েছি!’ কান্নার ভিডিও দিয়ে ফারিণ",
-      "summary": "একটি ভিডিওতে কাঁদছেন তাসনিয়া ফারিণ! কোনো ছবিতে ঘরের আসবাব, কোনো ছবিতে খাবার। বছর শেষে সামাজিক যোগাযোগমাধ্যমে প্রকাশ করা এসব ছবি ও ভিডিও যেন অভিনেত্রীর নতুন করে…",
-      "url": "https://www.prothomalo.com/entertainment/ott/vqcplpg4nc"
+      "title": "কে এই সিলভিয়া তুয়া, যাঁর যোগ দেওয়ার পর জয়ের দেখা পাচ্ছে ইউনাইটেড",
+      "summary": "বড়দিনে প্রিমিয়ার লিগের পয়েন্ট তালিকায় ম্যানচেস্টার ইউনাইটেডের অবস্থান ছিল ২০ নম্বরে। ১৯৯২ সালে প্রিমিয়ার লিগ শুরুর পর বড়দিনে তলানিতে থাকা কোনো দলই শেষ পর্যন্ত…",
+      "url": "https://www.prothomalo.com/sports/football/u6yigq7052"
     },
     {
       "scope": "local",
       "source": "ঢাকা পোস্ট",
       "time": "৩১ ডিসেম্বর",
-      "title": "অভিজ্ঞতা ছাড়াও সিটি ব্যাংকে চাকরি পেতে দ্রুত আবেদন করুন",
+      "title": "বগুড়ায় গান পাউডার ও বিস্ফোরক তৈরির উপাদানসহ গ্রেপ্তার ৪",
       "summary": "",
-      "url": "https://www.dhakapost.com/jobs-career/509375"
+      "url": "https://www.dhakapost.com/country/509551"
     },
     {
       "scope": "local",
       "source": "BBC বাংলা",
       "time": "৩১ ডিসেম্বর",
-      "title": "পত্রিকা: 'সহিংসতায় যুক্তদের শিগগির গ্রেপ্তার, সীমান্তেও নজরদারি'",
-      "summary": "আজ বৃহস্পতিবার, ৩১শে ডিসেম্বর ঢাকা থেকে প্রকাশিত পত্রিকাগুলোয় সাম্প্রতিক সময়ের বিক্ষোভ-সহিংসতায় জড়িতদের গ্রেফতারের যৌথ অভিযানের খবর প্রাধান্য পেয়েছে। এছাড়া…",
-      "url": "https://www.bbc.com/bengali/articles/cw5yyggj30dvo?at_medium=RSS&at_campaign=rss"
+      "title": "বছরের আলোচিত ১০টি আন্তর্জাতিক খবর",
+      "summary": "আন্তর্জাতিক দিক থেকে ২০২৬ সাল ছিল অনেক ঘটনাবহুল। বছরটি ছিল বিশ্বের অনেক হিসেব নিকেশ পাল্টে দেওয়ার মতো। তেমন ১০টি আলোচিত ঘটনা কী ছিল?",
+      "url": "https://www.bbc.com/bengali/articles/cqvggxzrjg7lo?at_medium=RSS&at_campaign=rss"
     },
     {
       "scope": "local",
       "source": "প্রথম আলো",
       "time": "৩১ ডিসেম্বর",
-      "title": "পেট্রাপোল থেকে হাসিনার ফিরে যাওয়া, বিপাকে আ.লীগের নেতা-কর্মীরা",
-      "summary": "ক্ষমতাচ্যুত সাবেক প্রধানমন্ত্রী শেখ হাসিনার দেশে ফেরার ঘোষণায় দেড় মাস ধরে মাঠে সক্রিয় ছিলেন আওয়ামী লীগের নেতা-কর্মীরা। পেট্রাপোল থেকে তাঁর ফিরে যাওয়ার পর…",
-      "url": "https://www.prothomalo.com/video/bangladesh/9onlj86w2d"
+      "title": "সিলেট সীমান্তে বিএসএফ সদস্যের অনুপ্রবেশ, আটক করল বিজিবি",
+      "summary": "সিলেটের গোয়াইনঘাট উপজেলার তামাবিল সীমান্তবর্তী এলাকা থেকে অস্ত্রসহ ভারতীয় সীমান্তরক্ষী বাহিনীর (বিএসএফ) এক সদস্যকে আটক করেছে বর্ডার গার্ড বাংলাদেশ (বিজিবি)।",
+      "url": "https://www.prothomalo.com/bangladesh/district/8acp3bpxo1"
     },
     {
       "scope": "local",
       "source": "ঢাকা পোস্ট",
       "time": "৩১ ডিসেম্বর",
-      "title": "তিন মহাতারকার অবসর ও সিংহাসনে নতুন রাজার অভিষেকের বছর",
+      "title": "মালদ্বীপে তিন প্রবাসী বাংলাদেশির মৃত্যু, মরদেহ দেশে পাঠাল হাইকমিশন",
       "summary": "",
-      "url": "https://www.dhakapost.com/sports/509374"
-    },
-    {
-      "scope": "local",
-      "source": "BBC বাংলা",
-      "time": "৩০ ডিসেম্বর",
-      "title": "সেনা-পুলিশের যৌথ অভিযানের 'টার্গেট' কারা, চলবে কতদিন?",
-      "summary": "বাংলাদেশে অবৈধ অস্ত্র উদ্ধারসহ সব ধরনের অপরাধ দমনে দেশজুড়ে যৌথ অভিযান শুরু করেছে বিএনপি সরকার। সেনাবাহিনী, বর্ডার গার্ড বাংলাদেশ (বিজিবি), পুলিশ, স্পেশাল…",
-      "url": "https://www.bbc.com/bengali/articles/crgjj5j331lwo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "scope": "local",
-      "source": "প্রথম আলো",
-      "time": "৩১ ডিসেম্বর",
-      "title": "লম্বা চ্যাটে এআই কেন আগের কথা ভুলে যায়",
-      "summary": "রাত ৯টা। দীর্ঘ এক ঘণ্টার কথোপকথনে এআইকে নিজের ব্যবসার সব নিয়ম বুঝিয়েছিলেন শফিক (ছদ্মনাম)। অথচ চ্যাটের শেষ দিকে এসে এআই শুরুর শর্তটাই বেমালুম ভুলে গেল! এর…",
-      "url": "https://www.prothomalo.com/technology/t64ty43zvf"
-    },
-    {
-      "scope": "local",
-      "source": "ঢাকা পোস্ট",
-      "time": "৩১ ডিসেম্বর",
-      "title": "‘আকাশে টাকা পোড়াচ্ছেন, অথচ নিচে ক্ষুধার্ত-শীতার্ত কত মানুষ’",
-      "summary": "",
-      "url": "https://www.dhakapost.com/social-media/509373"
+      "url": "https://www.dhakapost.com/probash/509550"
     }
   ],
   "আন্তর্জাতিক": [
@@ -104,6 +104,70 @@ window.CATEGORY_NEWS = {
       "scope": "world",
       "source": "BBC World",
       "time": "৩১ ডিসেম্বর",
+      "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
+      "summary": "Search and rescue operations are continuing after a massive avalanche struck a remote Kashmir valley.",
+      "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "scope": "world",
+      "source": "Al Jazeera",
+      "time": "৩১ ডিসেম্বর",
+      "title": "2026 in review: Wars, elections and the year’s biggest stories",
+      "summary": "From the US raid in Venezuela to its strike on Cuba, the war involving Iran, ongoing genocide in Gaza and the Ukraine.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/2026-year-in-review-biggest-world-news-stories?traffic_source=rss"
+    },
+    {
+      "scope": "world",
+      "source": "BBC World",
+      "time": "৩১ ডিসেম্বর",
+      "title": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
+      "summary": "Oil prices jump more than 6% on the reports that the US president discussed resuming major combat operations at a meeting on Wednesday.",
+      "url": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "scope": "world",
+      "source": "Al Jazeera",
+      "time": "৩১ ডিসেম্বর",
+      "title": "What’s next for the global economy in 2027?",
+      "summary": "A historic oil shock and an AI boom shaped 2026, while rising living costs and mounting debt cloud the outlook for 2027.",
+      "url": "https://www.aljazeera.com/video/counting-the-cost/2026/12/31/whats-next-for-the-global-economy-in-2027?traffic_source=rss"
+    },
+    {
+      "scope": "world",
+      "source": "BBC World",
+      "time": "৩১ ডিসেম্বর",
+      "title": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire under way",
+      "summary": "A teenager was killed by a Russian drone in the Ukrainian city of Kharkiv on the first day of the 48-hour truce, the mayor said.",
+      "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "scope": "world",
+      "source": "Al Jazeera",
+      "time": "৩১ ডিসেম্বর",
+      "title": "Ex-Panama president Martinelli sentenced to 10 years for money laundering",
+      "summary": "Former leader sentenced for taking bribes from Brazilian construction giant Odebrecht during tenure from 2009 to 2014.",
+      "url": "https://www.aljazeera.com/news/2026/12/31/ex-panama-president-martinelli-sentenced-to-10-years-for-money-laundering?traffic_source=rss"
+    },
+    {
+      "scope": "world",
+      "source": "BBC World",
+      "time": "৩১ ডিসেম্বর",
+      "title": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
+      "summary": "Following the US airstrikes on Cuba, people on the island worry about what may lie in store.",
+      "url": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "scope": "world",
+      "source": "Al Jazeera",
+      "time": "৩১ ডিসেম্বর",
+      "title": "Across the border in Costa Rica, exiled dissidents fear Nicaragua’s reach",
+      "summary": "Experts say critics of Nicaragua's repressive government have come under attack while seeking safety abroad.",
+      "url": "https://www.aljazeera.com/features/longform/2026/12/31/across-the-border-in-costa-rica-exiled-dissidents-fear-nicaraguas-reach?traffic_source=rss"
+    },
+    {
+      "scope": "world",
+      "source": "BBC World",
+      "time": "৩১ ডিসেম্বর",
       "title": "Trump signs legislation to ban Chinese cars from US market",
       "summary": "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs.",
       "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss"
@@ -112,89 +176,25 @@ window.CATEGORY_NEWS = {
       "scope": "world",
       "source": "Al Jazeera",
       "time": "৩১ ডিসেম্বর",
-      "title": "Israel killed one Palestinian every six hours in 2026, B’Tselem says",
-      "summary": "Israeli rights group documents 1,535 Palestinian deaths as demolitions in the occupied West Bank hit a 20-year high.",
-      "url": "https://www.aljazeera.com/news/2026/12/31/israel-killed-one-palestinian-every-six-hours-in-2026-btselem-says?traffic_source=rss"
+      "title": "Al Jazeera staff honour colleague killed in Sudan drone strike",
+      "summary": "Al Jazeera staff have paid tribute to cameraman Eltayib Hassan, who was killed in a drone strike on a hotel in Gedaref,",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/31-12-clip-al-jazeera-cameraman-killed-sudan-drone-strike?traffic_source=rss"
     },
     {
       "scope": "world",
       "source": "BBC World",
       "time": "৩১ ডিসেম্বর",
-      "title": "New year ceasefire between Russia and Ukraine appears to hold",
-      "summary": "The truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.",
-      "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss"
+      "title": "UK woman trafficked to Epstein ranch, New Mexico investigation alleges",
+      "summary": "The commission is the first state-level legislative inquiry of its kind, and was scathing of past failures by law enforcement related to Epstein.",
+      "url": "https://www.bbc.co.uk/news/articles/c39ww88kpjpro?at_medium=RSS&at_campaign=rss"
     },
     {
       "scope": "world",
       "source": "Al Jazeera",
       "time": "৩১ ডিসেম্বর",
-      "title": "Why is Palestine uniting football’s fiercest rivals?",
-      "summary": "From Istanbul to Santiago, Palestine is uniting football’s fiercest rivals.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/why-is-palestine-uniting-footballs-fiercest-rivals?traffic_source=rss"
-    },
-    {
-      "scope": "world",
-      "source": "BBC World",
-      "time": "৩১ ডিসেম্বর",
-      "title": "Woolworths says cyber-attack cost the Australian supermarket giant $647m",
-      "summary": "The retailer shut down its website earlier this month after hackers gained access to its systems.",
-      "url": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "scope": "world",
-      "source": "Al Jazeera",
-      "time": "৩১ ডিসেম্বর",
-      "title": "I study war for a living. Here’s why I’m hopeful about 2027",
-      "summary": "The world is at war. But that’s not the whole story.",
-      "url": "https://www.aljazeera.com/opinions/2026/12/31/i-study-war-for-a-living-heres-why-im-hopeful-about-2027?traffic_source=rss"
-    },
-    {
-      "scope": "world",
-      "source": "BBC World",
-      "time": "৩১ ডিসেম্বর",
-      "title": "Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack",
-      "summary": "The two potential presidential contenders have to balance Trump’s legacy-defining ambitions with a frustrated Republican base.",
-      "url": "https://www.bbc.co.uk/news/articles/c9gkkg7pr32no?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "scope": "world",
-      "source": "Al Jazeera",
-      "time": "৩১ ডিসেম্বর",
-      "title": "Cuba is no Venezuela",
-      "summary": "The Trump administration will find it hard to repeat the Venezuelan scenario in Havana.",
-      "url": "https://www.aljazeera.com/opinions/2026/12/31/cuba-is-no-venezuela?traffic_source=rss"
-    },
-    {
-      "scope": "world",
-      "source": "BBC World",
-      "time": "৩১ ডিসেম্বর",
-      "title": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
-      "summary": "Al-Tayeb Hassan died in an attack on a hotel, Al Jazeera says, amid reports of multiple explosions across Gedaref city.",
-      "url": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "scope": "world",
-      "source": "Al Jazeera",
-      "time": "৩১ ডিসেম্বর",
-      "title": "Brazil’s president dismisses US claims about Cuba’s drone programme",
-      "summary": "Brazil’s president dismisses US claims about Cuba’s drone programme",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/brazils-president-dismisses-us-claims-about-cubas-drone-programme?traffic_source=rss"
-    },
-    {
-      "scope": "world",
-      "source": "BBC World",
-      "time": "৩০ ডিসেম্বর",
-      "title": "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
-      "summary": "Kering told media outlets the comments \"do not reflect the substance or spirit of the discussion\".",
-      "url": "https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "scope": "world",
-      "source": "Al Jazeera",
-      "time": "৩১ ডিসেম্বর",
-      "title": "Lando Norris, Olympic champions recognised in UK’s New Year Honours list",
-      "summary": "Norris, who won his first F1 title with McLaren in ‌2025, was ​awarded an MBE for services to motorsport and charity.",
-      "url": "https://www.aljazeera.com/sports/2026/12/31/lando-norris-mclaren-f1-uk-king-charles-new-year-honours-list?traffic_source=rss"
+      "title": "Russia, Ukraine accuse each other of truce breaches, swap 700 prisoners",
+      "summary": "Russia reports a reduction in fighting along the front line, but efforts to end the war remain stalled.",
+      "url": "https://www.aljazeera.com/news/2026/12/31/russia-ukraine-accuse-each-other-of-truce-breaches-swap-700-prisoners?traffic_source=rss"
     }
   ],
   "অর্থনীতি": [
@@ -202,6 +202,54 @@ window.CATEGORY_NEWS = {
       "scope": "world",
       "source": "BBC Business",
       "time": "৩১ ডিসেম্বর",
+      "title": "Why has the US banned Chinese cars?",
+      "summary": "Are Chinese cars more advanced than those made in the US or do state subsidies make them cheaper?",
+      "url": "https://www.bbc.co.uk/news/articles/c6kgxrvmg0m7o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "scope": "local",
+      "source": "The Daily Star",
+      "time": "৩১ ডিসেম্বর",
+      "title": "Banks get more time to tighten card-to-MFS security",
+      "summary": "Bangladesh Bank makes two-factor authentication mandatory for every transaction",
+      "url": "https://www.thedailystar.net/business/news/banks-get-more-time-tighten-card-mfs-security-4374606"
+    },
+    {
+      "scope": "world",
+      "source": "BBC Business",
+      "time": "৩১ ডিসেম্বর",
+      "title": "From Gucci to Lululemon: How a boss's blunder can hurt a business",
+      "summary": "Company leaders' ill-judged remarks can provoke a backlash which takes time to undo.",
+      "url": "https://www.bbc.co.uk/news/articles/cvj66889373do?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "scope": "local",
+      "source": "The Daily Star",
+      "time": "৩১ ডিসেম্বর",
+      "title": "Walton’s washing machine sales rise 46% in 2026",
+      "summary": "Walton’s washing machine sales rose 46 percent year-on-year in fiscal year 2025-26. The company now offers 38 models in Bangladesh, priced between Tk 12,500…",
+      "url": "https://www.thedailystar.net/business/organisation-news/press-releases/news/waltons-washing-machine-sales-rise-46-2026-4374571"
+    },
+    {
+      "scope": "world",
+      "source": "BBC Business",
+      "time": "৩১ ডিসেম্বর",
+      "title": "Household energy bills forecast to fall in spring - but by just 1%",
+      "summary": "Costs will remain high following a sharp rise in January, energy consultancy Cornwall Insight predicts.",
+      "url": "https://www.bbc.co.uk/news/articles/cr1eegddg6ewo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "scope": "local",
+      "source": "The Daily Star",
+      "time": "৩১ ডিসেম্বর",
+      "title": "Bangladesh's economic and business landscape: 10 developments to watch in 2027",
+      "summary": "Bangladesh's economy is going through a difficult period, from macroeconomic management to the banking sector, and from the investment climate to foreign…",
+      "url": "https://www.thedailystar.net/business/news/bangladeshs-economic-and-business-landscape-10-developments-watch-2027-4374576"
+    },
+    {
+      "scope": "world",
+      "source": "BBC Business",
+      "time": "৩১ ডিসেম্বর",
       "title": "Trump signs legislation to ban Chinese cars from US market",
       "summary": "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs.",
       "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss"
@@ -210,25 +258,25 @@ window.CATEGORY_NEWS = {
       "scope": "local",
       "source": "The Daily Star",
       "time": "৩১ ডিসেম্বর",
-      "title": "Defaulters file nearly 52,000 applications for one-time exit",
-      "summary": "Defaulting borrowers have filed nearly 52,000 applications to settle some Tk 51,450 crore in bad loans under the Bangladesh Bank’s special one-time exit policy…",
-      "url": "https://www.thedailystar.net/business/economy/news/defaulters-file-nearly-52000-applications-one-time-exit-4373961"
+      "title": "Wars, hacks and the AI race top investors' 2027 geopolitical risk watchlist",
+      "summary": "Investors are looking ahead to 2027 with a number of nagging fears: war, cyber hacks, an AI-related shock, or some other unexpected event that could upend…",
+      "url": "https://www.thedailystar.net/business/news/wars-hacks-and-the-ai-race-top-investors-2027-geopolitical-risk-watchlist-4374501"
     },
     {
       "scope": "world",
       "source": "BBC Business",
-      "time": "৩০ ডিসেম্বর",
-      "title": "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
-      "summary": "Kering told media outlets the comments \"do not reflect the substance or spirit of the discussion\".",
-      "url": "https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&at_campaign=rss"
+      "time": "৩১ ডিসেম্বর",
+      "title": "Bet365 boss gets £276m payout but profits fall",
+      "summary": "The payout for Denise Coates, who founded the firm in 2000, comes as profits drop by about 50%.",
+      "url": "https://www.bbc.co.uk/news/articles/cw8rrgvepl5zo?at_medium=RSS&at_campaign=rss"
     },
     {
       "scope": "local",
       "source": "The Daily Star",
       "time": "৩১ ডিসেম্বর",
-      "title": "The year of disputes and new operators at Ctg port",
-      "summary": "Few at Chattogram port, the country’s prime overseas trade gateway, could have asked for stronger numbers to begin a year with. Container throughput had…",
-      "url": "https://www.thedailystar.net/business/economy/news/the-year-disputes-and-new-operators-ctg-port-4373966"
+      "title": "Bangladesh Krishi Bank wins remittance award in Florida",
+      "summary": "Bangladesh Krishi Bank wins the Remittance Award 2026 at the seventh World Fair and Fest in Florida for its contribution to remittance collection.",
+      "url": "https://www.thedailystar.net/business/organisation-news/press-releases/news/bangladesh-krishi-bank-wins-remittance-award-florida-4374476"
     },
     {
       "scope": "world",
@@ -242,57 +290,9 @@ window.CATEGORY_NEWS = {
       "scope": "local",
       "source": "The Daily Star",
       "time": "৩১ ডিসেম্বর",
-      "title": "Global trade looks up, but Bangladesh faces a steep climb",
-      "summary": "After years of disruption, global trade is heading into 2027 on firmer ground. Bangladesh goes into the new year with some momentum.",
-      "url": "https://www.thedailystar.net/business/global-economy/news/global-trade-looks-bangladesh-faces-steep-climb-4373976"
-    },
-    {
-      "scope": "world",
-      "source": "BBC Business",
-      "time": "৩১ ডিসেম্বর",
-      "title": "Woolworths says cyber-attack cost the Australian supermarket giant $647m",
-      "summary": "The retailer shut down its website earlier this month after hackers gained access to its systems.",
-      "url": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "scope": "local",
-      "source": "The Daily Star",
-      "time": "৩১ ডিসেম্বর",
-      "title": "Taka loses 2.6% against dollar in 2026",
-      "summary": "Bangladesh is set to end 2026 with the taka losing ground against the US dollar, as import payments continued to exceed total inflows from exports and…",
-      "url": "https://www.thedailystar.net/business/economy/news/taka-loses-26-against-dollar-2026-4373941"
-    },
-    {
-      "scope": "world",
-      "source": "BBC Business",
-      "time": "৩০ ডিসেম্বর",
-      "title": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
-      "summary": "Alexandr Wang apologised for his language and said his comments had been taken \"out of context\".",
-      "url": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "scope": "local",
-      "source": "The Daily Star",
-      "time": "৩১ ডিসেম্বর",
-      "title": "Dhaka trade fair begins tomorrow",
-      "summary": "The 31st edition of the Dhaka International Trade Fair (DITF) will begin tomorrow at the Bangladesh-China Friendship Exhibition Center in Purbachal.",
-      "url": "https://www.thedailystar.net/business/economy/news/dhaka-trade-fair-begins-tomorrow-4373946"
-    },
-    {
-      "scope": "world",
-      "source": "BBC Business",
-      "time": "৩০ ডিসেম্বর",
-      "title": "Google says cutting-edge AI code stolen in Christmas hack",
-      "summary": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.",
-      "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "scope": "local",
-      "source": "The Daily Star",
-      "time": "৩১ ডিসেম্বর",
-      "title": "Workplace deaths fall, injuries climb in 2026",
-      "summary": "At least 991 workers were killed and 365 injured in workplace accidents across Bangladesh in 2026, according to a report by the Bangladesh Occupational Safety,…",
-      "url": "https://www.thedailystar.net/business/economy/news/workplace-deaths-fall-injuries-climb-2026-4373951"
+      "title": "NBR extends tax return deadline to Jan 31",
+      "summary": "The National Board of Revenue (NBR) has extended the deadline for individual taxpayers to file income tax returns without additional charges by a month",
+      "url": "https://www.thedailystar.net/business/news/nbr-extends-tax-return-deadline-jan-31-4374466"
     }
   ],
   "খেলাধুলা": [
@@ -300,33 +300,49 @@ window.CATEGORY_NEWS = {
       "scope": "world",
       "source": "BBC Sport",
       "time": "৩১ ডিসেম্বর",
-      "title": "Why Man Utd's January agenda hangs on Rashford's future",
-      "summary": "Marcus Rashford's recent form has changed the mood around him - and whether he stays at Manchester United will dictate their January strategy.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c65yy5xl4k5qo?at_medium=RSS&at_campaign=rss"
+      "title": "Real Madrid agree to sign Gabriel on three-year deal",
+      "summary": "Real Madrid agree to sign Manchester United's highly rated forward JJ Gabriel on a three-year contract.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cjy566g6ggvro?at_medium=RSS&at_campaign=rss"
     },
     {
       "scope": "local",
       "source": "The Daily Star",
       "time": "৩১ ডিসেম্বর",
-      "title": "'A low five': NZC brushes off ball-tampering suspicion",
-      "summary": "New Zealand Cricket has dismissed speculation surrounding an apparent exchange between teammates Nathan Smith and Devon Conway during the rain-hit Boxing Day…",
-      "url": "https://www.thedailystar.net/sports/cricket/news/low-five-nzc-brush-ball-tampering-accusations-4374321"
+      "title": "From Christmas gloom to New Year hope",
+      "summary": "“No better way to finish 2026,” said Manchester United coach Mauricio Pochettino after his side signed off the year with a 2-0 Premier League victory over…",
+      "url": "https://www.thedailystar.net/sports/football/news/christmas-gloom-new-year-hope-4374681"
     },
     {
       "scope": "world",
       "source": "BBC Sport",
       "time": "৩১ ডিসেম্বর",
-      "title": "A sliding doors moment - so will the real Liverpool now stand up?",
-      "summary": "Tyrone Mings' red card helps Liverpool to an improbable 5-2 comeback win at Aston Villa - but concerns remain over their persistent flaws.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cmp331yd7r5lo?at_medium=RSS&at_campaign=rss"
+      "title": "Everton aiming to have new owners by summer 2027",
+      "summary": "Everton are optimistic they will have new owners by summer 2027 as talks over a sale progress.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c6pwwzjvd2ddo?at_medium=RSS&at_campaign=rss"
     },
     {
       "scope": "local",
       "source": "The Daily Star",
       "time": "৩১ ডিসেম্বর",
-      "title": "Smith, Lyon in Australia's plans for India tour",
-      "summary": "Australia coach insists veterans remain in blueprint for India tour in key WTC27 period.",
-      "url": "https://www.thedailystar.net/sports/cricket/news/smith-lyon-australias-plans-india-tour-4374311"
+      "title": "Most expensive transfers in 2026: Enzo tops list",
+      "summary": "The 10 most expensive deals of the year amounted to a staggering €1.14bn, with Premier League clubs accounting for nine of the 10 transfers.",
+      "url": "https://www.thedailystar.net/sports/football/news/most-expensive-transfers-2026-enzo-tops-list-4374636"
+    },
+    {
+      "scope": "world",
+      "source": "BBC Sport",
+      "time": "৩১ ডিসেম্বর",
+      "title": "Farke signs new Leeds deal until 2029",
+      "summary": "Leeds United manager Daniel Farke signs a new deal with the club to extend his stay until 2029.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cw244qg6n9d2o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "scope": "local",
+      "source": "The Daily Star",
+      "time": "৩১ ডিসেম্বর",
+      "title": "BKSP crowned champions of women’s hockey development cup",
+      "summary": "Zone-5 (BKSP) clinched the title of the BRAC Bank Aparajeyo Alo Women’s Hockey Development Cup 2026 with a convincing 6-0 victory over Zone-2, comprising the…",
+      "url": "https://www.thedailystar.net/sports/more-sports/news/bksp-crowned-champions-womens-hockey-development-cup-4374616"
     },
     {
       "scope": "world",
@@ -340,57 +356,41 @@ window.CATEGORY_NEWS = {
       "scope": "local",
       "source": "The Daily Star",
       "time": "৩১ ডিসেম্বর",
-      "title": "Women’s League begins with old questions and familiar concerns",
-      "summary": "A new edition of the Women’s Football League kicks off today, but the old questions and familiar concerns continue to dog the competition, with little sign of…",
-      "url": "https://www.thedailystar.net/sports/football/news/womens-league-begins-old-questions-and-familiar-concerns-4374281"
+      "title": "Mahbubur Rahman Shahin made BOA’s acting secretary general",
+      "summary": "Mahbubur Rahman Shahin has been appointed acting secretary general of the Bangladesh Olympic Association (BOA) following the resignation of Zobaidur Rahman…",
+      "url": "https://www.thedailystar.net/sports/more-sports/news/mahbubur-rahman-shahin-made-boas-acting-secretary-general-4374581"
     },
     {
       "scope": "world",
       "source": "BBC Sport",
       "time": "৩১ ডিসেম্বর",
-      "title": "MBEs for Weston, Stoecker and Norris in New Year Honours",
-      "summary": "Winter Olympic gold medallists Matt Weston and Tabby Stoecker plus Formula One driver Lando Norris are awarded MBEs in the New Year Honours list.",
-      "url": "https://www.bbc.co.uk/sport/articles/cre33l4leyvyo?at_medium=RSS&at_campaign=rss"
+      "title": "Can you beat BBC Sport's bumper sports quiz of 2026?",
+      "summary": "What better way to bring in 2027 than by testing your knowledge on all things sport in 2026?",
+      "url": "https://www.bbc.co.uk/sport/articles/c6jee25lejkwo?at_medium=RSS&at_campaign=rss"
     },
     {
       "scope": "local",
       "source": "The Daily Star",
       "time": "৩১ ডিসেম্বর",
-      "title": "What to watch on TV today (31 Dec, 2026)",
-      "summary": "Get a complete lowdown of live sporting action on TV from around the world.",
-      "url": "https://www.thedailystar.net/sports/more-sports/news/what-watch-tv-today-31-dec-2026-4374276"
+      "title": "Women’s Football League opens with goalfest as old concerns remain",
+      "summary": "Bangladesh Krira Shikkha Protishtan (BKSP) made a flying start to the Women’s Football League, thrashing Siraj Smriti Sangsad 6-0 in the opening match at the…",
+      "url": "https://www.thedailystar.net/sports/football/news/womens-football-league-opens-goalfest-old-concerns-remain-4374561"
     },
     {
       "scope": "world",
       "source": "BBC Sport",
       "time": "৩১ ডিসেম্বর",
-      "title": "Humphries powers through and Joyce wins thriller to complete last-eight line-up",
-      "summary": "Luke Humphries maintains his bid for a second PDC World Darts Championship with a commanding victory over Jermaine Wattimena.",
-      "url": "https://www.bbc.co.uk/sport/darts/articles/cmkggdg16922o?at_medium=RSS&at_campaign=rss"
+      "title": "Maguire penalty award at Arsenal was incorrect - panel",
+      "summary": "Manchester United should not have been awarded a penalty in their 3-2 defeat at Arsenal on 2 December, the Premier League's Key Match Incidents Panel rules.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cjlyyzd6nl5lo?at_medium=RSS&at_campaign=rss"
     },
     {
       "scope": "local",
       "source": "The Daily Star",
       "time": "৩১ ডিসেম্বর",
-      "title": "'We needed this', says Arteta as Pochettino sees 'no better way to finish 2026' and Alonso hails 'serious' Chelsea",
-      "summary": "Liverpool, meanwhile, climbed to fourth after coming from two goals down to thrash 10-man Aston Villa 5-2. Villa dropped to eighth after their first league…",
-      "url": "https://www.thedailystar.net/sports/football/news/we-needed-says-arteta-pochettino-sees-no-better-way-finish-2026-and-alonso-hails-serious-chelsea-4374266"
-    },
-    {
-      "scope": "world",
-      "source": "BBC Sport",
-      "time": "৩১ ডিসেম্বর",
-      "title": "'He's a player I love' - Arteta rules out Lewis-Skelly move",
-      "summary": "Mikel Arteta says leaving Myles Lewis-Skelly out of the Arsenal matchday squad has been \"extremely painful\" - but he is still a player he \"loves\".",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cx4gg2mj93lvo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "scope": "local",
-      "source": "The Daily Star",
-      "time": "৩১ ডিসেম্বর",
-      "title": "Musetti beats Djokovic to pocket $6 million Six Kings Slam prize",
-      "summary": "At the end of the four-day event in the Saudi capital, the 24-year-old Musetti prevailed 6-2, 5-7, 7-6 (7/4) in a final lasting almost three hours against the…",
-      "url": "https://www.thedailystar.net/sports/more-sports/tennis/news/musetti-beats-djokovic-pocket-6-million-six-kings-slam-prize-4374256"
+      "title": "Murad’s maiden five-for sinks Fortune",
+      "summary": "The left-arm spinner returned figures of five for 12 as Fortune were bowled out for 110 before Mohammad Naim’s 30-ball 48 helped Citizens Bank cruise home with…",
+      "url": "https://www.thedailystar.net/sports/cricket/news/murads-maiden-five-sinks-fortune-4374496"
     }
   ],
   "প্রযুক্তি ও এআই": [
@@ -405,10 +405,10 @@ window.CATEGORY_NEWS = {
     {
       "scope": "world",
       "source": "The Verge",
-      "time": "৩০ ডিসেম্বর",
-      "title": "Google’s Gemini AI code breach is being investigated by the FBI",
-      "summary": "The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models. Citing \"a…",
-      "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi"
+      "time": "৩১ ডিসেম্বর",
+      "title": "2026’s biggest power play",
+      "summary": "At the start of the year, Meta's new AI data center in rural Louisiana was expected to consume triple the amount of electricity annually that the City of New…",
+      "url": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids"
     },
     {
       "scope": "world",
@@ -422,9 +422,9 @@ window.CATEGORY_NEWS = {
       "scope": "world",
       "source": "The Verge",
       "time": "৩০ ডিসেম্বর",
-      "title": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
-      "summary": "Neoclouds, the companies that buy Nvidia chips and rent the compute to companies developing and running AI models, are poised for a tumultuous 2027. The…",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing"
+      "title": "Google’s Gemini AI code breach is being investigated by the FBI",
+      "summary": "The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models. Citing \"a…",
+      "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi"
     },
     {
       "scope": "world",
@@ -438,9 +438,9 @@ window.CATEGORY_NEWS = {
       "scope": "world",
       "source": "The Verge",
       "time": "৩০ ডিসেম্বর",
-      "title": "The year AI hacked it all",
-      "summary": "2026 was the year of fibermaxxing, Robert Pattinson's omnipresence, and the Knicks' historic championship run. It was also, undoubtedly, the year of AI…",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic"
+      "title": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
+      "summary": "Neoclouds, the companies that buy Nvidia chips and rent the compute to companies developing and running AI models, are poised for a tumultuous 2027. The…",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing"
     },
     {
       "scope": "world",
@@ -454,9 +454,9 @@ window.CATEGORY_NEWS = {
       "scope": "world",
       "source": "The Verge",
       "time": "৩০ ডিসেম্বর",
-      "title": "Google pulls yet another Pixel AI feature that it hyped at launch",
-      "summary": "After making its debut on the Pixel 10 last year, Google is now scrapping the Camera Coach feature that's designed to help you take better photos. In an email…",
-      "url": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature"
+      "title": "The year AI hacked it all",
+      "summary": "2026 was the year of fibermaxxing, Robert Pattinson's omnipresence, and the Knicks' historic championship run. It was also, undoubtedly, the year of AI…",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic"
     },
     {
       "scope": "world",
@@ -470,9 +470,9 @@ window.CATEGORY_NEWS = {
       "scope": "world",
       "source": "The Verge",
       "time": "৩০ ডিসেম্বর",
-      "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
-      "summary": "Alexandr Wang, Meta's 29-year-old AI chief, told a room of startup founders at a private event this year that the AI his company and others are developing…",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording"
+      "title": "Google pulls yet another Pixel AI feature that it hyped at launch",
+      "summary": "After making its debut on the Pixel 10 last year, Google is now scrapping the Camera Coach feature that's designed to help you take better photos. In an email…",
+      "url": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature"
     },
     {
       "scope": "world",
@@ -485,10 +485,10 @@ window.CATEGORY_NEWS = {
     {
       "scope": "world",
       "source": "The Verge",
-      "time": "২৯ ডিসেম্বর",
-      "title": "PlayStation has been training AI on your personal data for months",
-      "summary": "Sony may have been using personal data it automatically collects from PlayStation accounts to train its AI systems for the last few months despite informing…",
-      "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training"
+      "time": "৩০ ডিসেম্বর",
+      "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+      "summary": "Alexandr Wang, Meta's 29-year-old AI chief, told a room of startup founders at a private event this year that the AI his company and others are developing…",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording"
     }
   ]
 };
@@ -539,15 +539,15 @@ window.FALLBACK_GITHUB_REPOS = [
   {
     "name": "gmidave/ai-motion-studio",
     "lang": "Shell",
-    "stars": "724",
+    "stars": "739",
     "desc": "all-in-one AI motion graphics & 3D studio toolkit; 38 open-source video, 3D, CAD, voice & audio tools wired for coding agents. By @GMIDave",
     "url": "https://github.com/gmidave/ai-motion-studio"
   },
   {
     "name": "hawerjamon/gpt-pojia",
     "lang": "Python",
-    "stars": "582",
-    "desc": "GPT破甲：GPT 系破甲提示词包（多版本）、测试包 + 回归集、一键部署 / 回滚，v4.2.0，自测 100% 通过，实时最新版 + 内测版（免费）。",
+    "stars": "585",
+    "desc": "GPT破甲 — 面向 GPT 系列的 Codex 破甲提示词与测试包：多版本提示词（gpt-5.6 ~ gpt-6.3）、probes 探针、单元测试。",
     "url": "https://github.com/hawerjamon/gpt-pojia"
   },
   {
@@ -560,7 +560,7 @@ window.FALLBACK_GITHUB_REPOS = [
   {
     "name": "kyegomez/Open-Neon",
     "lang": "Python",
-    "stars": "516",
+    "stars": "551",
     "desc": "A single-file PyTorch implementation of an open, research-oriented Gemini 4 Neon-inspired architecture, combining a Sparse Mixture-of-Expert",
     "url": "https://github.com/kyegomez/Open-Neon"
   }
