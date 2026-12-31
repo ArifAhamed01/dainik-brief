@@ -1,54 +1,54 @@
 {
-  "date": "2026-12-31",
-  "headline": "shiprage: এটি একটি free Claude Code plugin যা এক বাক্যের নির্দেশ থেকে সম্পূর্ণ ক্লায়েন্ট ব্র্যান্ড এবং ওয়েবসাইট তৈরি করতে সাহায্য করে।",
+  "date": "2027-01-01",
+  "headline": "Helios ADE: এটি বিভিন্ন কোডিং এজেন্টকে একটি একক চ্যাটে একত্রিত করে, যা আপনাকে একাধিক মেশিন জুড়ে কোডিং পরিচালনার জটিলতা দূর করে।",
   "items": [
     {
-      "name": "shiprage",
-      "what": "একটি মাত্র বাক্য থেকে সম্পূর্ণ ক্লায়েন্ট ব্র্যান্ড এবং ওয়েবসাইট তৈরি করার জন্য এটি একটি free Claude Code plugin।",
-      "why": "আপনি দ্রুত এবং সহজে একটি সম্পূর্ণ ওয়েবসাইট এবং ব্র্যান্ড কিট তৈরি করতে পারবেন।",
-      "url": "https://github.com/soyrageagency/shiprage",
-      "source": "GitHub"
-    },
-    {
-      "name": "Tidewater",
-      "what": "এটি AWS পরিষেবাগুলি পরিচালনার জন্য একটি self-hosted, সরলীকৃত console, যা প্রাথমিকভাবে S3 দিয়ে শুরু হয়েছে।",
-      "why": "AWS-এর জটিল ইন্টারফেসের পরিবর্তে আপনি একটি সহজবোধ্য ওয়েব ইন্টারফেস পাবেন।",
-      "url": "https://tidewater.tools/",
+      "name": "Helios ADE",
+      "what": "বিভিন্ন কোডিং এজেন্টকে একটি একক চ্যাটে একত্রিত করে এটি সমস্ত ডেভেলপমেন্ট কাজ পরিচালনা করতে সাহায্য করে।",
+      "why": "আপনি একাধিক মেশিন জুড়ে কোডিং এজেন্ট পরিচালনার জটিলতা দূর করতে পারবেন।",
+      "url": "https://github.com/viditvidit/helios-ade",
       "source": "Hacker News"
     },
     {
-      "name": "Turn normal English into instructions for AI code-writing software",
-      "what": "সাধারণ ইংরেজিকে AI কোড-লেখার সফটওয়্যারের জন্য নির্দেশাবলীতে রূপান্তরিত করে এই টুলটি কাজ করে।",
-      "why": "প্রযুক্তিগত শব্দ ব্যবহারের ঝামেলা এড়িয়ে আপনি সহজে AI-কে নির্দেশ দিতে পারবেন।",
-      "url": "https://github.com/OpenComets/velocity-skills",
-      "source": "Hacker News"
-    },
-    {
-      "name": "embedded-nvim-tmux-bash-ai-setup",
-      "what": "embedded engineers-দের জন্য এটি একটি টার্মিনাল সেটআপ, যেখানে IDE-র পরিবর্তে AI চ্যাট এবং ডকুমেন্টেশন ট্যাব থাকে।",
-      "why": "বিভিন্ন প্রজেক্টের জন্য একাধিক IDE ব্যবহার না করে আপনি একটি টার্মিনালে সব কাজ করতে পারবেন।",
-      "url": "https://github.com/joaopeixoto13/embedded-nvim-tmux-bash-ai-setup",
+      "name": "figaro",
+      "what": "জার্নাল-স্টাইল ফিগারের জন্য এটি একটি এজেন্ট স্কিল যা AI দ্বারা তৈরি চিত্র ও টেবিলকে পেশাদার রূপ দেয়।",
+      "why": "আপনি আপনার গবেষণাপত্রের চিত্র ও টেবিলকে মানসম্মত প্রকাশনার মতো দেখতে সাজাতে পারবেন।",
+      "url": "https://github.com/xiaojing777/figaro",
       "source": "GitHub"
     },
     {
-      "name": "myon",
-      "what": "এটি দ্রুত UI/UX পুনরাবৃত্তির জন্য একটি local Web workbench এবং AI Agent Skill প্রদান করে।",
-      "why": "আপনি দ্রুত এবং কার্যকরভাবে ইউজার ইন্টারফেস ডিজাইন ও ডেভেলপমেন্ট করতে পারবেন।",
-      "url": "https://github.com/Sawtone/myon",
+      "name": "agentic-saas-boilerplate",
+      "what": "Next.js 16, NestJS 12 এবং PostgreSQL ব্যবহার করে এটি একটি সম্পূর্ণ এজেন্ট-প্রস্তুত SaaS স্টার্টার সরবরাহ করে।",
+      "why": "আপনি একটি মাত্র কমান্ডের মাধ্যমে অ্যাকাউন্ট, বিলিং সহ একটি কার্যকরী SaaS অ্যাপ্লিকেশন তৈরি শুরু করতে পারবেন।",
+      "url": "https://github.com/salmandotweb/agentic-saas-boilerplate",
       "source": "GitHub"
     },
     {
-      "name": "tinyworlds",
-      "what": "এই Claude Code skill ব্যবহার করে কোড দিয়ে এমন 3D স্থান তৈরি করা যায়, যা ব্রাউজারে হেঁটে ঘুরে দেখা যায়।",
-      "why": "আপনি কোডের মাধ্যমে ইন্টারেক্টিভ এবং দৃশ্যমান 3D পরিবেশ তৈরি করতে পারবেন।",
-      "url": "https://github.com/aimrdy/tinyworlds",
+      "name": "ui-motion",
+      "what": "Claude Code এবং Cursor ব্যবহার করে এটি মৌলিক UI মাইক্রো-ইন্টারঅ্যাকশন ডিজাইন করে এবং উচ্চ রেজোলিউশনের ভিডিও এক্সপোর্ট করে।",
+      "why": "আপনি দ্রুত এবং মানসম্মত ইউজার ইন্টারফেস অ্যানিমেশন তৈরি করতে সক্ষম হবেন।",
+      "url": "https://github.com/smmd999/ui-motion",
       "source": "GitHub"
     },
     {
-      "name": "ux-playbook",
-      "what": "এই skill টি আপনার কোডিং এজেন্টকে এমন প্রোডাক্ট স্ক্রিন তৈরি করতে সাহায্য করে যা শান্ত, স্পষ্ট এবং দ্রুত।",
-      "why": "আপনি এমন ইউজার ইন্টারফেস ডিজাইন করতে পারবেন যা ব্যবহারকারীর জন্য অত্যন্ত সহজ এবং কার্যকর।",
-      "url": "https://github.com/mys1erious/ux-playbook",
+      "name": "voicedive",
+      "what": "macOS-এর জন্য এই ওপেন-সোর্স টুলটি ভয়েস কমান্ডের মাধ্যমে আপনার Mac এবং বিভিন্ন AI এজেন্ট নিয়ন্ত্রণ করতে দেয়।",
+      "why": "আপনি কোনো কিছু স্পর্শ না করেই ভয়েস দিয়ে আপনার পুরো সিস্টেম এবং AI এজেন্ট পরিচালনা করতে পারবেন।",
+      "url": "https://github.com/KinGao294/voicedive",
+      "source": "GitHub"
+    },
+    {
+      "name": "tvckit",
+      "what": "আপনার ছবি থেকে Blender ব্যবহার করে এটি 3D প্রোডাক্ট কমার্শিয়াল (TVC) এবং ভিডিও তৈরি করার জন্য একটি এজেন্ট স্কিল।",
+      "why": "আপনি AI ভিডিও জেনারেটর ব্যবহার না করে ছবি থেকে পেশাদার প্রোডাক্ট ভিডিও তৈরি করতে পারবেন।",
+      "url": "https://github.com/izlabs/tvckit",
+      "source": "GitHub"
+    },
+    {
+      "name": "pilot-browser",
+      "what": "এই টুলটি Claude Code-কে আপনার আসল Chrome ব্রাউজার ব্যবহার করার অনুমতি দেয়, প্রতি প্রোফাইল অনুযায়ী সংযোগ সম্ভব।",
+      "why": "আপনি কোনো অতিরিক্ত লগইন ছাড়াই Claude Code-কে আপনার দৈনন্দিন ব্রাউজিং পরিবেশে কাজ করতে দিতে পারবেন।",
+      "url": "https://github.com/noahelhadedy/pilot-browser",
       "source": "GitHub"
     }
   ],
