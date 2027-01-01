@@ -1,4 +1,4 @@
-// Auto-updated by GitHub Actions on 2027-01-01 07:24 UTC
+// Auto-updated by GitHub Actions on 2027-01-01 17:38 UTC
 
 window.CATEGORY_NEWS = {
   "বাংলাদেশ": [
@@ -6,97 +6,97 @@ window.CATEGORY_NEWS = {
       "scope": "local",
       "source": "BBC বাংলা",
       "time": "১ জানুয়ারি",
-      "title": "কানাডার গাড়ির ওপর কেন শুল্ক বাড়ালেন ট্রাম্প?",
-      "summary": "কানাডায় তৈরি যানবাহনের ওপর যুক্তরাষ্ট্রের নতুন করে ১০ শতাংশ শুল্ক বৃদ্ধির পর প্রতিবেশী দুই দেশের মধ্যে বাণিজ্যযুদ্ধ আরও তীব্র হওয়ার ইঙ্গিত মিলেছে। এই সিদ্ধান্ত…",
-      "url": "https://www.bbc.com/bengali/articles/c64gg9nl25g7o?at_medium=RSS&at_campaign=rss"
+      "title": "অবৈধ আগ্নেয়াস্ত্র উদ্ধার কতটা সম্ভব, চ্যালেঞ্জ কোথায়?",
+      "summary": "বাংলাদেশে রাজনৈতিক কর্মসূচিতে প্রকাশ্যে আগ্নেয়াস্ত্রের প্রদর্শন কিংবা ব্যবহারের ঘটনা সাধারণ মানুষের মধ্যে উদ্বেগ তৈরি করেছে। আইনশৃঙ্খলা বাহিনীর পক্ষ থেকে…",
+      "url": "https://www.bbc.com/bengali/articles/cqn44gxw1d2ko?at_medium=RSS&at_campaign=rss"
     },
     {
       "scope": "local",
       "source": "প্রথম আলো",
       "time": "১ জানুয়ারি",
-      "title": "সবার আগে প্রয়োজন আস্থা ও নিশ্চয়তা",
-      "summary": "নতুন বছরে দেশের ব্যবসা-বাণিজ্যের পরিবেশ উন্নয়নে দুটি বিষয়ে গুরুত্ব দেওয়া প্রয়োজন। একটি হলো সুশাসন, অন্যটি নীতির ধারাবাহিকতা। এর সঙ্গে রাজনৈতিক স্থিতিশীলতাও…",
-      "url": "https://www.prothomalo.com/business/economics/wylcr0rhio"
+      "title": "খালেদা জিয়াকে উৎসর্গ করে ‘মা’ গাইল শিরোনামহীন, চোখ ভিজল প্রধানমন্ত্রীর",
+      "summary": "মঞ্চে শিরোনামহীনের কণ্ঠে তখন ‘মা’। পেছনের বিশাল এলইডি পর্দায় ভেসে উঠছে মা ও ছেলের নানা স্মৃতির ছবি। কোনো ছবিতে ছোট্ট তারেক রহমানকে খাইয়ে দিচ্ছেন মা খালেদা…",
+      "url": "https://www.prothomalo.com/entertainment/song/6oh1uft20z"
     },
     {
       "scope": "local",
       "source": "ঢাকা পোস্ট",
       "time": "১ জানুয়ারি",
-      "title": "সর্বোচ্চ উইকেট পাওয়া ইয়াসিনের মুখে ডি থ্রি’র প্রশংসা, চালু রাখার দাবি",
+      "title": "চাঁদপুরে শীতার্তদের মাঝে কম্বল ও মেধাবী শিক্ষার্থীদের পুরস্কার বিতরণ",
       "summary": "",
-      "url": "https://www.dhakapost.com/sports/509630"
+      "url": "https://www.dhakapost.com/country/509739"
     },
     {
       "scope": "local",
       "source": "BBC বাংলা",
       "time": "১ জানুয়ারি",
-      "title": "পত্রিকা: 'দিল্লির সঙ্গে টানাপোড়েনের মাঝে নতুন বন্ধু বাড়াচ্ছে ঢাকা'",
-      "summary": "শুধু একটি দেশের ওপর নির্ভর না করে বিশ্বের অন্যান্য দেশের সঙ্গেও সম্পর্ক বাড়াচ্ছে বাংলাদেশ; গোপালগঞ্জ হয়ে ১১ জেলার যান চলাচল স্বাভাবিক হয়েছে; রাঙ্গামাটিতে…",
-      "url": "https://www.bbc.com/bengali/articles/cm5yy4nx2lngo?at_medium=RSS&at_campaign=rss"
+      "title": "আওয়ামী লীগের ভবিষ্যৎ এখন কী?",
+      "summary": "বাংলাদেশের ক্ষমতাচ্যুত প্রধানমন্ত্রী শেখ হাসিনা দেশে ফিরতে পারবেন- তার সমর্থকরা এমন আশা করলেও সেটা বাস্তব হয়নি। অন্যদিকে, যৌথ বাহিনীর অভিযান শুরু হওয়ায় নতুন…",
+      "url": "https://www.bbc.com/bengali/articles/crx22y81e0zeo?at_medium=RSS&at_campaign=rss"
     },
     {
       "scope": "local",
       "source": "প্রথম আলো",
       "time": "১ জানুয়ারি",
-      "title": "নাবিল মুহতাসিমের গল্প—মন-জানালা",
-      "summary": "মাথা ওপর–নিচ করলেন ডাক্তার তৈয়ব। উনি কে আমি জানি, উনিও জানেন আমি কে আর কী জন্য এসেছি। তবু আনুষ্ঠানিকতা সেরে নেওয়া হলো",
-      "url": "https://www.kishoralo.com/feature/ul8zqvjbmw"
+      "title": "কুমিল্লায় ভাগাড় থেকে যুবকের মরদেহ উদ্ধার, বাড়ি গোপালগঞ্জ",
+      "summary": "বৃহস্পতিবার রাতে মরদেহ উদ্ধারের প্রায় ১৬ ঘণ্টা পর আজ শুক্রবার বেলা দেড়টার দিকে আঙুলের ছাপের মাধ্যমে পরিচয় শনাক্ত করেছে পুলিশ।",
+      "url": "https://www.prothomalo.com/bangladesh/district/6pf0ruhsbm"
     },
     {
       "scope": "local",
       "source": "ঢাকা পোস্ট",
       "time": "১ জানুয়ারি",
-      "title": "নতুন বছরের শুরুতে ভূমিকম্পে কাঁপল রংপুর",
+      "title": "ট্রাম্পকে নববর্ষের শুভেচ্ছা জানালেন তারেক রহমান",
       "summary": "",
-      "url": "https://www.dhakapost.com/country/509629"
+      "url": "https://www.dhakapost.com/national/509738"
     },
     {
       "scope": "local",
       "source": "BBC বাংলা",
       "time": "১ জানুয়ারি",
-      "title": "করাচির রাম বাগ যেভাবে হয়ে উঠল আরাম বাগ",
-      "summary": "পাকিস্তানের করাচির ব্যস্ত ও বিখ্যাত এলাকাগুলোর মধ্যে অন্যতম আরাম বাগ। স্থানীয় এক বাগান থেকেই এলাকার এই না নামকরণ। তবে একসময় এই এলাকার নাম ছিল রাম বাগ।",
-      "url": "https://www.bbc.com/bengali/articles/cmlyyvr2zkgyo?at_medium=RSS&at_campaign=rss"
+      "title": "ভারত-শাসিত কাশ্মীরে তুষারধসে ৬৫ জনের মৃত্যু, বিপর্যয়ের খবর পেতে কেন এত দেরি?",
+      "summary": "২৬ ও ২৭শে ডিসেম্বরের মধ্যবর্তী রাতে এই দুর্ঘটনা ঘটেছিল। কিন্তু যোগাযোগ ব্যবস্থা বিচ্ছিন্ন হয়ে যাওয়ায় বৃহস্পতিবার এই বিপর্যয়ের খবর সামনে আসে।",
+      "url": "https://www.bbc.com/bengali/articles/cqn00w05yg52o?at_medium=RSS&at_campaign=rss"
     },
     {
       "scope": "local",
       "source": "প্রথম আলো",
       "time": "১ জানুয়ারি",
-      "title": "আলোর উৎসবে নতুন বছরকে বরণ",
-      "summary": "বিশ্বজুড়ে নানা আয়োজনে ২০২৭ সালকে স্বাগত জানানো হয়েছে। আতশবাজির ঝলকানি, আলোকসজ্জা, সংগীত আর বর্ণিল উৎসবে নতুন বছরকে বরণ করে নেওয়া হয় বিভিন্ন দেশে। অস্ট্রেলিয়ার…",
-      "url": "https://www.prothomalo.com/photo/international/z324j44w73"
+      "title": "পুলিশের অভিযানে ৬১০, গোপালগঞ্জ-ফরিদপুরে যৌথ বাহিনীর অভিযানে গ্রেপ্তার ২৯",
+      "summary": "ঢাকাসহ সারা দেশে গত ২৪ ঘণ্টায় আইনশৃঙ্খলা রক্ষাকারী বাহিনীর অভিযানে কার্যক্রম নিষিদ্ধ আওয়ামী লীগ এবং এর অঙ্গ ও সহযোগী সংগঠনের ৬৩৯ জনকে গ্রেপ্তার করা হয়েছে। এর…",
+      "url": "https://www.prothomalo.com/bangladesh/gfqjpehycr"
     },
     {
       "scope": "local",
       "source": "ঢাকা পোস্ট",
       "time": "১ জানুয়ারি",
-      "title": "আতশবাজির ঝলকানিতে ২০২৭ সালকে স্বাগত জানাল প্যারিস",
+      "title": "ঢাকায় ফিরলেন পররাষ্ট্রমন্ত্রী খলিলুর রহমান",
       "summary": "",
-      "url": "https://www.dhakapost.com/probash/509628"
+      "url": "https://www.dhakapost.com/national/509737"
     },
     {
       "scope": "local",
       "source": "BBC বাংলা",
-      "time": "",
-      "title": "আতশবাজি, ঘণ্টা, ড্রোন শো: বর্ণিল আয়োজনে নতুন বছরকে বরণ করলো বিশ্ব",
-      "summary": "বিশ্বের বিভিন্ন অঞ্চল ইংরেজি নতুন বছর ২০২৭ সালকে স্বাগত জানাচ্ছে নানা আয়োজনে। অন্যান্য অঞ্চলের তুলনায় বেশ কয়েক ঘণ্টা আগে নতুন বছরকে স্বাগত জানিয়েছেন প্রশান্ত…",
-      "url": "https://www.bbc.co.uk/bengali/live/cm622xl2j9l4t?at_medium=RSS&at_campaign=rss"
+      "time": "১ জানুয়ারি",
+      "title": "এমন কোনো খাবার আছে যা মেজাজ ভালো রাখতে পারে?",
+      "summary": "আমাদের মন এবং পরিপাকতন্ত্রের মধ্যে একটি গভীর সংযোগ রয়েছে - তাহলে সঠিক খাবার কি আমাদের মানসিক স্বাস্থ্যের উন্নতি ঘটাতে পারে?",
+      "url": "https://www.bbc.com/bengali/articles/cmlyyv4kqjl2o?at_medium=RSS&at_campaign=rss"
     },
     {
       "scope": "local",
       "source": "প্রথম আলো",
       "time": "১ জানুয়ারি",
-      "title": "পদ্মা ব্যাংক কীভাবে ডুবল",
-      "summary": "পদ্মা ব্যাংক কীভাবে ডুবল",
-      "url": "https://www.prothomalo.com/business/bank/pdmaa-byaank-kiibhaabe-ddubl"
+      "title": "মা-বাবার মাঝখানে ছোট্ট জিবরান, নজর কাড়ল জেমসের পারিবারিক ছবি",
+      "summary": "ফিরছে অ্যালেন স্বপন ও ‘ঊনলৌকিক’, সঙ্গে তিন সিনেমা। মা-বাবার মাঝখানে ছোট্ট জিবরান, নজর কাড়ল জেমসের পারিবারিক ছবি। বিস্তারিত ভিডিওতে...",
+      "url": "https://www.prothomalo.com/video/entertainment/vfrom8mikb"
     },
     {
       "scope": "local",
       "source": "ঢাকা পোস্ট",
       "time": "১ জানুয়ারি",
-      "title": "মেহেরপুরে ভয়াবহ আগুনে পুড়ল ১৪ দোকান",
+      "title": "গোপালগঞ্জে ১৪৪ ধারা জারি",
       "summary": "",
-      "url": "https://www.dhakapost.com/country/509627"
+      "url": "https://www.dhakapost.com/country/509736"
     }
   ],
   "আন্তর্জাতিক": [
@@ -104,100 +104,116 @@ window.CATEGORY_NEWS = {
       "scope": "world",
       "source": "BBC World",
       "time": "১ জানুয়ারি",
-      "title": "At least 60 dead after avalanche buries Kashmir village",
-      "summary": "The recovery of bodies \"is proving difficult\" because of extreme weather conditions, a minister has said.",
-      "url": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "scope": "world",
-      "source": "Al Jazeera",
-      "time": "১ জানুয়ারি",
-      "title": "Hezbollah supporters protest disarmament on New Year’s Eve in Beirut",
-      "summary": "Hezbollah supporters blocked major roads across Beirut and its southern suburbs.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/hezbollah-supporters-protest-disarmament-on-new-years-eve-in-beirut?traffic_source=rss"
-    },
-    {
-      "scope": "world",
-      "source": "BBC World",
-      "time": "১ জানুয়ারি",
-      "title": "Trump raises US auto tariffs on Canada in trade war escalation",
-      "summary": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
-      "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "scope": "world",
-      "source": "Al Jazeera",
-      "time": "১ জানুয়ারি",
-      "title": "JJ Gabriel, 16-year-old sensation, joins Real Madrid after Man United exit",
-      "summary": "Gabriel, tipped a future superstar, is expected to join Real Madrid's reserve team, which plays in the third division.",
-      "url": "https://www.aljazeera.com/sports/2027/1/1/jj-gabriel-manchester-united-real-madrid-transfer-sign-football?traffic_source=rss"
-    },
-    {
-      "scope": "world",
-      "source": "BBC World",
-      "time": "১ জানুয়ারি",
-      "title": "'The toughest year for Cubans' - BBC reports from Havana",
-      "summary": "The BBC's Will Grant reports from the streets of Havana, Cuba, where tensions remain high following US strikes.",
-      "url": "https://www.bbc.co.uk/news/videos/crx22yjz8q5eo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "scope": "world",
-      "source": "Al Jazeera",
-      "time": "১ জানুয়ারি",
-      "title": "Putin hails war effort as Russians wish for peace",
-      "summary": "Russian President Vladimir Putin has thanked the public for supporting the war in Ukraine and vowed victory.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/putin-hails-war-effort-as-russians-wish-for-peace?traffic_source=rss"
-    },
-    {
-      "scope": "world",
-      "source": "BBC World",
-      "time": "১ জানুয়ারি",
-      "title": "Trump says US working to get stranded Americans out of Cuba",
-      "summary": "The US president said he had been briefed on Israeli intelligence that Cuba could target his Florida estate - though Israel's former prime minister has denied…",
+      "title": "Raúl Castro says Cuba will 'overcome obstacles' as Trump says Castros could leave country",
+      "summary": "President Trump says he expects the Castro family \"would be leaving\" Cuba and \"all options\" remain on the table.",
       "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss"
     },
     {
       "scope": "world",
       "source": "Al Jazeera",
       "time": "১ জানুয়ারি",
-      "title": "Photos: World welcomes 2027 with fireworks, music and tradition",
-      "summary": "From Auckland and Sydney to Hong Kong, Istanbul, Berlin, London and New York, a spectacular start to the new year.",
-      "url": "https://www.aljazeera.com/gallery/2027/1/1/photos-world-welcomes-2027-with-fireworks-music-and-tradition?traffic_source=rss"
+      "title": "New Year floods and landslides hit Indonesia",
+      "summary": "Floods and landslides have affected at least six provinces in Indonesia, with at least five people killed",
+      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/new-year-floods-and-landslides-hit-indonesia?traffic_source=rss"
     },
     {
       "scope": "world",
       "source": "BBC World",
       "time": "১ জানুয়ারি",
-      "title": "Tornado hits LA as powerful storm upends California New Year celebrations",
-      "summary": "Southern California is bracing for continued excessive rainfall, high winds, and potential flooding.",
-      "url": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss"
+      "title": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
+      "summary": "Local people were left to search for survivors on their own as mobile networks were down and roads blocked.",
+      "url": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss"
     },
     {
       "scope": "world",
       "source": "Al Jazeera",
       "time": "১ জানুয়ারি",
-      "title": "Ukraine’s Zelenskyy urges country to stand strong against Russia",
-      "summary": "Ukraine President Volodymyr Zelenskyy urged Ukrainians to keep up the fight against Russia's invasion.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/ukraines-zelenskyy-urges-country-to-stand-strong-against-russia?traffic_source=rss"
+      "title": "Two Palestinian children injured during Israeli settler attack in West Bank",
+      "summary": "Palestine Red Crescent Society says small children sustained injuries after being pepper-sprayed by Israeli settlers.",
+      "url": "https://www.aljazeera.com/news/2027/1/1/two-palestinian-children-injured-during-israeli-settler-attack-in-west-bank?traffic_source=rss"
     },
     {
       "scope": "world",
       "source": "BBC World",
       "time": "১ জানুয়ারি",
-      "title": "Actor Kiefer Sutherland facing charges in alleged assault on Uber driver",
-      "summary": "Sutherland has previously denied the allegations, arguing he was acting in self-defence in the Hollywood incident.",
-      "url": "https://www.bbc.co.uk/news/articles/cmwyynz2qyvlo?at_medium=RSS&at_campaign=rss"
+      "title": "Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say",
+      "summary": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
+      "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss"
     },
     {
       "scope": "world",
       "source": "Al Jazeera",
       "time": "১ জানুয়ারি",
-      "title": "Tesla showcases humanoids amid growing fears over AI-related job losseds",
-      "summary": "Tesla showcases humanoid robots amid growing fears over AI-related job losses.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/tesla-showcases-humanoids-amid-growing-fears-over-ai-related-job-losseds?traffic_source=rss"
+      "title": "Israeli tanks advance in southern Syria on first day of 2027",
+      "summary": "Israeli tanks advanced into the Wadi al-Raqad area of Daraa on the first day of 2027",
+      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/israeli-tanks-advance-in-southern-syria-on-first-day-of-2027?traffic_source=rss"
+    },
+    {
+      "scope": "world",
+      "source": "BBC World",
+      "time": "১ জানুয়ারি",
+      "title": "'Every step we take is a victory': One year on from deadly Swiss ski resort fire",
+      "summary": "As Crans-Montana remembers the 41 people killed, those left with life-changing injuries are still rebuilding their lives.",
+      "url": "https://www.bbc.co.uk/news/articles/cmy44k8v3pk1o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "scope": "world",
+      "source": "Al Jazeera",
+      "time": "১ জানুয়ারি",
+      "title": "Chinese astronauts ring in 2027 from orbit",
+      "summary": "China’s three astronauts aboard the Tiangong Space Station welcomed 2027 from 400km above Earth.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/chinese-astronauts-ring-in-2027-from-orbit?traffic_source=rss"
+    },
+    {
+      "scope": "world",
+      "source": "BBC World",
+      "time": "১ জানুয়ারি",
+      "title": "In pictures: World rings in new year with spectacular celebrations",
+      "summary": "People around the world ushered in 2027 with a riot of colour - see some of the best pictures.",
+      "url": "https://www.bbc.co.uk/news/articles/crgjj845g0ewo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "scope": "world",
+      "source": "Al Jazeera",
+      "time": "১ জানুয়ারি",
+      "title": "Franklin expedition wreck dives paused: What it means for the mystery",
+      "summary": "Canada has paused dives on the lost Arctic ships as storms and thinning ice threaten the wrecks.",
+      "url": "https://www.aljazeera.com/features/longform/2027/1/1/franklin-expedition-wreck-dives-paused-what-it-means-for-the-mystery?traffic_source=rss"
+    },
+    {
+      "scope": "world",
+      "source": "BBC World",
+      "time": "১ জানুয়ারি",
+      "title": "'Nothing imminent' planned against Iran, Trump says after reports he was weighing strikes",
+      "summary": "President Trump accuses Iran of \"misbehaving\" after Tehran said it was \"locked and loaded\" to confront any new aggression.",
+      "url": "https://www.bbc.co.uk/news/articles/ckeqqr4qwpv7o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "scope": "world",
+      "source": "Al Jazeera",
+      "time": "১ জানুয়ারি",
+      "title": "Lame-duck Trump and a Democrat Congress: What to watch in 2027 US politics",
+      "summary": "Al Jazeera examines what to expect in the year ahead as the US girds for a new era in politics and looks ahead to 2028.",
+      "url": "https://www.aljazeera.com/news/2027/1/1/lame-duck-trump-and-a-democrat-congress-what-to-watch-in-2027-us-politics?traffic_source=rss"
     }
   ],
   "অর্থনীতি": [
+    {
+      "scope": "world",
+      "source": "BBC Business",
+      "time": "১ জানুয়ারি",
+      "title": "Energy bills rise for millions as price cap jumps by 26%",
+      "summary": "Gas and electricity costs rise as the weather turns colder but 20 million homes will get a £100 payment.",
+      "url": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "scope": "local",
+      "source": "The Daily Star",
+      "time": "১ জানুয়ারি",
+      "title": "NBR rolls out AI-powered system to speed up cargo clearance",
+      "summary": "The system uses artificial intelligence, machine learning and automated profiling to identify risky consignments",
+      "url": "https://www.thedailystar.net/business/news/nbr-rolls-out-ai-powered-system-speed-cargo-clearance-4375221"
+    },
     {
       "scope": "world",
       "source": "BBC Business",
@@ -210,9 +226,9 @@ window.CATEGORY_NEWS = {
       "scope": "local",
       "source": "The Daily Star",
       "time": "১ জানুয়ারি",
-      "title": "Reserves projected to nearly double to $62.6b by 2029",
-      "summary": "Bangladesh’s foreign exchange reserves are projected to nearly double to $62.6 billion by 2029, from $32.7 billion in 2026, even as the government’s annual…",
-      "url": "https://www.thedailystar.net/business/economy/news/reserves-projected-nearly-double-626b-2029-4374966"
+      "title": "Ctg port sets records in 2026, but growth remains below 3%",
+      "summary": "Revised tariffs push annual revenue up 38.46% to Tk 7,560 crore",
+      "url": "https://www.thedailystar.net/business/port-and-shipping/news/ctg-port-sets-records-2026-growth-remains-below-3-4375116"
     },
     {
       "scope": "world",
@@ -226,9 +242,9 @@ window.CATEGORY_NEWS = {
       "scope": "local",
       "source": "The Daily Star",
       "time": "১ জানুয়ারি",
-      "title": "Akij Ispat holds dealer conference in Philippines",
-      "summary": "Akij Ispat, a business unit of Akij Resource, has organised a dealer conference in the Philippines to strengthen relationships with business partners, build…",
-      "url": "https://www.thedailystar.net/business/organisation-news/news/akij-ispat-holds-dealer-conference-philippines-4374926"
+      "title": "Reserves projected to nearly double to $62.6b by 2029",
+      "summary": "Bangladesh’s foreign exchange reserves are projected to nearly double to $62.6 billion by 2029, from $32.7 billion in 2026, even as the government’s annual…",
+      "url": "https://www.thedailystar.net/business/economy/news/reserves-projected-nearly-double-626b-2029-4374966"
     },
     {
       "scope": "world",
@@ -242,25 +258,9 @@ window.CATEGORY_NEWS = {
       "scope": "local",
       "source": "The Daily Star",
       "time": "১ জানুয়ারি",
-      "title": "NRBC Bank partners with Concord Healthcare to offer benefits",
-      "summary": "NRBC Bank PLC has signed a strategic partnership agreement with Concord Healthcare Group, a Dhaka-based healthcare provider, to offer healthcare benefits to…",
-      "url": "https://www.thedailystar.net/business/organisation-news/news/nrbc-bank-partners-concord-healthcare-offer-benefits-4374921"
-    },
-    {
-      "scope": "world",
-      "source": "BBC Business",
-      "time": "৩১ ডিসেম্বর",
-      "title": "Household energy bills forecast to fall in spring - but by just 1%",
-      "summary": "Costs will remain high following a sharp rise in January, energy consultancy Cornwall Insight predicts.",
-      "url": "https://www.bbc.co.uk/news/articles/cr1eegddg6ewo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "scope": "local",
-      "source": "The Daily Star",
-      "time": "১ জানুয়ারি",
-      "title": "Banks get more time to strengthen card-to-MFS security",
-      "summary": "Bangladesh Bank (BB) has given banks and mobile financial service (MFS) providers three more months, until March 31, 2027, to meet a key security requirement…",
-      "url": "https://www.thedailystar.net/business/economy/news/banks-get-more-time-strengthen-card-mfs-security-4374916"
+      "title": "Akij Ispat holds dealer conference in Philippines",
+      "summary": "Akij Ispat, a business unit of Akij Resource, has organised a dealer conference in the Philippines to strengthen relationships with business partners, build…",
+      "url": "https://www.thedailystar.net/business/organisation-news/news/akij-ispat-holds-dealer-conference-philippines-4374926"
     },
     {
       "scope": "world",
@@ -274,9 +274,9 @@ window.CATEGORY_NEWS = {
       "scope": "local",
       "source": "The Daily Star",
       "time": "১ জানুয়ারি",
-      "title": "Brain Station 23 gets BSEC nod to raise Tk 5cr",
-      "summary": "Brain Station 23, a software development company, is set to be listed on the SME platform of the stock exchanges after receiving regulatory approval to raise…",
-      "url": "https://www.thedailystar.net/business/economy/news/brain-station-23-gets-bsec-nod-raise-tk-5cr-4374911"
+      "title": "NRBC Bank partners with Concord Healthcare to offer benefits",
+      "summary": "NRBC Bank PLC has signed a strategic partnership agreement with Concord Healthcare Group, a Dhaka-based healthcare provider, to offer healthcare benefits to…",
+      "url": "https://www.thedailystar.net/business/organisation-news/news/nrbc-bank-partners-concord-healthcare-offer-benefits-4374921"
     },
     {
       "scope": "world",
@@ -290,9 +290,9 @@ window.CATEGORY_NEWS = {
       "scope": "local",
       "source": "The Daily Star",
       "time": "১ জানুয়ারি",
-      "title": "Trump signs legislation to ban Chinese cars through at least 2042",
-      "summary": "President Donald Trump signed legislation on Wednesday to ban Chinese cars through at least 2042 after US lawmakers sounded the alarm on national security and…",
-      "url": "https://www.thedailystar.net/business/global-economy/news/trump-signs-legislation-ban-chinese-cars-through-least-2042-4374906"
+      "title": "Banks get more time to strengthen card-to-MFS security",
+      "summary": "Bangladesh Bank (BB) has given banks and mobile financial service (MFS) providers three more months, until March 31, 2027, to meet a key security requirement…",
+      "url": "https://www.thedailystar.net/business/economy/news/banks-get-more-time-strengthen-card-mfs-security-4374916"
     }
   ],
   "খেলাধুলা": [
@@ -300,97 +300,97 @@ window.CATEGORY_NEWS = {
       "scope": "world",
       "source": "BBC Sport",
       "time": "১ জানুয়ারি",
-      "title": "The men's footballers who could be on the move in January",
-      "summary": "BBC Sport looks at some of the star men's footballers who could be on the move in the winter transfer window.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cmrllk63201no?at_medium=RSS&at_campaign=rss"
+      "title": "Now not the time for Shaw and Maguire contract talks - Pochettino",
+      "summary": "Manchester United boss Mauricio Pochettino praises Harry Maguire and Luke Shaw, but says contract talks are not a priority at the moment.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c6geenzn487zo?at_medium=RSS&at_campaign=rss"
     },
     {
       "scope": "local",
       "source": "The Daily Star",
       "time": "১ জানুয়ারি",
-      "title": "Refreshed Swiatek eyeing 'childhood dream' career Grand Slam in Australia",
-      "summary": "Iga Swiatek says it is her \"childhood dream\" to win a career Grand Slam, but the Polish star is not putting pressure on herself ahead of this month's…",
-      "url": "https://www.thedailystar.net/sports/more-sports/tennis/news/refreshed-swiatek-eyeing-childhood-dream-career-grand-slam-australia-4375101"
-    },
-    {
-      "scope": "world",
-      "source": "BBC Sport",
-      "time": "৩১ ডিসেম্বর",
-      "title": "Real Madrid agree to sign Gabriel, 16, on three-year deal",
-      "summary": "Real Madrid agree to sign Manchester United's highly rated forward JJ Gabriel on a three-year contract.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cjy566g6ggvro?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "scope": "local",
-      "source": "The Daily Star",
-      "time": "১ জানুয়ারি",
-      "title": "Real Madrid's Endrick facing surgery after foot injury",
-      "summary": "Real Madrid forward Endrick has suffered a fracture in his left foot that will require surgery, Real Madrid announced in a statement on Thursday.",
-      "url": "https://www.thedailystar.net/sports/football/news/real-madrids-endrick-facing-surgery-after-foot-injury-4375096"
+      "title": "Hasan expected to recover in time for February's England Tests",
+      "summary": "The pacer has a condition known as elbow impingement, in which fluid gathers inside a joint following the tennis elbow injury he suffered in South Africa.",
+      "url": "https://www.thedailystar.net/sports/cricket/news/hasan-expected-recover-time-februarys-england-tests-4375336"
     },
     {
       "scope": "world",
       "source": "BBC Sport",
       "time": "১ জানুয়ারি",
-      "title": "Everton to open talks with Espanyol striker Fernandez",
-      "summary": "Espanyol have granted Everton permission to speak with striker Roberto Fernandez about a transfer in January.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/ckm225d7mn31o?at_medium=RSS&at_campaign=rss"
+      "title": "Superb Smith dismantles Anderson to book Joyce semi-final",
+      "summary": "Ross Smith produces a superb display to beat Gary Anderson and make his first World Darts Championship semi-final, where he will face Ryan Joyce.",
+      "url": "https://www.bbc.co.uk/sport/darts/articles/cqdjj9g7pgg3o?at_medium=RSS&at_campaign=rss"
     },
     {
       "scope": "local",
       "source": "The Daily Star",
       "time": "১ জানুয়ারি",
-      "title": "Australia's Starc faces race against time ahead of fourth NZ Test",
-      "summary": "Australia's Mitchell Starc said he has \"ticked the boxes\" he needed to in his recovery from injury and is pushing to play the fourth and final Test against New…",
-      "url": "https://www.thedailystar.net/sports/cricket/news/australias-starc-faces-race-against-time-ahead-fourth-nz-test-4375091"
-    },
-    {
-      "scope": "world",
-      "source": "BBC Sport",
-      "time": "৩১ ডিসেম্বর",
-      "title": "Tribe could have lost some sight in right eye without Christmas operation",
-      "summary": "England batter Asa Tribe reveals he could have lost some sight in his right eye if he had not undergone emergency surgery on Christmas Eve.",
-      "url": "https://www.bbc.co.uk/sport/cricket/articles/cjzxx150rrpwo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "scope": "local",
-      "source": "The Daily Star",
-      "time": "১ জানুয়ারি",
-      "title": "Real Madrid sign 16-year-old prodigy JJ Gabriel after Man Utd exit",
-      "summary": "Real did not disclose the financial details of the deal but, according to Spanish media, €360,000 ($380,000) was paid in \"training compensation\", and the…",
-      "url": "https://www.thedailystar.net/sports/football/news/real-madrid-sign-16-year-old-prodigy-jj-gabriel-after-man-utd-exit-4375086"
-    },
-    {
-      "scope": "world",
-      "source": "BBC Sport",
-      "time": "৩১ ডিসেম্বর",
-      "title": "Sutton's predictions v singer-songwriter & Spurs fan Nippa",
-      "summary": "BBC Sport football expert Chris Sutton takes on singer-songwriter and Spurs fan Nippa, plus the BBC readers and AI, with his predictions for the midweek…",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cmx22eqvyr2do?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "scope": "local",
-      "source": "The Daily Star",
-      "time": "১ জানুয়ারি",
-      "title": "Cricketers face packed calendar with plenty to prove",
-      "summary": "For Bangladesh, the task goes beyond preparing for the next tournament.",
-      "url": "https://www.thedailystar.net/sports/cricket/news/cricketers-face-packed-calendar-plenty-prove-4375061"
+      "title": "BCB sets aside December for BPL",
+      "summary": "The Bangladesh Cricket Board (BCB) has set aside December as the window for the upcoming Bangladesh Premier League (BPL), a top board official confirmed to The…",
+      "url": "https://www.thedailystar.net/sports/cricket/news/bcb-sets-aside-december-bpl-4375311"
     },
     {
       "scope": "world",
       "source": "BBC Sport",
       "time": "১ জানুয়ারি",
-      "title": "Black football pioneer Stacey dies aged 82",
-      "summary": "Steve Stacey, became the first footballer of African-American heritage to play in the English football league, when he appeared for Wrexham in 1966.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c9144x2p6jllo?at_medium=RSS&at_campaign=rss"
+      "title": "Patterson-White can handle decider - Atkinson",
+      "summary": "Liam Patterson-White can handle the prospect of making his Test debut in England’s series decider against South Africa, says Gus Atkinson.",
+      "url": "https://www.bbc.co.uk/sport/cricket/articles/cqz00drllv9ro?at_medium=RSS&at_campaign=rss"
     },
     {
       "scope": "local",
       "source": "The Daily Star",
       "time": "১ জানুয়ারি",
-      "title": "What to watch on TV today (1 Jan, 2027)",
-      "summary": "Get a complete lowdown of live sporting action on TV from around the world.",
-      "url": "https://www.thedailystar.net/sports/more-sports/news/what-watch-tv-today-1-jan-2027-4375056"
+      "title": "‘Cash is king’: Stokes backs PSL’s big-money overseas deals",
+      "summary": "Speaking on the ‘That’s Not Cricket’ podcast alongside former England teammate Mark Wood, Stokes acknowledged the frustration among Pakistani cricketers over…",
+      "url": "https://www.thedailystar.net/sports/cricket/news/cash-king-stokes-backs-psls-big-money-overseas-deals-4375301"
+    },
+    {
+      "scope": "world",
+      "source": "BBC Sport",
+      "time": "১ জানুয়ারি",
+      "title": "We discussed following legends - Maresca on Moyes chat",
+      "summary": "Manchester City manager Enzo Maresca says he spoke to Everton counterpart David Moyes about the challenge of succeeding a club legend , admitting it is \"very…",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c6r77zny7jd7o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "scope": "local",
+      "source": "The Daily Star",
+      "time": "১ জানুয়ারি",
+      "title": "Bangladesh Army sweep Federation Cup table tennis titles",
+      "summary": "Bangladesh Army clinched both the men’s and women’s titles at the Federation Cup Table Tennis Tournament on Friday, defeating Bangladesh Ansar by identical 3-1…",
+      "url": "https://www.thedailystar.net/sports/more-sports/news/bangladesh-army-sweep-federation-cup-table-tennis-titles-4375281"
+    },
+    {
+      "scope": "world",
+      "source": "BBC Sport",
+      "time": "১ জানুয়ারি",
+      "title": "Eyeing top six & facing relegation at same time - the Premiership paradox",
+      "summary": "New year, new hope and dreams, but the same enjoyably chaotic Scottish Premiership.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmwyy7wlzd25o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "scope": "local",
+      "source": "The Daily Star",
+      "time": "১ জানুয়ারি",
+      "title": "Rishad strikes once, finishes unbeaten, but Hurricanes suffer fifth straight defeat",
+      "summary": "Rishad Hossain returned one for 29 and made four not out, but the Hobart Hurricanes slid to a fifth consecutive Big Bash League defeat on Friday, losing to…",
+      "url": "https://www.thedailystar.net/sports/cricket/news/rishad-strikes-once-finishes-unbeaten-hurricanes-suffer-fifth-straight-defeat-4375271"
+    },
+    {
+      "scope": "world",
+      "source": "BBC Sport",
+      "time": "১ জানুয়ারি",
+      "title": "The surprise contenders in Europe's top leagues",
+      "summary": "Lazio, Paris FC, Bayer Leverkusen and Sevilla are hunting titles or Champions League places, but some would say they are overperformers. Will they keep it…",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cw200zp08yl3o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "scope": "local",
+      "source": "The Daily Star",
+      "time": "১ জানুয়ারি",
+      "title": "'He wasn't too happy': Haaland reveals Beckham's reaction to Man City shirt gift",
+      "summary": "The Norwegian striker shared the story on his YouTube channel, explaining how he and Beckham exchanged presents while filming together.",
+      "url": "https://www.thedailystar.net/sports/football/news/he-wasnt-too-happy-haaland-reveals-beckhams-reaction-man-city-shirt-gift-4375256"
     }
   ],
   "প্রযুক্তি ও এআই": [
@@ -405,10 +405,10 @@ window.CATEGORY_NEWS = {
     {
       "scope": "world",
       "source": "The Verge",
-      "time": "৩১ ডিসেম্বর",
-      "title": "2026’s biggest power play",
-      "summary": "At the start of the year, Meta's new AI data center in rural Louisiana was expected to consume triple the amount of electricity annually that the City of New…",
-      "url": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids"
+      "time": "১ জানুয়ারি",
+      "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+      "summary": "Anthropic said it \"unintentionally\" sent Claude chat titles and location data to the third-party fraud prevention platform, Sift, for more than two years. In…",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift"
     },
     {
       "scope": "world",
@@ -421,10 +421,10 @@ window.CATEGORY_NEWS = {
     {
       "scope": "world",
       "source": "The Verge",
-      "time": "৩০ ডিসেম্বর",
-      "title": "Google’s Gemini AI code breach is being investigated by the FBI",
-      "summary": "The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models. Citing \"a…",
-      "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi"
+      "time": "১ জানুয়ারি",
+      "title": "Meet the new tech laws of 2027",
+      "summary": "As of today, AI and social media users in many states are living under new rules meant to limit online mental health hazards, rising energy costs, undisclosed…",
+      "url": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027"
     },
     {
       "scope": "world",
@@ -437,10 +437,10 @@ window.CATEGORY_NEWS = {
     {
       "scope": "world",
       "source": "The Verge",
-      "time": "৩০ ডিসেম্বর",
-      "title": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
-      "summary": "Neoclouds, the companies that buy Nvidia chips and rent the compute to companies developing and running AI models, are poised for a tumultuous 2027. The…",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing"
+      "time": "৩১ ডিসেম্বর",
+      "title": "2026’s biggest power play",
+      "summary": "At the start of the year, Meta's new AI data center in rural Louisiana was expected to consume triple the amount of electricity annually that the City of New…",
+      "url": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids"
     },
     {
       "scope": "world",
@@ -454,9 +454,9 @@ window.CATEGORY_NEWS = {
       "scope": "world",
       "source": "The Verge",
       "time": "৩০ ডিসেম্বর",
-      "title": "The year AI hacked it all",
-      "summary": "2026 was the year of fibermaxxing, Robert Pattinson's omnipresence, and the Knicks' historic championship run. It was also, undoubtedly, the year of AI…",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic"
+      "title": "Google’s Gemini AI code breach is being investigated by the FBI",
+      "summary": "The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models. Citing \"a…",
+      "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi"
     },
     {
       "scope": "world",
@@ -470,9 +470,9 @@ window.CATEGORY_NEWS = {
       "scope": "world",
       "source": "The Verge",
       "time": "৩০ ডিসেম্বর",
-      "title": "Google pulls yet another Pixel AI feature that it hyped at launch",
-      "summary": "After making its debut on the Pixel 10 last year, Google is now scrapping the Camera Coach feature that's designed to help you take better photos. In an email…",
-      "url": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature"
+      "title": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
+      "summary": "Neoclouds, the companies that buy Nvidia chips and rent the compute to companies developing and running AI models, are poised for a tumultuous 2027. The…",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing"
     },
     {
       "scope": "world",
@@ -486,9 +486,9 @@ window.CATEGORY_NEWS = {
       "scope": "world",
       "source": "The Verge",
       "time": "৩০ ডিসেম্বর",
-      "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
-      "summary": "Alexandr Wang, Meta's 29-year-old AI chief, told a room of startup founders at a private event this year that the AI his company and others are developing…",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording"
+      "title": "The year AI hacked it all",
+      "summary": "2026 was the year of fibermaxxing, Robert Pattinson's omnipresence, and the Knicks' historic championship run. It was also, undoubtedly, the year of AI…",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic"
     }
   ]
 };
@@ -497,7 +497,7 @@ window.FALLBACK_GITHUB_REPOS = [
   {
     "name": "PycKamil/skyfall",
     "lang": "Swift",
-    "stars": "3.4k",
+    "stars": "3.5k",
     "desc": "A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understands your screen and proposes actions without sending d",
     "url": "https://github.com/PycKamil/skyfall"
   },
@@ -532,23 +532,23 @@ window.FALLBACK_GITHUB_REPOS = [
   {
     "name": "gmidave/ai-motion-studio",
     "lang": "Shell",
-    "stars": "749",
+    "stars": "756",
     "desc": "all-in-one AI motion graphics & 3D studio toolkit; 38 open-source video, 3D, CAD, voice & audio tools wired for coding agents. By @GMIDave",
     "url": "https://github.com/gmidave/ai-motion-studio"
   },
   {
-    "name": "hawerjamon/gpt-pojia",
-    "lang": "Python",
-    "stars": "593",
-    "desc": "GPT破甲 — 面向 GPT 系列的 Codex 破甲提示词与测试包：多版本提示词（gpt-5.6 ~ gpt-6.3）、probes 探针、单元测试。",
-    "url": "https://github.com/hawerjamon/gpt-pojia"
-  },
-  {
     "name": "kyegomez/Open-Neon",
     "lang": "Python",
-    "stars": "577",
+    "stars": "593",
     "desc": "A single-file PyTorch implementation of an open, research-oriented Gemini 4 Neon-inspired architecture, combining a Sparse Mixture-of-Expert",
     "url": "https://github.com/kyegomez/Open-Neon"
+  },
+  {
+    "name": "hawerjamon/gpt-pojia",
+    "lang": "Python",
+    "stars": "592",
+    "desc": "GPT破甲 — 面向 GPT 系列的 Codex 破甲提示词与测试包：多版本提示词（gpt-5.6 ~ gpt-6.3）、probes 探针、单元测试。",
+    "url": "https://github.com/hawerjamon/gpt-pojia"
   },
   {
     "name": "binkljinokef/strix",
