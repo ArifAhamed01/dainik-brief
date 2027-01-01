@@ -1,7 +1,31 @@
-// Auto-updated by GitHub Actions on 2027-01-01 17:38 UTC
+// Auto-updated by GitHub Actions on 2027-01-01 23:55 UTC
 
 window.CATEGORY_NEWS = {
   "বাংলাদেশ": [
+    {
+      "scope": "local",
+      "source": "BBC বাংলা",
+      "time": "২ জানুয়ারি",
+      "title": "গোপালগঞ্জে যৌথবাহিনী-আওয়ামী লীগ সংঘর্ষে নিহত ছয়, ১৪৪ ধারা জারি",
+      "summary": "বাংলাদেশের গোপালগঞ্জের টুঙ্গিপাড়া উপজেলায় কার্যক্রম নিষিদ্ধ আওয়ামী লীগের নেতা-কর্মীদের সাথে যৌথ বাহিনীর সদস্যদের সংঘর্ষ হয়েছে। এতে গুলিবিদ্ধ হয়ে একজন নিহত…",
+      "url": "https://www.bbc.com/bengali/articles/crwyy67lde4do?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "scope": "local",
+      "source": "প্রথম আলো",
+      "time": "২ জানুয়ারি",
+      "title": "কৃষিগুচ্ছের ভর্তি পরীক্ষায় ডিভাইসে জালিয়াতির পরিকল্পনা, হোতাসহ গ্রেপ্তার ২",
+      "summary": "জিজ্ঞাসাবাদে ডিভাইস সরবরাহকারী সিন্ডিকেট সম্পর্কে গুরুত্বপূর্ণ তথ্য পাওয়া গেছে বলে জানিয়েছে ডিবি। এ ঘটনায় গ্রেপ্তার ব্যক্তিদের বিরুদ্ধে আইনি ব্যবস্থা নেওয়ার…",
+      "url": "https://www.prothomalo.com/bangladesh/crime/whnutf6l1i"
+    },
+    {
+      "scope": "local",
+      "source": "ঢাকা পোস্ট",
+      "time": "২ জানুয়ারি",
+      "title": "ইসরায়েলে আরও মিসাইল ছুড়ল ইরান",
+      "summary": "",
+      "url": "https://www.dhakapost.com/international/509751"
+    },
     {
       "scope": "local",
       "source": "BBC বাংলা",
@@ -13,18 +37,18 @@ window.CATEGORY_NEWS = {
     {
       "scope": "local",
       "source": "প্রথম আলো",
-      "time": "১ জানুয়ারি",
-      "title": "খালেদা জিয়াকে উৎসর্গ করে ‘মা’ গাইল শিরোনামহীন, চোখ ভিজল প্রধানমন্ত্রীর",
-      "summary": "মঞ্চে শিরোনামহীনের কণ্ঠে তখন ‘মা’। পেছনের বিশাল এলইডি পর্দায় ভেসে উঠছে মা ও ছেলের নানা স্মৃতির ছবি। কোনো ছবিতে ছোট্ট তারেক রহমানকে খাইয়ে দিচ্ছেন মা খালেদা…",
-      "url": "https://www.prothomalo.com/entertainment/song/6oh1uft20z"
+      "time": "২ জানুয়ারি",
+      "title": "এক দিনে ঢাকা কেন্দ্রীয় কারাগারের দুই বন্দীর মৃত্যু",
+      "summary": "ইমান আলী গত সোমবার অসুস্থ হয়ে হাসপাতালে ভর্তি হন। আর কবির শেখকে শুক্রবার অসুস্থ অবস্থায় হাসপাতালে নেওয়া হয়। দুজনই সেদিন মারা যান।",
+      "url": "https://www.prothomalo.com/bangladesh/capital/n0mqi2a9n8"
     },
     {
       "scope": "local",
       "source": "ঢাকা পোস্ট",
-      "time": "১ জানুয়ারি",
-      "title": "চাঁদপুরে শীতার্তদের মাঝে কম্বল ও মেধাবী শিক্ষার্থীদের পুরস্কার বিতরণ",
+      "time": "২ জানুয়ারি",
+      "title": "ইসরায়েলে ব্যালিস্টিক মিসাইল ছুড়ল ইরান",
       "summary": "",
-      "url": "https://www.dhakapost.com/country/509739"
+      "url": "https://www.dhakapost.com/international/509750"
     },
     {
       "scope": "local",
@@ -37,18 +61,18 @@ window.CATEGORY_NEWS = {
     {
       "scope": "local",
       "source": "প্রথম আলো",
-      "time": "১ জানুয়ারি",
-      "title": "কুমিল্লায় ভাগাড় থেকে যুবকের মরদেহ উদ্ধার, বাড়ি গোপালগঞ্জ",
-      "summary": "বৃহস্পতিবার রাতে মরদেহ উদ্ধারের প্রায় ১৬ ঘণ্টা পর আজ শুক্রবার বেলা দেড়টার দিকে আঙুলের ছাপের মাধ্যমে পরিচয় শনাক্ত করেছে পুলিশ।",
-      "url": "https://www.prothomalo.com/bangladesh/district/6pf0ruhsbm"
+      "time": "২ জানুয়ারি",
+      "title": "ডেমরায় মোটরসাইকেলে গাড়ির ধাক্কা, দুই যুবক নিহত",
+      "summary": "শুক্রবার রাত সাড়ে ১০টার দিকে ডেমরা থানার সুলতানা কামাল সেতুর পশ্চিম পাশে অজ্ঞাত একটি গাড়ি মোটরসাইকেলটিকে ধাক্কা দেয়। এতে মোটরসাইকেলে থাকা তিনজন গুরুতর আহত হন।",
+      "url": "https://www.prothomalo.com/bangladesh/capital/8whrlcfy87"
     },
     {
       "scope": "local",
       "source": "ঢাকা পোস্ট",
-      "time": "১ জানুয়ারি",
-      "title": "ট্রাম্পকে নববর্ষের শুভেচ্ছা জানালেন তারেক রহমান",
+      "time": "২ জানুয়ারি",
+      "title": "ইরানের পাল্টা হামলার শঙ্কায় ইসরায়েলজুড়ে বাজছে সাইরেন",
       "summary": "",
-      "url": "https://www.dhakapost.com/national/509738"
+      "url": "https://www.dhakapost.com/international/509749"
     },
     {
       "scope": "local",
@@ -61,61 +85,21 @@ window.CATEGORY_NEWS = {
     {
       "scope": "local",
       "source": "প্রথম আলো",
-      "time": "১ জানুয়ারি",
-      "title": "পুলিশের অভিযানে ৬১০, গোপালগঞ্জ-ফরিদপুরে যৌথ বাহিনীর অভিযানে গ্রেপ্তার ২৯",
-      "summary": "ঢাকাসহ সারা দেশে গত ২৪ ঘণ্টায় আইনশৃঙ্খলা রক্ষাকারী বাহিনীর অভিযানে কার্যক্রম নিষিদ্ধ আওয়ামী লীগ এবং এর অঙ্গ ও সহযোগী সংগঠনের ৬৩৯ জনকে গ্রেপ্তার করা হয়েছে। এর…",
-      "url": "https://www.prothomalo.com/bangladesh/gfqjpehycr"
+      "time": "২ জানুয়ারি",
+      "title": "ক্যান্টনমেন্টে ট্রেনের ধাক্কায় কুরিয়ার কর্মী নিহত",
+      "summary": "স্থানীয় লোকজন হারুনকে উদ্ধার করে কুর্মিটোলা জেনারেল হাসপাতালে নেন। পরে বিকেল সোয়া চারটার দিকে ঢাকা মেডিকেল কলেজ হাসপাতালে নেওয়া হলে চিকিৎসক তাঁকে মৃত ঘোষণা…",
+      "url": "https://www.prothomalo.com/bangladesh/capital/u9dapvyr7c"
     },
     {
       "scope": "local",
       "source": "ঢাকা পোস্ট",
-      "time": "১ জানুয়ারি",
-      "title": "ঢাকায় ফিরলেন পররাষ্ট্রমন্ত্রী খলিলুর রহমান",
+      "time": "২ জানুয়ারি",
+      "title": "ইরানের সুপ্রিম লিডার মোজতবা খামেনিকে লক্ষ্য করে হামলা",
       "summary": "",
-      "url": "https://www.dhakapost.com/national/509737"
-    },
-    {
-      "scope": "local",
-      "source": "BBC বাংলা",
-      "time": "১ জানুয়ারি",
-      "title": "এমন কোনো খাবার আছে যা মেজাজ ভালো রাখতে পারে?",
-      "summary": "আমাদের মন এবং পরিপাকতন্ত্রের মধ্যে একটি গভীর সংযোগ রয়েছে - তাহলে সঠিক খাবার কি আমাদের মানসিক স্বাস্থ্যের উন্নতি ঘটাতে পারে?",
-      "url": "https://www.bbc.com/bengali/articles/cmlyyv4kqjl2o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "scope": "local",
-      "source": "প্রথম আলো",
-      "time": "১ জানুয়ারি",
-      "title": "মা-বাবার মাঝখানে ছোট্ট জিবরান, নজর কাড়ল জেমসের পারিবারিক ছবি",
-      "summary": "ফিরছে অ্যালেন স্বপন ও ‘ঊনলৌকিক’, সঙ্গে তিন সিনেমা। মা-বাবার মাঝখানে ছোট্ট জিবরান, নজর কাড়ল জেমসের পারিবারিক ছবি। বিস্তারিত ভিডিওতে...",
-      "url": "https://www.prothomalo.com/video/entertainment/vfrom8mikb"
-    },
-    {
-      "scope": "local",
-      "source": "ঢাকা পোস্ট",
-      "time": "১ জানুয়ারি",
-      "title": "গোপালগঞ্জে ১৪৪ ধারা জারি",
-      "summary": "",
-      "url": "https://www.dhakapost.com/country/509736"
+      "url": "https://www.dhakapost.com/international/509748"
     }
   ],
   "আন্তর্জাতিক": [
-    {
-      "scope": "world",
-      "source": "BBC World",
-      "time": "১ জানুয়ারি",
-      "title": "Raúl Castro says Cuba will 'overcome obstacles' as Trump says Castros could leave country",
-      "summary": "President Trump says he expects the Castro family \"would be leaving\" Cuba and \"all options\" remain on the table.",
-      "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "scope": "world",
-      "source": "Al Jazeera",
-      "time": "১ জানুয়ারি",
-      "title": "New Year floods and landslides hit Indonesia",
-      "summary": "Floods and landslides have affected at least six provinces in Indonesia, with at least five people killed",
-      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/new-year-floods-and-landslides-hit-indonesia?traffic_source=rss"
-    },
     {
       "scope": "world",
       "source": "BBC World",
@@ -127,26 +111,58 @@ window.CATEGORY_NEWS = {
     {
       "scope": "world",
       "source": "Al Jazeera",
-      "time": "১ জানুয়ারি",
-      "title": "Two Palestinian children injured during Israeli settler attack in West Bank",
-      "summary": "Palestine Red Crescent Society says small children sustained injuries after being pepper-sprayed by Israeli settlers.",
-      "url": "https://www.aljazeera.com/news/2027/1/1/two-palestinian-children-injured-during-israeli-settler-attack-in-west-bank?traffic_source=rss"
+      "time": "২ জানুয়ারি",
+      "title": "Missile alerts issued across Ukraine after New Year ceasefire ends",
+      "summary": "Both Russia and Ukraine have accused each other of thousands of violations of the US-brokered ceasefire.",
+      "url": "https://www.aljazeera.com/news/2027/1/1/missile-alerts-issued-across-ukraine-after-new-year-ceasefire-ends?traffic_source=rss"
     },
     {
       "scope": "world",
       "source": "BBC World",
       "time": "১ জানুয়ারি",
-      "title": "Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say",
+      "title": "Inside Havana shipyard targeted by US strikes",
+      "summary": "BBC correspondent Will Grant sees inside the destroyed Cuban military facility and naval shipyard, days after a US strike.",
+      "url": "https://www.bbc.co.uk/news/videos/c6pww7z5782ko?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "scope": "world",
+      "source": "Al Jazeera",
+      "time": "২ জানুয়ারি",
+      "title": "Celebration and fear collide on Cuba’s revolutionary anniversary",
+      "summary": "Cubans mark the anniversary of the 1959 revolution amid economic hardship, US sanctions and fears of further attacks.",
+      "url": "https://www.aljazeera.com/news/2027/1/1/celebration-and-fear-collide-on-cubas-revolutionary-anniversary?traffic_source=rss"
+    },
+    {
+      "scope": "world",
+      "source": "BBC World",
+      "time": "২ জানুয়ারি",
+      "title": "Cuba says drones targeted in US strikes were for 'defensive' use",
+      "summary": "The head of the military complex said it housed up to 30 aerial and 50 naval drones, none of which were intended for offensive use.",
+      "url": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "scope": "world",
+      "source": "Al Jazeera",
+      "time": "২ জানুয়ারি",
+      "title": "Blasts heard in Tehran, Mashhad and other Iranian cities",
+      "summary": "Dozens of Israeli warplanes have taken off from their bases in northern Israel, Al Jazeera correspondents say.",
+      "url": "https://www.aljazeera.com/news/2027/1/1/explosions-heard-in-tehran-mashhad-and-other-iranian-cities?traffic_source=rss"
+    },
+    {
+      "scope": "world",
+      "source": "BBC World",
+      "time": "২ জানুয়ারি",
+      "title": "Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say",
       "summary": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
       "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss"
     },
     {
       "scope": "world",
       "source": "Al Jazeera",
-      "time": "১ জানুয়ারি",
-      "title": "Israeli tanks advance in southern Syria on first day of 2027",
-      "summary": "Israeli tanks advanced into the Wadi al-Raqad area of Daraa on the first day of 2027",
-      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/israeli-tanks-advance-in-southern-syria-on-first-day-of-2027?traffic_source=rss"
+      "time": "২ জানুয়ারি",
+      "title": "UK migrant crossings fall to lowest level in six years in 2026",
+      "summary": "About 25,600 people crossed in small boats, 38 percent fewer than in 2025, as smugglers use larger boats and new routes.",
+      "url": "https://www.aljazeera.com/news/2027/1/1/uk-migrant-crossings-fall-to-lowest-level-in-six-years-in-2026?traffic_source=rss"
     },
     {
       "scope": "world",
@@ -159,42 +175,26 @@ window.CATEGORY_NEWS = {
     {
       "scope": "world",
       "source": "Al Jazeera",
-      "time": "১ জানুয়ারি",
-      "title": "Chinese astronauts ring in 2027 from orbit",
-      "summary": "China’s three astronauts aboard the Tiangong Space Station welcomed 2027 from 400km above Earth.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/chinese-astronauts-ring-in-2027-from-orbit?traffic_source=rss"
+      "time": "২ জানুয়ারি",
+      "title": "Did Iran supply Cuba with drones? What we know about US claims",
+      "summary": "The claims linking Iran to a Cuban drone programme date back to a July 2025 State Department report.",
+      "url": "https://www.aljazeera.com/news-analysis/2027/1/1/did-iran-supply-cuba-with-drones-what-we-know-about-us-claims?traffic_source=rss"
     },
     {
       "scope": "world",
       "source": "BBC World",
-      "time": "১ জানুয়ারি",
-      "title": "In pictures: World rings in new year with spectacular celebrations",
-      "summary": "People around the world ushered in 2027 with a riot of colour - see some of the best pictures.",
-      "url": "https://www.bbc.co.uk/news/articles/crgjj845g0ewo?at_medium=RSS&at_campaign=rss"
+      "time": "২ জানুয়ারি",
+      "title": "Burnham urged alternative to Iran strikes in Trump call, No 10 says",
+      "summary": "BBC News has been told British bases were not used in the US strikes on Friday evening.",
+      "url": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss"
     },
     {
       "scope": "world",
       "source": "Al Jazeera",
-      "time": "১ জানুয়ারি",
-      "title": "Franklin expedition wreck dives paused: What it means for the mystery",
-      "summary": "Canada has paused dives on the lost Arctic ships as storms and thinning ice threaten the wrecks.",
-      "url": "https://www.aljazeera.com/features/longform/2027/1/1/franklin-expedition-wreck-dives-paused-what-it-means-for-the-mystery?traffic_source=rss"
-    },
-    {
-      "scope": "world",
-      "source": "BBC World",
-      "time": "১ জানুয়ারি",
-      "title": "'Nothing imminent' planned against Iran, Trump says after reports he was weighing strikes",
-      "summary": "President Trump accuses Iran of \"misbehaving\" after Tehran said it was \"locked and loaded\" to confront any new aggression.",
-      "url": "https://www.bbc.co.uk/news/articles/ckeqqr4qwpv7o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "scope": "world",
-      "source": "Al Jazeera",
-      "time": "১ জানুয়ারি",
-      "title": "Lame-duck Trump and a Democrat Congress: What to watch in 2027 US politics",
-      "summary": "Al Jazeera examines what to expect in the year ahead as the US girds for a new era in politics and looks ahead to 2028.",
-      "url": "https://www.aljazeera.com/news/2027/1/1/lame-duck-trump-and-a-democrat-congress-what-to-watch-in-2027-us-politics?traffic_source=rss"
+      "time": "২ জানুয়ারি",
+      "title": "Several injured after truck explodes in New York",
+      "summary": "At least eight people have been injured, two seriously, after a box truck exploded in Manhattan on New Year’s Day.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/several-injured-after-truck-explodes-in-new-york?traffic_source=rss"
     }
   ],
   "অর্থনীতি": [
@@ -299,10 +299,74 @@ window.CATEGORY_NEWS = {
     {
       "scope": "world",
       "source": "BBC Sport",
-      "time": "১ জানুয়ারি",
-      "title": "Now not the time for Shaw and Maguire contract talks - Pochettino",
-      "summary": "Manchester United boss Mauricio Pochettino praises Harry Maguire and Luke Shaw, but says contract talks are not a priority at the moment.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c6geenzn487zo?at_medium=RSS&at_campaign=rss"
+      "time": "২ জানুয়ারি",
+      "title": "Moyes 'knows Everton DNA' - but can he stop their slump?",
+      "summary": "David Moyes warned Everton fans to be \"careful what you wish for\" earlier this week after they voiced their frustration at the club's recent poor run of form –…",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cv1jj5w51450o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "scope": "local",
+      "source": "The Daily Star",
+      "time": "২ জানুয়ারি",
+      "title": "No short-term fixes: Poch lays down January transfer terms",
+      "summary": "Mauricio Pochettino says any signings in the January transfer window must have a significant future at Manchester United as he fights to keep the club in the…",
+      "url": "https://www.thedailystar.net/sports/football/news/no-short-term-fixes-poch-lays-down-january-transfer-terms-4375401"
+    },
+    {
+      "scope": "world",
+      "source": "BBC Sport",
+      "time": "২ জানুয়ারি",
+      "title": "My family received death threats - Calvert-Lewin",
+      "summary": "Leeds United striker Dominic Calvert-Lewin says that his family received death threats when he left Everton in 2025.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/crgqq3ny2q4no?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "scope": "local",
+      "source": "The Daily Star",
+      "time": "২ জানুয়ারি",
+      "title": "Yamal set for Barcelona derby return",
+      "summary": "Barcelona coach Hansi Flick said on Friday that star winger Lamine Yamal has recovered from injury and could return for this weekend's derby against Espanyol.",
+      "url": "https://www.thedailystar.net/sports/football/news/yamal-set-barcelona-derby-return-4375396"
+    },
+    {
+      "scope": "world",
+      "source": "BBC Sport",
+      "time": "২ জানুয়ারি",
+      "title": "Littler to face Humphries in huge semi-final clash",
+      "summary": "Luke Littler beats Rob Cross to set-up huge semi-final with Luke Humphries at the World Darts Championship, with Ross Smith facing Ryan Joyce in the other tie.",
+      "url": "https://www.bbc.co.uk/sport/darts/articles/cqdjj9g7pgg3o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "scope": "local",
+      "source": "The Daily Star",
+      "time": "২ জানুয়ারি",
+      "title": "Free entry ends as D3 Trophy T20 moves to playoffs",
+      "summary": "Fans will have to pay to watch the ongoing D3 T20 Trophy playoffs after the Bangladesh Cricket Board (BCB) on Friday announced ticket prices for the remaining…",
+      "url": "https://www.thedailystar.net/sports/cricket/news/free-entry-ends-d3-trophy-t20-moves-playoffs-4375381"
+    },
+    {
+      "scope": "world",
+      "source": "BBC Sport",
+      "time": "২ জানুয়ারি",
+      "title": "Leeds beat struggling Everton to jump into top four",
+      "summary": "Dominic Calvert-Lewin scores against his former side as Leeds United cruise past struggling Everton to go fourth in the Premier League and pile more pressure…",
+      "url": "https://www.bbc.co.uk/sport/football/videos/cwkggnxm5n25o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "scope": "local",
+      "source": "The Daily Star",
+      "time": "২ জানুয়ারি",
+      "title": "Seven Rings cruise past Blue Star to top D3 T20 standings",
+      "summary": "Seven Rings secured top spot in the D3 Trophy T20 standings with an eight-wicket victory over Blue Star at the Sher-e-Bangla National Cricket Stadium on Friday.",
+      "url": "https://www.thedailystar.net/sports/cricket/news/seven-rings-cruise-past-blue-star-top-d3-t20-standings-4375376"
+    },
+    {
+      "scope": "world",
+      "source": "BBC Sport",
+      "time": "২ জানুয়ারি",
+      "title": "Key man Rice is Arsenal's 'thermostat', says Arteta",
+      "summary": "Arsenal manager Mikel Arteta says midfielder Declan Rice is the \"thermostat\" of the team.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cm200xdy25yzo?at_medium=RSS&at_campaign=rss"
     },
     {
       "scope": "local",
@@ -315,10 +379,10 @@ window.CATEGORY_NEWS = {
     {
       "scope": "world",
       "source": "BBC Sport",
-      "time": "১ জানুয়ারি",
-      "title": "Superb Smith dismantles Anderson to book Joyce semi-final",
-      "summary": "Ross Smith produces a superb display to beat Gary Anderson and make his first World Darts Championship semi-final, where he will face Ryan Joyce.",
-      "url": "https://www.bbc.co.uk/sport/darts/articles/cqdjj9g7pgg3o?at_medium=RSS&at_campaign=rss"
+      "time": "২ জানুয়ারি",
+      "title": "Brazilian striker Sales, 24, dies after suffering head injury in training",
+      "summary": "Brazilian striker Arthur Sales dies at the age of 24 after suffering a serious head injury during a training session last month.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cwm223yggr3no?at_medium=RSS&at_campaign=rss"
     },
     {
       "scope": "local",
@@ -327,73 +391,25 @@ window.CATEGORY_NEWS = {
       "title": "BCB sets aside December for BPL",
       "summary": "The Bangladesh Cricket Board (BCB) has set aside December as the window for the upcoming Bangladesh Premier League (BPL), a top board official confirmed to The…",
       "url": "https://www.thedailystar.net/sports/cricket/news/bcb-sets-aside-december-bpl-4375311"
-    },
-    {
-      "scope": "world",
-      "source": "BBC Sport",
-      "time": "১ জানুয়ারি",
-      "title": "Patterson-White can handle decider - Atkinson",
-      "summary": "Liam Patterson-White can handle the prospect of making his Test debut in England’s series decider against South Africa, says Gus Atkinson.",
-      "url": "https://www.bbc.co.uk/sport/cricket/articles/cqz00drllv9ro?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "scope": "local",
-      "source": "The Daily Star",
-      "time": "১ জানুয়ারি",
-      "title": "‘Cash is king’: Stokes backs PSL’s big-money overseas deals",
-      "summary": "Speaking on the ‘That’s Not Cricket’ podcast alongside former England teammate Mark Wood, Stokes acknowledged the frustration among Pakistani cricketers over…",
-      "url": "https://www.thedailystar.net/sports/cricket/news/cash-king-stokes-backs-psls-big-money-overseas-deals-4375301"
-    },
-    {
-      "scope": "world",
-      "source": "BBC Sport",
-      "time": "১ জানুয়ারি",
-      "title": "We discussed following legends - Maresca on Moyes chat",
-      "summary": "Manchester City manager Enzo Maresca says he spoke to Everton counterpart David Moyes about the challenge of succeeding a club legend , admitting it is \"very…",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c6r77zny7jd7o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "scope": "local",
-      "source": "The Daily Star",
-      "time": "১ জানুয়ারি",
-      "title": "Bangladesh Army sweep Federation Cup table tennis titles",
-      "summary": "Bangladesh Army clinched both the men’s and women’s titles at the Federation Cup Table Tennis Tournament on Friday, defeating Bangladesh Ansar by identical 3-1…",
-      "url": "https://www.thedailystar.net/sports/more-sports/news/bangladesh-army-sweep-federation-cup-table-tennis-titles-4375281"
-    },
-    {
-      "scope": "world",
-      "source": "BBC Sport",
-      "time": "১ জানুয়ারি",
-      "title": "Eyeing top six & facing relegation at same time - the Premiership paradox",
-      "summary": "New year, new hope and dreams, but the same enjoyably chaotic Scottish Premiership.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cmwyy7wlzd25o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "scope": "local",
-      "source": "The Daily Star",
-      "time": "১ জানুয়ারি",
-      "title": "Rishad strikes once, finishes unbeaten, but Hurricanes suffer fifth straight defeat",
-      "summary": "Rishad Hossain returned one for 29 and made four not out, but the Hobart Hurricanes slid to a fifth consecutive Big Bash League defeat on Friday, losing to…",
-      "url": "https://www.thedailystar.net/sports/cricket/news/rishad-strikes-once-finishes-unbeaten-hurricanes-suffer-fifth-straight-defeat-4375271"
-    },
-    {
-      "scope": "world",
-      "source": "BBC Sport",
-      "time": "১ জানুয়ারি",
-      "title": "The surprise contenders in Europe's top leagues",
-      "summary": "Lazio, Paris FC, Bayer Leverkusen and Sevilla are hunting titles or Champions League places, but some would say they are overperformers. Will they keep it…",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cw200zp08yl3o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "scope": "local",
-      "source": "The Daily Star",
-      "time": "১ জানুয়ারি",
-      "title": "'He wasn't too happy': Haaland reveals Beckham's reaction to Man City shirt gift",
-      "summary": "The Norwegian striker shared the story on his YouTube channel, explaining how he and Beckham exchanged presents while filming together.",
-      "url": "https://www.thedailystar.net/sports/football/news/he-wasnt-too-happy-haaland-reveals-beckhams-reaction-man-city-shirt-gift-4375256"
     }
   ],
   "প্রযুক্তি ও এআই": [
+    {
+      "scope": "world",
+      "source": "TechCrunch AI",
+      "time": "২ জানুয়ারি",
+      "title": "How to regain control of your feed if you’re sticking with social media",
+      "summary": "Quitting social media is easier said than done. But, if you're tired of your feeds and aren't ready to give up social media altogether, you can take steps to…",
+      "url": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/"
+    },
+    {
+      "scope": "world",
+      "source": "The Verge",
+      "time": "২ জানুয়ারি",
+      "title": "Plaud says a hacker may have accessed your private recordings and conversations",
+      "summary": "Has someone ever recorded you with a Plaud AI voice recorder? It's possible that a hacker now has a complete recording, transcription, and / or AI summary of…",
+      "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder"
+    },
     {
       "scope": "world",
       "source": "TechCrunch AI",
@@ -473,22 +489,6 @@ window.CATEGORY_NEWS = {
       "title": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
       "summary": "Neoclouds, the companies that buy Nvidia chips and rent the compute to companies developing and running AI models, are poised for a tumultuous 2027. The…",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing"
-    },
-    {
-      "scope": "world",
-      "source": "TechCrunch AI",
-      "time": "৩০ ডিসেম্বর",
-      "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
-      "summary": "XPeng founder and CEO He Xiaopeng told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business…",
-      "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/"
-    },
-    {
-      "scope": "world",
-      "source": "The Verge",
-      "time": "৩০ ডিসেম্বর",
-      "title": "The year AI hacked it all",
-      "summary": "2026 was the year of fibermaxxing, Robert Pattinson's omnipresence, and the Knicks' historic championship run. It was also, undoubtedly, the year of AI…",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic"
     }
   ]
 };
@@ -504,7 +504,7 @@ window.FALLBACK_GITHUB_REPOS = [
   {
     "name": "erkamyaman/sleepytoken",
     "lang": "Rust",
-    "stars": "3.0k",
+    "stars": "3.1k",
     "desc": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.",
     "url": "https://github.com/erkamyaman/sleepytoken"
   },
@@ -532,21 +532,21 @@ window.FALLBACK_GITHUB_REPOS = [
   {
     "name": "gmidave/ai-motion-studio",
     "lang": "Shell",
-    "stars": "756",
+    "stars": "760",
     "desc": "all-in-one AI motion graphics & 3D studio toolkit; 38 open-source video, 3D, CAD, voice & audio tools wired for coding agents. By @GMIDave",
     "url": "https://github.com/gmidave/ai-motion-studio"
   },
   {
     "name": "kyegomez/Open-Neon",
     "lang": "Python",
-    "stars": "593",
+    "stars": "597",
     "desc": "A single-file PyTorch implementation of an open, research-oriented Gemini 4 Neon-inspired architecture, combining a Sparse Mixture-of-Expert",
     "url": "https://github.com/kyegomez/Open-Neon"
   },
   {
     "name": "hawerjamon/gpt-pojia",
     "lang": "Python",
-    "stars": "592",
+    "stars": "594",
     "desc": "GPT破甲 — 面向 GPT 系列的 Codex 破甲提示词与测试包：多版本提示词（gpt-5.6 ~ gpt-6.3）、probes 探针、单元测试。",
     "url": "https://github.com/hawerjamon/gpt-pojia"
   },
@@ -560,7 +560,7 @@ window.FALLBACK_GITHUB_REPOS = [
   {
     "name": "CyberTofue/Superintelligence-1",
     "lang": "Python",
-    "stars": "440",
+    "stars": "441",
     "desc": "Superintelligence 1: 72.9M SOTA frontier reasoning language model",
     "url": "https://github.com/CyberTofue/Superintelligence-1"
   }
