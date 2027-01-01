@@ -1,105 +1,121 @@
-// Auto-updated by GitHub Actions on 2026-12-31 23:47 UTC
+// Auto-updated by GitHub Actions on 2027-01-01 07:24 UTC
 
 window.CATEGORY_NEWS = {
   "বাংলাদেশ": [
     {
       "scope": "local",
       "source": "BBC বাংলা",
+      "time": "১ জানুয়ারি",
+      "title": "কানাডার গাড়ির ওপর কেন শুল্ক বাড়ালেন ট্রাম্প?",
+      "summary": "কানাডায় তৈরি যানবাহনের ওপর যুক্তরাষ্ট্রের নতুন করে ১০ শতাংশ শুল্ক বৃদ্ধির পর প্রতিবেশী দুই দেশের মধ্যে বাণিজ্যযুদ্ধ আরও তীব্র হওয়ার ইঙ্গিত মিলেছে। এই সিদ্ধান্ত…",
+      "url": "https://www.bbc.com/bengali/articles/c64gg9nl25g7o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "scope": "local",
+      "source": "প্রথম আলো",
+      "time": "১ জানুয়ারি",
+      "title": "সবার আগে প্রয়োজন আস্থা ও নিশ্চয়তা",
+      "summary": "নতুন বছরে দেশের ব্যবসা-বাণিজ্যের পরিবেশ উন্নয়নে দুটি বিষয়ে গুরুত্ব দেওয়া প্রয়োজন। একটি হলো সুশাসন, অন্যটি নীতির ধারাবাহিকতা। এর সঙ্গে রাজনৈতিক স্থিতিশীলতাও…",
+      "url": "https://www.prothomalo.com/business/economics/wylcr0rhio"
+    },
+    {
+      "scope": "local",
+      "source": "ঢাকা পোস্ট",
+      "time": "১ জানুয়ারি",
+      "title": "সর্বোচ্চ উইকেট পাওয়া ইয়াসিনের মুখে ডি থ্রি’র প্রশংসা, চালু রাখার দাবি",
+      "summary": "",
+      "url": "https://www.dhakapost.com/sports/509630"
+    },
+    {
+      "scope": "local",
+      "source": "BBC বাংলা",
+      "time": "১ জানুয়ারি",
+      "title": "পত্রিকা: 'দিল্লির সঙ্গে টানাপোড়েনের মাঝে নতুন বন্ধু বাড়াচ্ছে ঢাকা'",
+      "summary": "শুধু একটি দেশের ওপর নির্ভর না করে বিশ্বের অন্যান্য দেশের সঙ্গেও সম্পর্ক বাড়াচ্ছে বাংলাদেশ; গোপালগঞ্জ হয়ে ১১ জেলার যান চলাচল স্বাভাবিক হয়েছে; রাঙ্গামাটিতে…",
+      "url": "https://www.bbc.com/bengali/articles/cm5yy4nx2lngo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "scope": "local",
+      "source": "প্রথম আলো",
+      "time": "১ জানুয়ারি",
+      "title": "নাবিল মুহতাসিমের গল্প—মন-জানালা",
+      "summary": "মাথা ওপর–নিচ করলেন ডাক্তার তৈয়ব। উনি কে আমি জানি, উনিও জানেন আমি কে আর কী জন্য এসেছি। তবু আনুষ্ঠানিকতা সেরে নেওয়া হলো",
+      "url": "https://www.kishoralo.com/feature/ul8zqvjbmw"
+    },
+    {
+      "scope": "local",
+      "source": "ঢাকা পোস্ট",
+      "time": "১ জানুয়ারি",
+      "title": "নতুন বছরের শুরুতে ভূমিকম্পে কাঁপল রংপুর",
+      "summary": "",
+      "url": "https://www.dhakapost.com/country/509629"
+    },
+    {
+      "scope": "local",
+      "source": "BBC বাংলা",
+      "time": "১ জানুয়ারি",
+      "title": "করাচির রাম বাগ যেভাবে হয়ে উঠল আরাম বাগ",
+      "summary": "পাকিস্তানের করাচির ব্যস্ত ও বিখ্যাত এলাকাগুলোর মধ্যে অন্যতম আরাম বাগ। স্থানীয় এক বাগান থেকেই এলাকার এই না নামকরণ। তবে একসময় এই এলাকার নাম ছিল রাম বাগ।",
+      "url": "https://www.bbc.com/bengali/articles/cmlyyvr2zkgyo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "scope": "local",
+      "source": "প্রথম আলো",
+      "time": "১ জানুয়ারি",
+      "title": "আলোর উৎসবে নতুন বছরকে বরণ",
+      "summary": "বিশ্বজুড়ে নানা আয়োজনে ২০২৭ সালকে স্বাগত জানানো হয়েছে। আতশবাজির ঝলকানি, আলোকসজ্জা, সংগীত আর বর্ণিল উৎসবে নতুন বছরকে বরণ করে নেওয়া হয় বিভিন্ন দেশে। অস্ট্রেলিয়ার…",
+      "url": "https://www.prothomalo.com/photo/international/z324j44w73"
+    },
+    {
+      "scope": "local",
+      "source": "ঢাকা পোস্ট",
+      "time": "১ জানুয়ারি",
+      "title": "আতশবাজির ঝলকানিতে ২০২৭ সালকে স্বাগত জানাল প্যারিস",
+      "summary": "",
+      "url": "https://www.dhakapost.com/probash/509628"
+    },
+    {
+      "scope": "local",
+      "source": "BBC বাংলা",
       "time": "",
-      "title": "আতশবাজি, ঘণ্টা, ড্রোন শো: বর্ণিল আয়োজনে নতুন বছরকে বরণ করছে বিশ্ব",
+      "title": "আতশবাজি, ঘণ্টা, ড্রোন শো: বর্ণিল আয়োজনে নতুন বছরকে বরণ করলো বিশ্ব",
       "summary": "বিশ্বের বিভিন্ন অঞ্চল ইংরেজি নতুন বছর ২০২৭ সালকে স্বাগত জানাচ্ছে নানা আয়োজনে। অন্যান্য অঞ্চলের তুলনায় বেশ কয়েক ঘণ্টা আগে নতুন বছরকে স্বাগত জানিয়েছেন প্রশান্ত…",
       "url": "https://www.bbc.co.uk/bengali/live/cm622xl2j9l4t?at_medium=RSS&at_campaign=rss"
     },
     {
       "scope": "local",
       "source": "প্রথম আলো",
-      "time": "১৫ এপ্রিল",
-      "title": "নতুন বছর উদ্‌যাপনের অদ্ভুত সব রীতি!",
-      "summary": "নতুন বছরের প্রথম প্রহরে হাতে একটি স্যুটকেস নিয়ে নিজ এলাকার অলিগলি ধরে হেঁটে বেড়ানো। এর মাধ্যমে তারা আশা করে, নতুন বছরে যেন তারা অনেক ভ্রমণ করতে পারে।",
-      "url": "https://www.kishoralo.com/feature/l6v9zpd619"
+      "time": "১ জানুয়ারি",
+      "title": "পদ্মা ব্যাংক কীভাবে ডুবল",
+      "summary": "পদ্মা ব্যাংক কীভাবে ডুবল",
+      "url": "https://www.prothomalo.com/business/bank/pdmaa-byaank-kiibhaabe-ddubl"
     },
     {
       "scope": "local",
       "source": "ঢাকা পোস্ট",
       "time": "১ জানুয়ারি",
-      "title": "সহোদর কোটায় ভর্তির সুযোগ মেলেনি, ইউএনওর হস্তক্ষেপে ভর্তি হলো শিক্ষার্থী",
+      "title": "মেহেরপুরে ভয়াবহ আগুনে পুড়ল ১৪ দোকান",
       "summary": "",
-      "url": "https://www.dhakapost.com/country/509567"
-    },
-    {
-      "scope": "local",
-      "source": "BBC বাংলা",
-      "time": "৩১ ডিসেম্বর",
-      "title": "দিল্লিকে এখন ঢাকা কীভাবে দেখছে?",
-      "summary": "বাংলাদেশের ক্ষমতাচ্যুত প্রধানমন্ত্রী শেখ হাসিনা সীমান্তের শূন্যরেখা পর্যন্ত যে আসতে পেরেছিলেন, সেই ঘটনার প্রেক্ষাপটে ভারতের প্রতি বাংলাদেশের সন্দেহ-অবিশ্বাস…",
-      "url": "https://www.bbc.com/bengali/articles/c6eqqrnxj2ddo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "scope": "local",
-      "source": "প্রথম আলো",
-      "time": "১ জানুয়ারি",
-      "title": "ভারতের অঙ্গরাজ্য হওয়ার জন্য দেশ স্বাধীন করিনি: আবদুস সালাম",
-      "summary": "তিনি বলেছেন, বাংলাদেশের এক ইঞ্চি জমির মর্যাদা রক্ষায় প্রয়োজনে জীবন দিতে হবে, তবু আপস করা যাবে না।",
-      "url": "https://www.prothomalo.com/politics/r90m8n1dpx"
-    },
-    {
-      "scope": "local",
-      "source": "ঢাকা পোস্ট",
-      "time": "১ জানুয়ারি",
-      "title": "এসআই বাবলা হত্যা : চার দিন পর মামলা, আসামি ১২০ জন",
-      "summary": "",
-      "url": "https://www.dhakapost.com/country/509566"
-    },
-    {
-      "scope": "local",
-      "source": "BBC বাংলা",
-      "time": "৩১ ডিসেম্বর",
-      "title": "সেনা মোতায়েন, অভিযান: গোপালগঞ্জসহ দক্ষিণাঞ্চলের পরিস্থিতি এখন কেমন?",
-      "summary": "বাংলাদেশের ক্ষমতাচ্যুত সাবেক প্রধানমন্ত্রী শেখ হাসিনার দেশে ফেরার চেষ্টা ঘিরে কয়েক দিনের সংঘাতের পর বাংলাদেশের দক্ষিণ ও দক্ষিণাঞ্চলের জেলাগুলোতে এখন কী অবস্থা,…",
-      "url": "https://www.bbc.com/bengali/articles/cqkggxzlnr86o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "scope": "local",
-      "source": "প্রথম আলো",
-      "time": "১ জানুয়ারি",
-      "title": "ঢাকা বিশ্ববিদ্যালয়ের হলে ঝুলন্ত অবস্থায় শিক্ষার্থীকে উদ্ধার, হাসপাতালে নেওয়ার পর মৃত ঘোষণা",
-      "summary": "ওই শিক্ষার্থীর নাম মেহেদী হাসান। তিনি বিশ্ববিদ্যালয়ের ম্যানেজমেন্ট বিভাগের ২০২০-২১ শিক্ষাবর্ষের শিক্ষার্থী। তাঁর বাড়ি গোপালগঞ্জ জেলার মুকসুদপুর এলাকায়। তবে…",
-      "url": "https://www.prothomalo.com/bangladesh/capital/88310quw9k"
-    },
-    {
-      "scope": "local",
-      "source": "ঢাকা পোস্ট",
-      "time": "১ জানুয়ারি",
-      "title": "বুর্জ খলিফার আতশবাজি, ড্রোন শো ও সার্কাসে ২০২৭ সালকে বরণ করল দুবাই",
-      "summary": "",
-      "url": "https://www.dhakapost.com/probash/509565"
-    },
-    {
-      "scope": "local",
-      "source": "BBC বাংলা",
-      "time": "৩১ ডিসেম্বর",
-      "title": "বছরের আলোচিত ১০টি আন্তর্জাতিক খবর",
-      "summary": "আন্তর্জাতিক দিক থেকে ২০২৬ সাল ছিল অনেক ঘটনাবহুল। বছরটি ছিল বিশ্বের অনেক হিসেব নিকেশ পাল্টে দেওয়ার মতো। তেমন ১০টি আলোচিত ঘটনা কী ছিল?",
-      "url": "https://www.bbc.com/bengali/articles/cqvggxzrjg7lo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "scope": "local",
-      "source": "প্রথম আলো",
-      "time": "১ জানুয়ারি",
-      "title": "গোপালগঞ্জ হয়ে ১১ জেলার যান চলাচল স্বাভাবিক, ফিরছে স্বস্তি",
-      "summary": "সেনাবাহিনীসহ যৌথ বাহিনীর টহল–অভিযান। খুলছে দোকানপাট। টানা ১১ দিনের অবরোধের পর সচল হয়েছে ঢাকা–বরিশাল মহাসড়কের টেকেরহাট অংশ।",
-      "url": "https://www.prothomalo.com/bangladesh/m5zs22efci"
-    },
-    {
-      "scope": "local",
-      "source": "ঢাকা পোস্ট",
-      "time": "১ জানুয়ারি",
-      "title": "শিক্ষার্থীদের জন্য সুখবর, আবারও শুরু হচ্ছে উপবৃত্তির আবেদন",
-      "summary": "",
-      "url": "https://www.dhakapost.com/national/509564"
+      "url": "https://www.dhakapost.com/country/509627"
     }
   ],
   "আন্তর্জাতিক": [
+    {
+      "scope": "world",
+      "source": "BBC World",
+      "time": "১ জানুয়ারি",
+      "title": "At least 60 dead after avalanche buries Kashmir village",
+      "summary": "The recovery of bodies \"is proving difficult\" because of extreme weather conditions, a minister has said.",
+      "url": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "scope": "world",
+      "source": "Al Jazeera",
+      "time": "১ জানুয়ারি",
+      "title": "Hezbollah supporters protest disarmament on New Year’s Eve in Beirut",
+      "summary": "Hezbollah supporters blocked major roads across Beirut and its southern suburbs.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/hezbollah-supporters-protest-disarmament-on-new-years-eve-in-beirut?traffic_source=rss"
+    },
     {
       "scope": "world",
       "source": "BBC World",
@@ -112,9 +128,9 @@ window.CATEGORY_NEWS = {
       "scope": "world",
       "source": "Al Jazeera",
       "time": "১ জানুয়ারি",
-      "title": "Trump taps EPA chief Lee Zeldin as acting US ambassador to United Nations",
-      "summary": "The appointment comes as Mike Waltz prepares to leave his UN post for a new role in the White House.",
-      "url": "https://www.aljazeera.com/news/2026/12/31/trump-taps-epa-chief-lee-zeldin-as-acting-us-ambassador-to-united-nations?traffic_source=rss"
+      "title": "JJ Gabriel, 16-year-old sensation, joins Real Madrid after Man United exit",
+      "summary": "Gabriel, tipped a future superstar, is expected to join Real Madrid's reserve team, which plays in the third division.",
+      "url": "https://www.aljazeera.com/sports/2027/1/1/jj-gabriel-manchester-united-real-madrid-transfer-sign-football?traffic_source=rss"
     },
     {
       "scope": "world",
@@ -128,9 +144,9 @@ window.CATEGORY_NEWS = {
       "scope": "world",
       "source": "Al Jazeera",
       "time": "১ জানুয়ারি",
-      "title": "UN Condemns drone strike that killed Al Jazeera cameraman in Sudan",
-      "summary": "UN spokesperson Stephane Dujarric condemned a drone strike on a hotel in Sudan that killed Al Jazeera cameraman",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/un-condemns-drone-strike-that-killed-al-jazeera-cameraman-in-sudan?traffic_source=rss"
+      "title": "Putin hails war effort as Russians wish for peace",
+      "summary": "Russian President Vladimir Putin has thanked the public for supporting the war in Ukraine and vowed victory.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/putin-hails-war-effort-as-russians-wish-for-peace?traffic_source=rss"
     },
     {
       "scope": "world",
@@ -144,67 +160,51 @@ window.CATEGORY_NEWS = {
       "scope": "world",
       "source": "Al Jazeera",
       "time": "১ জানুয়ারি",
-      "title": "Lula excludes former environment minister from new cabinet",
-      "summary": "The Brazilian president said environmentalist Marina Silva was 'tired', an assessment she disputes.",
-      "url": "https://www.aljazeera.com/news/2026/12/31/lula-excludes-former-environment-minister-from-new-cabinet?traffic_source=rss"
-    },
-    {
-      "scope": "world",
-      "source": "BBC World",
-      "time": "৩১ ডিসেম্বর",
-      "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
-      "summary": "Search and rescue operations are continuing after a massive avalanche struck a remote Kashmir valley.",
-      "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "scope": "world",
-      "source": "Al Jazeera",
-      "time": "১ জানুয়ারি",
-      "title": "Pakistan says 23 soldiers, 45 fighters killed in two provinces",
-      "summary": "Eighteen soldiers died in a drone attack on a security post in Balochistan near the Afghan border, military says.",
-      "url": "https://www.aljazeera.com/news/2026/12/31/pakistan-says-23-soldiers-45-fighters-killed-in-two-provinces?traffic_source=rss"
-    },
-    {
-      "scope": "world",
-      "source": "BBC World",
-      "time": "৩১ ডিসেম্বর",
-      "title": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
-      "summary": "Oil prices jump more than 6% on the reports that the US president discussed resuming major combat operations at a meeting on Wednesday.",
-      "url": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "scope": "world",
-      "source": "Al Jazeera",
-      "time": "১ জানুয়ারি",
-      "title": "Colombian president warns of ‘intensified offensive’ after new drone attack",
-      "summary": "President Abelardo de la Espriella said two soldiers were killed by an armed faction linked to FARC splinter group.",
-      "url": "https://www.aljazeera.com/news/2026/12/31/colombian-president-warns-of-intensified-offensive-after-new-drone-attack?traffic_source=rss"
+      "title": "Photos: World welcomes 2027 with fireworks, music and tradition",
+      "summary": "From Auckland and Sydney to Hong Kong, Istanbul, Berlin, London and New York, a spectacular start to the new year.",
+      "url": "https://www.aljazeera.com/gallery/2027/1/1/photos-world-welcomes-2027-with-fireworks-music-and-tradition?traffic_source=rss"
     },
     {
       "scope": "world",
       "source": "BBC World",
       "time": "১ জানুয়ারি",
-      "title": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
-      "summary": "The 48-hour truce appears to be largely holding despite claims of violations from both sides, as Ukraine says three people were killed in the first day.",
-      "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss"
+      "title": "Tornado hits LA as powerful storm upends California New Year celebrations",
+      "summary": "Southern California is bracing for continued excessive rainfall, high winds, and potential flooding.",
+      "url": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss"
     },
     {
       "scope": "world",
       "source": "Al Jazeera",
       "time": "১ জানুয়ারি",
-      "title": "Gurez avalanche in Kashmir region reported days after it struck",
-      "summary": "Rescue efforts continue in India-administered Kashmir’s Gurez valley after avalanches reportedly hit on December 27.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/31-12-quotable-zafar-kashmir-gurez-avalanche-rescue-challenges?traffic_source=rss"
+      "title": "Ukraine’s Zelenskyy urges country to stand strong against Russia",
+      "summary": "Ukraine President Volodymyr Zelenskyy urged Ukrainians to keep up the fight against Russia's invasion.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/ukraines-zelenskyy-urges-country-to-stand-strong-against-russia?traffic_source=rss"
+    },
+    {
+      "scope": "world",
+      "source": "BBC World",
+      "time": "১ জানুয়ারি",
+      "title": "Actor Kiefer Sutherland facing charges in alleged assault on Uber driver",
+      "summary": "Sutherland has previously denied the allegations, arguing he was acting in self-defence in the Hollywood incident.",
+      "url": "https://www.bbc.co.uk/news/articles/cmwyynz2qyvlo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "scope": "world",
+      "source": "Al Jazeera",
+      "time": "১ জানুয়ারি",
+      "title": "Tesla showcases humanoids amid growing fears over AI-related job losseds",
+      "summary": "Tesla showcases humanoid robots amid growing fears over AI-related job losses.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/tesla-showcases-humanoids-amid-growing-fears-over-ai-related-job-losseds?traffic_source=rss"
     }
   ],
   "অর্থনীতি": [
     {
       "scope": "world",
       "source": "BBC Business",
-      "time": "৩১ ডিসেম্বর",
-      "title": "Why has the US banned Chinese cars?",
-      "summary": "Are Chinese cars more advanced than those made in the US or do state subsidies make them cheaper?",
-      "url": "https://www.bbc.co.uk/news/articles/c6kgxrvmg0m7o?at_medium=RSS&at_campaign=rss"
+      "time": "১ জানুয়ারি",
+      "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+      "summary": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
+      "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss"
     },
     {
       "scope": "local",
@@ -218,9 +218,9 @@ window.CATEGORY_NEWS = {
       "scope": "world",
       "source": "BBC Business",
       "time": "৩১ ডিসেম্বর",
-      "title": "From Gucci to Lululemon: How a boss's blunder can hurt a business",
-      "summary": "Company leaders' ill-judged remarks can provoke a backlash which takes time to undo.",
-      "url": "https://www.bbc.co.uk/news/articles/cvj66889373do?at_medium=RSS&at_campaign=rss"
+      "title": "Why has the US banned Chinese cars?",
+      "summary": "Are Chinese cars more advanced than those made in the US or do state subsidies make them cheaper?",
+      "url": "https://www.bbc.co.uk/news/articles/c6kgxrvmg0m7o?at_medium=RSS&at_campaign=rss"
     },
     {
       "scope": "local",
@@ -234,9 +234,9 @@ window.CATEGORY_NEWS = {
       "scope": "world",
       "source": "BBC Business",
       "time": "৩১ ডিসেম্বর",
-      "title": "Household energy bills forecast to fall in spring - but by just 1%",
-      "summary": "Costs will remain high following a sharp rise in January, energy consultancy Cornwall Insight predicts.",
-      "url": "https://www.bbc.co.uk/news/articles/cr1eegddg6ewo?at_medium=RSS&at_campaign=rss"
+      "title": "From Gucci to Lululemon: How a boss's blunder can hurt a business",
+      "summary": "Company leaders' ill-judged remarks can provoke a backlash which takes time to undo.",
+      "url": "https://www.bbc.co.uk/news/articles/cvj66889373do?at_medium=RSS&at_campaign=rss"
     },
     {
       "scope": "local",
@@ -250,9 +250,9 @@ window.CATEGORY_NEWS = {
       "scope": "world",
       "source": "BBC Business",
       "time": "৩১ ডিসেম্বর",
-      "title": "Trump signs legislation to ban Chinese cars from US market",
-      "summary": "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs.",
-      "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss"
+      "title": "Household energy bills forecast to fall in spring - but by just 1%",
+      "summary": "Costs will remain high following a sharp rise in January, energy consultancy Cornwall Insight predicts.",
+      "url": "https://www.bbc.co.uk/news/articles/cr1eegddg6ewo?at_medium=RSS&at_campaign=rss"
     },
     {
       "scope": "local",
@@ -266,9 +266,9 @@ window.CATEGORY_NEWS = {
       "scope": "world",
       "source": "BBC Business",
       "time": "৩১ ডিসেম্বর",
-      "title": "Bet365 boss gets £276m payout but profits fall",
-      "summary": "The payout for Denise Coates, who founded the firm in 2000, comes as profits drop by about 50%.",
-      "url": "https://www.bbc.co.uk/news/articles/cw8rrgvepl5zo?at_medium=RSS&at_campaign=rss"
+      "title": "Trump signs legislation to ban Chinese cars from US market",
+      "summary": "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs.",
+      "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss"
     },
     {
       "scope": "local",
@@ -282,9 +282,9 @@ window.CATEGORY_NEWS = {
       "scope": "world",
       "source": "BBC Business",
       "time": "৩১ ডিসেম্বর",
-      "title": "Rising costs and fears of blackouts: Inside the battle to keep Britain's lights on",
-      "summary": "Questions are being raised about Britain's energy security and the system's increasing cost.",
-      "url": "https://www.bbc.co.uk/news/articles/cwz0kze7zxjmo?at_medium=RSS&at_campaign=rss"
+      "title": "Bet365 boss gets £276m payout but profits fall",
+      "summary": "The payout for Denise Coates, who founded the firm in 2000, comes as profits drop by about 50%.",
+      "url": "https://www.bbc.co.uk/news/articles/cw8rrgvepl5zo?at_medium=RSS&at_campaign=rss"
     },
     {
       "scope": "local",
@@ -308,9 +308,9 @@ window.CATEGORY_NEWS = {
       "scope": "local",
       "source": "The Daily Star",
       "time": "১ জানুয়ারি",
-      "title": "India, Great Britain among direct qualifiers for 2028 Olympic cricket",
-      "summary": "The sixth and final place will be decided at the ICC Men’s Olympic Qualifier, to be held in Bangladesh from February 5 to 13, 2028. The eight-team event will…",
-      "url": "https://www.thedailystar.net/sports/cricket/news/india-great-britain-among-direct-qualifiers-2028-olympic-cricket-4374936"
+      "title": "Refreshed Swiatek eyeing 'childhood dream' career Grand Slam in Australia",
+      "summary": "Iga Swiatek says it is her \"childhood dream\" to win a career Grand Slam, but the Polish star is not putting pressure on herself ahead of this month's…",
+      "url": "https://www.thedailystar.net/sports/more-sports/tennis/news/refreshed-swiatek-eyeing-childhood-dream-career-grand-slam-australia-4375101"
     },
     {
       "scope": "world",
@@ -324,9 +324,9 @@ window.CATEGORY_NEWS = {
       "scope": "local",
       "source": "The Daily Star",
       "time": "১ জানুয়ারি",
-      "title": "A Shot at recognition",
-      "summary": "On a small patch of land in Rangatungi village in Ranisankail, Thakurgaon, Tajul Islam has been training schoolchildren in football for more than a decade.",
-      "url": "https://www.thedailystar.net/sports/football/news/shot-recognition-4374856"
+      "title": "Real Madrid's Endrick facing surgery after foot injury",
+      "summary": "Real Madrid forward Endrick has suffered a fracture in his left foot that will require surgery, Real Madrid announced in a statement on Thursday.",
+      "url": "https://www.thedailystar.net/sports/football/news/real-madrids-endrick-facing-surgery-after-foot-injury-4375096"
     },
     {
       "scope": "world",
@@ -340,9 +340,9 @@ window.CATEGORY_NEWS = {
       "scope": "local",
       "source": "The Daily Star",
       "time": "১ জানুয়ারি",
-      "title": "Mahmudullah-led Acme finish D3 T20 campaign without a win",
-      "summary": "Acme had already been eliminated from playoff contention after losing their first four matches. However, they had hoped to end their campaign on a positive…",
-      "url": "https://www.thedailystar.net/sports/cricket/news/mahmudullah-led-acme-finish-d3-t20-campaign-without-win-4374776"
+      "title": "Australia's Starc faces race against time ahead of fourth NZ Test",
+      "summary": "Australia's Mitchell Starc said he has \"ticked the boxes\" he needed to in his recovery from injury and is pushing to play the fourth and final Test against New…",
+      "url": "https://www.thedailystar.net/sports/cricket/news/australias-starc-faces-race-against-time-ahead-fourth-nz-test-4375091"
     },
     {
       "scope": "world",
@@ -355,26 +355,26 @@ window.CATEGORY_NEWS = {
     {
       "scope": "local",
       "source": "The Daily Star",
-      "time": "৩১ ডিসেম্বর",
-      "title": "From Christmas gloom to New Year hope",
-      "summary": "“No better way to finish 2026,” said Manchester United coach Mauricio Pochettino after his side signed off the year with a 2-0 Premier League victory over…",
-      "url": "https://www.thedailystar.net/sports/football/news/christmas-gloom-new-year-hope-4374681"
+      "time": "১ জানুয়ারি",
+      "title": "Real Madrid sign 16-year-old prodigy JJ Gabriel after Man Utd exit",
+      "summary": "Real did not disclose the financial details of the deal but, according to Spanish media, €360,000 ($380,000) was paid in \"training compensation\", and the…",
+      "url": "https://www.thedailystar.net/sports/football/news/real-madrid-sign-16-year-old-prodigy-jj-gabriel-after-man-utd-exit-4375086"
     },
     {
       "scope": "world",
       "source": "BBC Sport",
       "time": "৩১ ডিসেম্বর",
-      "title": "Can you beat BBC Sport's bumper sports quiz of 2026?",
-      "summary": "What better way to bring in 2027 than by testing your knowledge on all things sport in 2026?",
-      "url": "https://www.bbc.co.uk/sport/articles/c6jee25lejkwo?at_medium=RSS&at_campaign=rss"
+      "title": "Sutton's predictions v singer-songwriter & Spurs fan Nippa",
+      "summary": "BBC Sport football expert Chris Sutton takes on singer-songwriter and Spurs fan Nippa, plus the BBC readers and AI, with his predictions for the midweek…",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cmx22eqvyr2do?at_medium=RSS&at_campaign=rss"
     },
     {
       "scope": "local",
       "source": "The Daily Star",
-      "time": "৩১ ডিসেম্বর",
-      "title": "Most expensive transfers in 2026: Enzo tops list",
-      "summary": "The 10 most expensive deals of the year amounted to a staggering €1.14bn, with Premier League clubs accounting for nine of the 10 transfers.",
-      "url": "https://www.thedailystar.net/sports/football/news/most-expensive-transfers-2026-enzo-tops-list-4374636"
+      "time": "১ জানুয়ারি",
+      "title": "Cricketers face packed calendar with plenty to prove",
+      "summary": "For Bangladesh, the task goes beyond preparing for the next tournament.",
+      "url": "https://www.thedailystar.net/sports/cricket/news/cricketers-face-packed-calendar-plenty-prove-4375061"
     },
     {
       "scope": "world",
@@ -387,10 +387,10 @@ window.CATEGORY_NEWS = {
     {
       "scope": "local",
       "source": "The Daily Star",
-      "time": "৩১ ডিসেম্বর",
-      "title": "BKSP crowned champions of women’s hockey development cup",
-      "summary": "Zone-5 (BKSP) clinched the title of the BRAC Bank Aparajeyo Alo Women’s Hockey Development Cup 2026 with a convincing 6-0 victory over Zone-2, comprising the…",
-      "url": "https://www.thedailystar.net/sports/more-sports/news/bksp-crowned-champions-womens-hockey-development-cup-4374616"
+      "time": "১ জানুয়ারি",
+      "title": "What to watch on TV today (1 Jan, 2027)",
+      "summary": "Get a complete lowdown of live sporting action on TV from around the world.",
+      "url": "https://www.thedailystar.net/sports/more-sports/news/what-watch-tv-today-1-jan-2027-4375056"
     }
   ],
   "প্রযুক্তি ও এআই": [
@@ -495,13 +495,6 @@ window.CATEGORY_NEWS = {
 
 window.FALLBACK_GITHUB_REPOS = [
   {
-    "name": "mrnote-ai/MRNote",
-    "lang": "TypeScript",
-    "stars": "5.0k",
-    "desc": "There can be more than Notion, Miro and Microsoft Office. MRNote is a next-gen AI workspace that brings writing, drawing, planning and real ",
-    "url": "https://github.com/mrnote-ai/MRNote"
-  },
-  {
     "name": "PycKamil/skyfall",
     "lang": "Swift",
     "stars": "3.4k",
@@ -539,16 +532,23 @@ window.FALLBACK_GITHUB_REPOS = [
   {
     "name": "gmidave/ai-motion-studio",
     "lang": "Shell",
-    "stars": "745",
+    "stars": "749",
     "desc": "all-in-one AI motion graphics & 3D studio toolkit; 38 open-source video, 3D, CAD, voice & audio tools wired for coding agents. By @GMIDave",
     "url": "https://github.com/gmidave/ai-motion-studio"
   },
   {
     "name": "hawerjamon/gpt-pojia",
     "lang": "Python",
-    "stars": "585",
+    "stars": "593",
     "desc": "GPT破甲 — 面向 GPT 系列的 Codex 破甲提示词与测试包：多版本提示词（gpt-5.6 ~ gpt-6.3）、probes 探针、单元测试。",
     "url": "https://github.com/hawerjamon/gpt-pojia"
+  },
+  {
+    "name": "kyegomez/Open-Neon",
+    "lang": "Python",
+    "stars": "577",
+    "desc": "A single-file PyTorch implementation of an open, research-oriented Gemini 4 Neon-inspired architecture, combining a Sparse Mixture-of-Expert",
+    "url": "https://github.com/kyegomez/Open-Neon"
   },
   {
     "name": "binkljinokef/strix",
@@ -558,10 +558,10 @@ window.FALLBACK_GITHUB_REPOS = [
     "url": "https://github.com/binkljinokef/strix"
   },
   {
-    "name": "kyegomez/Open-Neon",
+    "name": "CyberTofue/Superintelligence-1",
     "lang": "Python",
-    "stars": "558",
-    "desc": "A single-file PyTorch implementation of an open, research-oriented Gemini 4 Neon-inspired architecture, combining a Sparse Mixture-of-Expert",
-    "url": "https://github.com/kyegomez/Open-Neon"
+    "stars": "440",
+    "desc": "Superintelligence 1: 72.9M SOTA frontier reasoning language model",
+    "url": "https://github.com/CyberTofue/Superintelligence-1"
   }
 ];
