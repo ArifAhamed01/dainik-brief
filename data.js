@@ -1,7 +1,31 @@
-// Auto-updated by GitHub Actions on 2027-01-01 23:55 UTC
+// Auto-updated by GitHub Actions on 2027-01-02 06:54 UTC
 
 window.CATEGORY_NEWS = {
   "বাংলাদেশ": [
+    {
+      "scope": "local",
+      "source": "BBC বাংলা",
+      "time": "২ জানুয়ারি",
+      "title": "ইরানজুড়ে ব্যাপক হামলা শুরু করেছে যুক্তরাষ্ট্র ও ইসরায়েল, মোজতবা খামেনি প্রধান লক্ষ্য",
+      "summary": "যুক্তরাষ্ট্র ও ইসরায়েল ইরানের বিরুদ্ধে ক্ষেপণাস্ত্র ও ড্রোন হামলা চালিয়েছে, এতে তেহরানসহ প্রধান শহরগুলোতে বিস্ফোরণের শব্দ শোনা গেছে। এই হামলার অন্যতম…",
+      "url": "https://www.bbc.com/bengali/articles/c6m223l83173o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "scope": "local",
+      "source": "প্রথম আলো",
+      "time": "২ জানুয়ারি",
+      "title": "মাশহাদে মোজতবা খামেনিকে হত্যার চেষ্টা করেছে ইসরায়েল: মার্কিন সংবাদমাধ্যম",
+      "summary": "যুক্তরাষ্ট্র, শিশুহত্যাকারী জায়নবাদী সরকার (ইসরায়েল) এবং তাদের সমর্থকদের নতজানু করবেন।’",
+      "url": "https://www.prothomalo.com/world/middle-east/wosa7igx34"
+    },
+    {
+      "scope": "local",
+      "source": "ঢাকা পোস্ট",
+      "time": "২ জানুয়ারি",
+      "title": "পারস্য ও ওমান উপসাগরে নোঙর করা যেকোনো ট্যাংকারে হামলার হুমকি ইরানের",
+      "summary": "",
+      "url": "https://www.dhakapost.com/international/509824"
+    },
     {
       "scope": "local",
       "source": "BBC বাংলা",
@@ -14,107 +38,99 @@ window.CATEGORY_NEWS = {
       "scope": "local",
       "source": "প্রথম আলো",
       "time": "২ জানুয়ারি",
-      "title": "কৃষিগুচ্ছের ভর্তি পরীক্ষায় ডিভাইসে জালিয়াতির পরিকল্পনা, হোতাসহ গ্রেপ্তার ২",
-      "summary": "জিজ্ঞাসাবাদে ডিভাইস সরবরাহকারী সিন্ডিকেট সম্পর্কে গুরুত্বপূর্ণ তথ্য পাওয়া গেছে বলে জানিয়েছে ডিবি। এ ঘটনায় গ্রেপ্তার ব্যক্তিদের বিরুদ্ধে আইনি ব্যবস্থা নেওয়ার…",
-      "url": "https://www.prothomalo.com/bangladesh/crime/whnutf6l1i"
+      "title": "গতি পেল কালুরঘাটে নতুন সেতু নির্মাণ, এক-দেড় বছরের মধ্যে কাজ শুরু",
+      "summary": "চট্টগ্রামের কালুরঘাটে বিদ্যমান প্রায় শতবর্ষী রেলসেতুর পরিবর্তে নতুন সেতু নির্মাণের দাবি দীর্ঘদিনের। বিভিন্ন সরকার নতুন সেতু নির্মাণের আশ্বাস দিলেও তা…",
+      "url": "https://www.prothomalo.com/bangladesh/district/ng6dn6u9yd"
     },
     {
       "scope": "local",
       "source": "ঢাকা পোস্ট",
       "time": "২ জানুয়ারি",
-      "title": "ইসরায়েলে আরও মিসাইল ছুড়ল ইরান",
+      "title": "দুবাইয়ে ইরানি ক্ষেপণাস্ত্রের ধ্বংসাবশেষের আঘাতে এক ভারতীয় নিহত",
       "summary": "",
-      "url": "https://www.dhakapost.com/international/509751"
+      "url": "https://www.dhakapost.com/international/509823"
     },
     {
       "scope": "local",
       "source": "BBC বাংলা",
-      "time": "১ জানুয়ারি",
-      "title": "অবৈধ আগ্নেয়াস্ত্র উদ্ধার কতটা সম্ভব, চ্যালেঞ্জ কোথায়?",
-      "summary": "বাংলাদেশে রাজনৈতিক কর্মসূচিতে প্রকাশ্যে আগ্নেয়াস্ত্রের প্রদর্শন কিংবা ব্যবহারের ঘটনা সাধারণ মানুষের মধ্যে উদ্বেগ তৈরি করেছে। আইনশৃঙ্খলা বাহিনীর পক্ষ থেকে…",
-      "url": "https://www.bbc.com/bengali/articles/cqn44gxw1d2ko?at_medium=RSS&at_campaign=rss"
+      "time": "২ জানুয়ারি",
+      "title": "পত্রিকা: 'আলোচিত 'যশোর ষড়যন্ত্র'; কী ঘটেছিল পর্দার আড়ালে'",
+      "summary": "আজ শনিবার, দোসরা জানুয়ারি ঢাকা থেকে প্রকাশিত পত্রিকার পাতাজুড়ে গোপালগঞ্জের টুঙ্গিপাড়ায় কার্যক্রম নিষিদ্ধ আওয়ামী লীগের নেতাকর্মীদের সঙ্গে যৌথবাহিনীর সংঘর্ষের…",
+      "url": "https://www.bbc.com/bengali/articles/cjg44v203yd5o?at_medium=RSS&at_campaign=rss"
     },
     {
       "scope": "local",
       "source": "প্রথম আলো",
       "time": "২ জানুয়ারি",
-      "title": "এক দিনে ঢাকা কেন্দ্রীয় কারাগারের দুই বন্দীর মৃত্যু",
-      "summary": "ইমান আলী গত সোমবার অসুস্থ হয়ে হাসপাতালে ভর্তি হন। আর কবির শেখকে শুক্রবার অসুস্থ অবস্থায় হাসপাতালে নেওয়া হয়। দুজনই সেদিন মারা যান।",
-      "url": "https://www.prothomalo.com/bangladesh/capital/n0mqi2a9n8"
+      "title": "নানির মৃত্যুর পর বাড়ি ফিরেছিল ১৩ বছরের নীরব, নির্যাতনে মৃত্যুর ঘটনায় অভিযুক্ত বাবা গ্রেপ্তার",
+      "summary": "টাঙ্গাইলের সখীপুরে টাকা চুরির অভিযোগে ১৩ বছর বয়সী ছেলেকে হাত-পা বেঁধে পিটিয়ে হত্যার অভিযোগে বাবা সোহেল মিয়াকে গ্রেপ্তার করেছে পুলিশ।",
+      "url": "https://www.prothomalo.com/bangladesh/district/9xxpx0l9xn"
     },
     {
       "scope": "local",
       "source": "ঢাকা পোস্ট",
       "time": "২ জানুয়ারি",
-      "title": "ইসরায়েলে ব্যালিস্টিক মিসাইল ছুড়ল ইরান",
+      "title": "জামায়াতের সমাবেশ ঘিরে রাজধানীতে যানজটের শঙ্কা",
       "summary": "",
-      "url": "https://www.dhakapost.com/international/509750"
+      "url": "https://www.dhakapost.com/politics/509822"
     },
     {
       "scope": "local",
       "source": "BBC বাংলা",
-      "time": "১ জানুয়ারি",
-      "title": "আওয়ামী লীগের ভবিষ্যৎ এখন কী?",
-      "summary": "বাংলাদেশের ক্ষমতাচ্যুত প্রধানমন্ত্রী শেখ হাসিনা দেশে ফিরতে পারবেন- তার সমর্থকরা এমন আশা করলেও সেটা বাস্তব হয়নি। অন্যদিকে, যৌথ বাহিনীর অভিযান শুরু হওয়ায় নতুন…",
-      "url": "https://www.bbc.com/bengali/articles/crx22y81e0zeo?at_medium=RSS&at_campaign=rss"
+      "time": "২ জানুয়ারি",
+      "title": "'বাংলাদেশের রাজনীতি চব্বিশের গণ-অভ্যুত্থানের পক্ষ-বিপক্ষ শক্তির দ্বন্দ্বে আবর্তিত'",
+      "summary": "ক্ষমতাচ্যুত আওয়ামী লীগের একটি সমর্থকগোষ্ঠী রয়েছে এবং দলটি আবারও রাজনৈতিক অবস্থান ফিরে পেতে চাইবে বলে মনে করেন মহিউদ্দিন আহমদ। অন্যদিকে যারা আওয়ামী লীগকে…",
+      "url": "https://www.bbc.com/bengali/articles/ck200xzw651vo?at_medium=RSS&at_campaign=rss"
     },
     {
       "scope": "local",
       "source": "প্রথম আলো",
       "time": "২ জানুয়ারি",
-      "title": "ডেমরায় মোটরসাইকেলে গাড়ির ধাক্কা, দুই যুবক নিহত",
-      "summary": "শুক্রবার রাত সাড়ে ১০টার দিকে ডেমরা থানার সুলতানা কামাল সেতুর পশ্চিম পাশে অজ্ঞাত একটি গাড়ি মোটরসাইকেলটিকে ধাক্কা দেয়। এতে মোটরসাইকেলে থাকা তিনজন গুরুতর আহত হন।",
-      "url": "https://www.prothomalo.com/bangladesh/capital/8whrlcfy87"
+      "title": "যুক্তরাষ্ট্রের ‘মাদার অব অল বম্বস’ কতটা ভয়ংকর",
+      "summary": "জিবিইউ-৪৩/বি ম্যাসিভ অর্ডন্যান্স এয়ার ব্লাস্ট বোমাটি যুক্তরাষ্ট্রের অস্ত্রভান্ডারে থাকা বড় ও শক্তিশালী বোমা। ইরানের সঙ্গে চলমান সংঘাতে এই প্রথম বোমাটি ব্যবহার…",
+      "url": "https://www.prothomalo.com/world/middle-east/p2jeoo4524"
     },
     {
       "scope": "local",
       "source": "ঢাকা পোস্ট",
       "time": "২ জানুয়ারি",
-      "title": "ইরানের পাল্টা হামলার শঙ্কায় ইসরায়েলজুড়ে বাজছে সাইরেন",
+      "title": "‘শিল্পীরা এবার যে পরিমাণ গান গেয়েছে, এর আগে এত পারেনি’",
       "summary": "",
-      "url": "https://www.dhakapost.com/international/509749"
-    },
-    {
-      "scope": "local",
-      "source": "BBC বাংলা",
-      "time": "১ জানুয়ারি",
-      "title": "ভারত-শাসিত কাশ্মীরে তুষারধসে ৬৫ জনের মৃত্যু, বিপর্যয়ের খবর পেতে কেন এত দেরি?",
-      "summary": "২৬ ও ২৭শে ডিসেম্বরের মধ্যবর্তী রাতে এই দুর্ঘটনা ঘটেছিল। কিন্তু যোগাযোগ ব্যবস্থা বিচ্ছিন্ন হয়ে যাওয়ায় বৃহস্পতিবার এই বিপর্যয়ের খবর সামনে আসে।",
-      "url": "https://www.bbc.com/bengali/articles/cqn00w05yg52o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "scope": "local",
-      "source": "প্রথম আলো",
-      "time": "২ জানুয়ারি",
-      "title": "ক্যান্টনমেন্টে ট্রেনের ধাক্কায় কুরিয়ার কর্মী নিহত",
-      "summary": "স্থানীয় লোকজন হারুনকে উদ্ধার করে কুর্মিটোলা জেনারেল হাসপাতালে নেন। পরে বিকেল সোয়া চারটার দিকে ঢাকা মেডিকেল কলেজ হাসপাতালে নেওয়া হলে চিকিৎসক তাঁকে মৃত ঘোষণা…",
-      "url": "https://www.prothomalo.com/bangladesh/capital/u9dapvyr7c"
-    },
-    {
-      "scope": "local",
-      "source": "ঢাকা পোস্ট",
-      "time": "২ জানুয়ারি",
-      "title": "ইরানের সুপ্রিম লিডার মোজতবা খামেনিকে লক্ষ্য করে হামলা",
-      "summary": "",
-      "url": "https://www.dhakapost.com/international/509748"
+      "url": "https://www.dhakapost.com/entertainment/509821"
     }
   ],
   "আন্তর্জাতিক": [
     {
       "scope": "world",
       "source": "BBC World",
-      "time": "১ জানুয়ারি",
-      "title": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
-      "summary": "Local people were left to search for survivors on their own as mobile networks were down and roads blocked.",
-      "url": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss"
+      "time": "২ জানুয়ারি",
+      "title": "What we know about US and Israel's latest strikes on Iran",
+      "summary": "US says it dropped the 'Mother of All Bombs' on Iran, reported to be their most powerful non-nuclear munition.",
+      "url": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss"
     },
     {
       "scope": "world",
       "source": "Al Jazeera",
       "time": "২ জানুয়ারি",
-      "title": "Missile alerts issued across Ukraine after New Year ceasefire ends",
-      "summary": "Both Russia and Ukraine have accused each other of thousands of violations of the US-brokered ceasefire.",
-      "url": "https://www.aljazeera.com/news/2027/1/1/missile-alerts-issued-across-ukraine-after-new-year-ceasefire-ends?traffic_source=rss"
+      "title": "Democrats pledge congressional push against new US-Israeli attacks on Iran",
+      "summary": "Representatives Khanna and Gonzales-Torres to introduce impeachment articles as Congress eyes blocking war funding.",
+      "url": "https://www.aljazeera.com/news/2027/1/2/democrats-pledge-congressional-push-against-new-us-israeli-attacks-on-iran?traffic_source=rss"
+    },
+    {
+      "scope": "world",
+      "source": "BBC World",
+      "time": "২ জানুয়ারি",
+      "title": "Analysis: Trump reignites Iran war and readies for fight with Congress",
+      "summary": "The president has launched major military actions in Cuba and Iran just days before Democrats take control of Congress, writes Anthony Zurcher.",
+      "url": "https://www.bbc.co.uk/news/articles/cmkggry0lkxgo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "scope": "world",
+      "source": "Al Jazeera",
+      "time": "২ জানুয়ারি",
+      "title": "Mamelodi Sundowns’ Arthur Sales dies aged 24 after training-ground injury",
+      "summary": "Sales made his last appearance for Sundowns in their 2-0 defeat by PSG last month at the Intercontinental Cup in Qatar.",
+      "url": "https://www.aljazeera.com/sports/2027/1/2/mamelodi-sundowns-arthur-sales-brazil-dead-training-ground-injury?traffic_source=rss"
     },
     {
       "scope": "world",
@@ -128,9 +144,9 @@ window.CATEGORY_NEWS = {
       "scope": "world",
       "source": "Al Jazeera",
       "time": "২ জানুয়ারি",
-      "title": "Celebration and fear collide on Cuba’s revolutionary anniversary",
-      "summary": "Cubans mark the anniversary of the 1959 revolution amid economic hardship, US sanctions and fears of further attacks.",
-      "url": "https://www.aljazeera.com/news/2027/1/1/celebration-and-fear-collide-on-cubas-revolutionary-anniversary?traffic_source=rss"
+      "title": "Why did Trump attack Iran now?",
+      "summary": "Al Jazeera’s John Holman examines the possible reasons behind the timing of Trump’s latest strikes on Iran",
+      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/why-did-trump-attack-iran-now?traffic_source=rss"
     },
     {
       "scope": "world",
@@ -144,9 +160,9 @@ window.CATEGORY_NEWS = {
       "scope": "world",
       "source": "Al Jazeera",
       "time": "২ জানুয়ারি",
-      "title": "Blasts heard in Tehran, Mashhad and other Iranian cities",
-      "summary": "Dozens of Israeli warplanes have taken off from their bases in northern Israel, Al Jazeera correspondents say.",
-      "url": "https://www.aljazeera.com/news/2027/1/1/explosions-heard-in-tehran-mashhad-and-other-iranian-cities?traffic_source=rss"
+      "title": "Lamine Yamal available for Barcelona derby after month out with injury",
+      "summary": "Teenage prodigy Lamine Yamal has 15 goals and 16 assists in 19 games in all competitions for Barcelona this season.",
+      "url": "https://www.aljazeera.com/sports/2027/1/2/lamine-yamal-barcelona-espanyol-injury-available-la-liga-spain?traffic_source=rss"
     },
     {
       "scope": "world",
@@ -160,9 +176,9 @@ window.CATEGORY_NEWS = {
       "scope": "world",
       "source": "Al Jazeera",
       "time": "২ জানুয়ারি",
-      "title": "UK migrant crossings fall to lowest level in six years in 2026",
-      "summary": "About 25,600 people crossed in small boats, 38 percent fewer than in 2025, as smugglers use larger boats and new routes.",
-      "url": "https://www.aljazeera.com/news/2027/1/1/uk-migrant-crossings-fall-to-lowest-level-in-six-years-in-2026?traffic_source=rss"
+      "title": "US and Israel attack Iran again: What we know so far",
+      "summary": "Israel reportedly tried to kill Iran's supreme leader as Tehran fires missiles and Gulf states brace for attacks.",
+      "url": "https://www.aljazeera.com/news/2027/1/2/us-and-israel-attack-iran-again-what-we-know-so-far?traffic_source=rss"
     },
     {
       "scope": "world",
@@ -176,25 +192,9 @@ window.CATEGORY_NEWS = {
       "scope": "world",
       "source": "Al Jazeera",
       "time": "২ জানুয়ারি",
-      "title": "Did Iran supply Cuba with drones? What we know about US claims",
-      "summary": "The claims linking Iran to a Cuban drone programme date back to a July 2025 State Department report.",
-      "url": "https://www.aljazeera.com/news-analysis/2027/1/1/did-iran-supply-cuba-with-drones-what-we-know-about-us-claims?traffic_source=rss"
-    },
-    {
-      "scope": "world",
-      "source": "BBC World",
-      "time": "২ জানুয়ারি",
-      "title": "Burnham urged alternative to Iran strikes in Trump call, No 10 says",
-      "summary": "BBC News has been told British bases were not used in the US strikes on Friday evening.",
-      "url": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "scope": "world",
-      "source": "Al Jazeera",
-      "time": "২ জানুয়ারি",
-      "title": "Several injured after truck explodes in New York",
-      "summary": "At least eight people have been injured, two seriously, after a box truck exploded in Manhattan on New Year’s Day.",
-      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/several-injured-after-truck-explodes-in-new-york?traffic_source=rss"
+      "title": "Eyewitness captures moment US-Israel strike hits Iran",
+      "summary": "Eyewitness footage from Iran’s northeastern city of Mashhad captures the moment US-Israeli strike hits Iran.",
+      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/eyewitness-captures-moment-us-israel-strike-hits-iran?traffic_source=rss"
     }
   ],
   "অর্থনীতি": [
@@ -209,10 +209,10 @@ window.CATEGORY_NEWS = {
     {
       "scope": "local",
       "source": "The Daily Star",
-      "time": "১ জানুয়ারি",
-      "title": "NBR rolls out AI-powered system to speed up cargo clearance",
-      "summary": "The system uses artificial intelligence, machine learning and automated profiling to identify risky consignments",
-      "url": "https://www.thedailystar.net/business/news/nbr-rolls-out-ai-powered-system-speed-cargo-clearance-4375221"
+      "time": "২ জানুয়ারি",
+      "title": "South Korea exports post best year in more than half a century on AI boom",
+      "summary": "Exports from Asia's fourth-largest economy, a bellwether for global trade, rose in December 103.3 percent from a year earlier",
+      "url": "https://www.thedailystar.net/business/news/south-korea-exports-post-best-year-more-half-century-ai-boom-4375671"
     },
     {
       "scope": "world",
@@ -225,10 +225,10 @@ window.CATEGORY_NEWS = {
     {
       "scope": "local",
       "source": "The Daily Star",
-      "time": "১ জানুয়ারি",
-      "title": "Ctg port sets records in 2026, but growth remains below 3%",
-      "summary": "Revised tariffs push annual revenue up 38.46% to Tk 7,560 crore",
-      "url": "https://www.thedailystar.net/business/port-and-shipping/news/ctg-port-sets-records-2026-growth-remains-below-3-4375116"
+      "time": "২ জানুয়ারি",
+      "title": "US restricts China's access to AI chips following Nvidia scandal",
+      "summary": "Trump neither signed nor vetoed the legislation before the January 1 deadline, allowing it to become law",
+      "url": "https://www.thedailystar.net/business/news/us-restricts-chinas-access-ai-chips-following-nvidia-scandal-4375651"
     },
     {
       "scope": "world",
@@ -241,10 +241,10 @@ window.CATEGORY_NEWS = {
     {
       "scope": "local",
       "source": "The Daily Star",
-      "time": "১ জানুয়ারি",
-      "title": "Reserves projected to nearly double to $62.6b by 2029",
-      "summary": "Bangladesh’s foreign exchange reserves are projected to nearly double to $62.6 billion by 2029, from $32.7 billion in 2026, even as the government’s annual…",
-      "url": "https://www.thedailystar.net/business/economy/news/reserves-projected-nearly-double-626b-2029-4374966"
+      "time": "২ জানুয়ারি",
+      "title": "Renewed attacks on Iran put fresh upward pressure on oil prices",
+      "summary": "West Texas Intermediate crude futures jumped nearly 8 percent in weekend trading on brokerage IG’s platform",
+      "url": "https://www.thedailystar.net/business/news/renewed-attacks-iran-put-fresh-upward-pressure-oil-prices-4375646"
     },
     {
       "scope": "world",
@@ -257,10 +257,10 @@ window.CATEGORY_NEWS = {
     {
       "scope": "local",
       "source": "The Daily Star",
-      "time": "১ জানুয়ারি",
-      "title": "Akij Ispat holds dealer conference in Philippines",
-      "summary": "Akij Ispat, a business unit of Akij Resource, has organised a dealer conference in the Philippines to strengthen relationships with business partners, build…",
-      "url": "https://www.thedailystar.net/business/organisation-news/news/akij-ispat-holds-dealer-conference-philippines-4374926"
+      "time": "২ জানুয়ারি",
+      "title": "Keeping customers’ money safe",
+      "summary": "Hackers hit several banks in December, disrupting services and triggering losses",
+      "url": "https://www.thedailystar.net/business/news/keeping-customers-money-safe-4375391"
     },
     {
       "scope": "world",
@@ -274,9 +274,9 @@ window.CATEGORY_NEWS = {
       "scope": "local",
       "source": "The Daily Star",
       "time": "১ জানুয়ারি",
-      "title": "NRBC Bank partners with Concord Healthcare to offer benefits",
-      "summary": "NRBC Bank PLC has signed a strategic partnership agreement with Concord Healthcare Group, a Dhaka-based healthcare provider, to offer healthcare benefits to…",
-      "url": "https://www.thedailystar.net/business/organisation-news/news/nrbc-bank-partners-concord-healthcare-offer-benefits-4374921"
+      "title": "NBR rolls out AI-powered system to speed up cargo clearance",
+      "summary": "The system uses artificial intelligence, machine learning and automated profiling to identify risky consignments",
+      "url": "https://www.thedailystar.net/business/news/nbr-rolls-out-ai-powered-system-speed-cargo-clearance-4375221"
     },
     {
       "scope": "world",
@@ -290,9 +290,9 @@ window.CATEGORY_NEWS = {
       "scope": "local",
       "source": "The Daily Star",
       "time": "১ জানুয়ারি",
-      "title": "Banks get more time to strengthen card-to-MFS security",
-      "summary": "Bangladesh Bank (BB) has given banks and mobile financial service (MFS) providers three more months, until March 31, 2027, to meet a key security requirement…",
-      "url": "https://www.thedailystar.net/business/economy/news/banks-get-more-time-strengthen-card-mfs-security-4374916"
+      "title": "Ctg port sets records in 2026, but growth remains below 3%",
+      "summary": "Revised tariffs push annual revenue up 38.46% to Tk 7,560 crore",
+      "url": "https://www.thedailystar.net/business/port-and-shipping/news/ctg-port-sets-records-2026-growth-remains-below-3-4375116"
     }
   ],
   "খেলাধুলা": [
@@ -301,16 +301,16 @@ window.CATEGORY_NEWS = {
       "source": "BBC Sport",
       "time": "২ জানুয়ারি",
       "title": "Moyes 'knows Everton DNA' - but can he stop their slump?",
-      "summary": "David Moyes warned Everton fans to be \"careful what you wish for\" earlier this week after they voiced their frustration at the club's recent poor run of form –…",
+      "summary": "Defeat by Leeds United on Friday leaves Everton winless in nine games and fans venting their fury - can manager David Moyes turn things around?",
       "url": "https://www.bbc.co.uk/sport/football/articles/cv1jj5w51450o?at_medium=RSS&at_campaign=rss"
     },
     {
       "scope": "local",
       "source": "The Daily Star",
       "time": "২ জানুয়ারি",
-      "title": "No short-term fixes: Poch lays down January transfer terms",
-      "summary": "Mauricio Pochettino says any signings in the January transfer window must have a significant future at Manchester United as he fights to keep the club in the…",
-      "url": "https://www.thedailystar.net/sports/football/news/no-short-term-fixes-poch-lays-down-january-transfer-terms-4375401"
+      "title": "A new ATP era, but is the chasing pack falling behind?",
+      "summary": "The previous generation of challengers, including Andy Murray, Stan Wawrinka and Juan Martin del Potro, won majors and regularly threatened the dominance of…",
+      "url": "https://www.thedailystar.net/sports/more-sports/news/new-atp-era-the-chasing-pack-falling-behind-4375666"
     },
     {
       "scope": "world",
@@ -324,57 +324,57 @@ window.CATEGORY_NEWS = {
       "scope": "local",
       "source": "The Daily Star",
       "time": "২ জানুয়ারি",
-      "title": "Yamal set for Barcelona derby return",
-      "summary": "Barcelona coach Hansi Flick said on Friday that star winger Lamine Yamal has recovered from injury and could return for this weekend's derby against Espanyol.",
-      "url": "https://www.thedailystar.net/sports/football/news/yamal-set-barcelona-derby-return-4375396"
+      "title": "What to watch on TV today (2 Jan, 2027)",
+      "summary": "Get a complete lowdown of live sporting action on TV from around the world.",
+      "url": "https://www.thedailystar.net/sports/more-sports/news/what-watch-tv-today-2-jan-2027-4375641"
     },
     {
       "scope": "world",
       "source": "BBC Sport",
       "time": "২ জানুয়ারি",
-      "title": "Littler to face Humphries in huge semi-final clash",
-      "summary": "Luke Littler beats Rob Cross to set-up huge semi-final with Luke Humphries at the World Darts Championship, with Ross Smith facing Ryan Joyce in the other tie.",
+      "title": "Littler to face Humphries in titanic semi-final tie",
+      "summary": "Luke Littler beats Rob Cross to set-up a huge semi-final with Luke Humphries at the World Darts Championship, with Ross Smith facing Ryan Joyce in the other…",
       "url": "https://www.bbc.co.uk/sport/darts/articles/cqdjj9g7pgg3o?at_medium=RSS&at_campaign=rss"
     },
     {
       "scope": "local",
       "source": "The Daily Star",
       "time": "২ জানুয়ারি",
-      "title": "Free entry ends as D3 Trophy T20 moves to playoffs",
-      "summary": "Fans will have to pay to watch the ongoing D3 T20 Trophy playoffs after the Bangladesh Cricket Board (BCB) on Friday announced ticket prices for the remaining…",
-      "url": "https://www.thedailystar.net/sports/cricket/news/free-entry-ends-d3-trophy-t20-moves-playoffs-4375381"
+      "title": "United face Brighton test; Liverpool eye second spot",
+      "summary": "Saturday’s Premier League slate offers major plots across the table, from Manchester United’s tentative climb to Liverpool’s push for second and a first-…",
+      "url": "https://www.thedailystar.net/sports/football/news/united-face-brighton-test-liverpool-eye-second-spot-4375601"
     },
     {
       "scope": "world",
       "source": "BBC Sport",
       "time": "২ জানুয়ারি",
-      "title": "Leeds beat struggling Everton to jump into top four",
-      "summary": "Dominic Calvert-Lewin scores against his former side as Leeds United cruise past struggling Everton to go fourth in the Premier League and pile more pressure…",
-      "url": "https://www.bbc.co.uk/sport/football/videos/cwkggnxm5n25o?at_medium=RSS&at_campaign=rss"
+      "title": "'I'm a dreamer' - Fabregas' rise from Arsenal teenager to exciting coach",
+      "summary": "Cesc Fabregas was 16 when he joined Arsenal at the start of a glittering playing career. Now he is one of Europe's best young coaches.",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cq9881xjl9l4o?at_medium=RSS&at_campaign=rss"
     },
     {
       "scope": "local",
       "source": "The Daily Star",
       "time": "২ জানুয়ারি",
-      "title": "Seven Rings cruise past Blue Star to top D3 T20 standings",
-      "summary": "Seven Rings secured top spot in the D3 Trophy T20 standings with an eight-wicket victory over Blue Star at the Sher-e-Bangla National Cricket Stadium on Friday.",
-      "url": "https://www.thedailystar.net/sports/cricket/news/seven-rings-cruise-past-blue-star-top-d3-t20-standings-4375376"
+      "title": "Maresca backs Foden to play key role despite reduced game time",
+      "summary": "Enzo Maresca said Friday he had \"no doubt\" that Phil Foden would play a key role for Manchester City this season even though the forward has become a…",
+      "url": "https://www.thedailystar.net/sports/football/news/maresca-backs-foden-play-key-role-despite-reduced-game-time-4375596"
     },
     {
       "scope": "world",
       "source": "BBC Sport",
       "time": "২ জানুয়ারি",
-      "title": "Key man Rice is Arsenal's 'thermostat', says Arteta",
-      "summary": "Arsenal manager Mikel Arteta says midfielder Declan Rice is the \"thermostat\" of the team.",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cm200xdy25yzo?at_medium=RSS&at_campaign=rss"
+      "title": "The sidearm men - meet England's secret weapons",
+      "summary": "How sidearm specialists Saurabh Ambatkar and Aalim Ansari are helping England on a Test tour for the first time.",
+      "url": "https://www.bbc.co.uk/sport/cricket/articles/ckpqqe77nnepo?at_medium=RSS&at_campaign=rss"
     },
     {
       "scope": "local",
       "source": "The Daily Star",
-      "time": "১ জানুয়ারি",
-      "title": "Hasan expected to recover in time for February's England Tests",
-      "summary": "The pacer has a condition known as elbow impingement, in which fluid gathers inside a joint following the tennis elbow injury he suffered in South Africa.",
-      "url": "https://www.thedailystar.net/sports/cricket/news/hasan-expected-recover-time-februarys-england-tests-4375336"
+      "time": "২ জানুয়ারি",
+      "title": "Defeat, Messi chants make it a miserable start to 2027 for Ronaldo",
+      "summary": "Cristiano Ronaldo could hardly have asked for a worse start to 2027, with the Portuguese superstar enduring a frustrating night as Al Nassr suffered a 1-0 home…",
+      "url": "https://www.thedailystar.net/sports/football/news/defeat-messi-chants-make-it-miserable-start-2027-ronaldo-4375611"
     },
     {
       "scope": "world",
@@ -387,10 +387,10 @@ window.CATEGORY_NEWS = {
     {
       "scope": "local",
       "source": "The Daily Star",
-      "time": "১ জানুয়ারি",
-      "title": "BCB sets aside December for BPL",
-      "summary": "The Bangladesh Cricket Board (BCB) has set aside December as the window for the upcoming Bangladesh Premier League (BPL), a top board official confirmed to The…",
-      "url": "https://www.thedailystar.net/sports/cricket/news/bcb-sets-aside-december-bpl-4375311"
+      "time": "২ জানুয়ারি",
+      "title": "BCB'S BIG BPL TEST",
+      "summary": "Reviving the BPL will be a major challenge for the Tamim Iqbal-led Bangladesh Cricket Board (BCB) in 2027, particularly as it seeks to address the tournament's…",
+      "url": "https://www.thedailystar.net/sports/cricket/news/bcbs-big-bpl-test-4375341"
     }
   ],
   "প্রযুক্তি ও এআই": [
@@ -539,7 +539,7 @@ window.FALLBACK_GITHUB_REPOS = [
   {
     "name": "kyegomez/Open-Neon",
     "lang": "Python",
-    "stars": "597",
+    "stars": "600",
     "desc": "A single-file PyTorch implementation of an open, research-oriented Gemini 4 Neon-inspired architecture, combining a Sparse Mixture-of-Expert",
     "url": "https://github.com/kyegomez/Open-Neon"
   },
@@ -560,7 +560,7 @@ window.FALLBACK_GITHUB_REPOS = [
   {
     "name": "CyberTofue/Superintelligence-1",
     "lang": "Python",
-    "stars": "441",
+    "stars": "442",
     "desc": "Superintelligence 1: 72.9M SOTA frontier reasoning language model",
     "url": "https://github.com/CyberTofue/Superintelligence-1"
   }
